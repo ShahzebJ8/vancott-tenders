@@ -1,10 +1,10 @@
 {
- "generated": "2026-11-28T10:47:35+00:00",
- "count": 56,
- "relevant_count": 12,
- "domestic_count": 23,
+ "generated": "2026-11-28T18:43:45+00:00",
+ "count": 51,
+ "relevant_count": 11,
+ "domestic_count": 18,
  "sources": {
-  "Dawn": "ok (14)",
+  "Dawn": "ok (13)",
   "Business Recorder": "ok (15)",
   "The Express Tribune": "ok (8)",
   "ARY News": "ok (6)"
@@ -112,58 +112,6 @@
     "Energy & power"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Karachi, Lahore, Islamabad: FBR revises jurisdiction of IR officers",
-   "url": "https://www.brecorder.com/news/40451098/karachi-lahore-islamabad-fbr-revises-jurisdiction-of-ir-officers",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has revised the jurisdiction of its Intelligence and Investigation (Inland Revenue) officers in Karachi, Lahore and Islamabad by changing the allocation of Federal Excise cases among various field formations, following the restructuring of tax offices in these cities. The F…",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "ECC approves enhancement of wheat import ceiling to 2.5MT",
-   "url": "https://www.brecorder.com/news/40451101/ecc-approves-enhancement-of-wheat-import-ceiling-to-25mt",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "ISLAMABAD: The Economic Coordination Committee (ECC) of the cabinet approved enhancement of wheat import ceiling to 2.5 million metric tonnes to ensure supplies and stabilize prices. A virtual meeting of ECC with Federal Minister for Finance and Revenue Muhammad Aurangzeb in the chair, on Friday approved in principle t…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Weekly SPI-based inflation dips 0.11pc",
-   "url": "https://www.brecorder.com/news/40451104/weekly-spi-based-inflation-dips-011pc",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "ISLAMABAD: The Sensitive Price Index (SPI)-based inflation decreased by 0.11 percent during the week ended November 26, mainly due to a declining trend in the prices of tomatoes, which fell by 23.92 percent, onions by 21.27 percent and Liquefied Petroleum Gas (LPG) was down by 7.78 percent. The SPI data released on Fri…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "CPGCL board recommends independent probe against CEO",
-   "url": "https://www.brecorder.com/news/40451106/cpgcl-board-recommends-independent-probe-against-ceo",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "ISLAMABAD: The Board of Directors of Central Power Generation Company Limited (CPGCL), also known as GENCO-II, has approached the Power Division to constitute independent inquiry committees into alleged financial losses, procurement irregularities, misuse of authority and other pending complaints against its Chief Oper…",
-   "image": null,
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -299,17 +247,17 @@
    "domestic": true
   },
   {
-   "title": "Trade gap with Gulf narrows",
-   "url": "https://www.dawn.com/news/2047127/trade-gap-with-gulf-narrows",
-   "source": "Dawn",
-   "published": "2026-11-26T01:55:28+00:00",
-   "summary": "ISLAMABAD: Pakistan’s trade deficit with seven Middle Eastern countries narrowed by 28.96 per cent to $3.747bn in the first four months of FY27 from $5.274bn in the corresponding period last year, driven by a substantial decline in imports and an increase in exports. Import contraction remained the primary driver of th…",
+   "title": "WhatsApp announces new e-SIM feature for international travel",
+   "url": "https://www.brecorder.com/news/40451138/whatsapp-announces-new-e-sim-feature-for-international-travel",
+   "source": "Business Recorder",
+   "published": "2026-11-28T14:18:51+00:00",
+   "summary": "WhatsApp has announced a new feature that will let users buy and install a data e-SIM for international travel in a few taps, without leaving the app. Travellers around the world rely on WhatsApp for boarding passes, airport pick-ups and letting family know they have arrived safely, the company said in a statement earl…",
    "image": null,
    "topics": [
-    "Economy"
+    "Construction & projects"
    ],
-   "relevant": false,
-   "domestic": true
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "S&P revises Hungary outlook to stable as fiscal risks ease",
@@ -349,19 +297,6 @@
     "Economy"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "OPEC+ set to keep oil production targets steady",
-   "url": "https://www.brecorder.com/news/40451105/opec-set-to-keep-oil-production-targets-steady",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "MOSCOW/LONDON: OPEC+ oil producers are set to keep first-quarter 2027 output targets unchanged at Sunday’s meeting, three sources told Reuters, with uncertainty over the Iran war and disagreements over capacity estimates clouding discussions. OPEC+ includes the Organization of the Petroleum Exporting Countries and alli…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
