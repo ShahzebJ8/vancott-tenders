@@ -1,13 +1,13 @@
 {
- "generated": "2026-11-29T07:53:09+00:00",
- "count": 51,
- "relevant_count": 15,
- "domestic_count": 17,
+ "generated": "2026-11-29T16:45:49+00:00",
+ "count": 46,
+ "relevant_count": 13,
+ "domestic_count": 15,
  "sources": {
   "Dawn": "ok (17)",
   "Business Recorder": "ok (14)",
   "The Express Tribune": "ok (7)",
-  "ARY News": "ok (5)"
+  "ARY News": "ok (4)"
  },
  "stories": [
   {
@@ -71,32 +71,6 @@
    "image": null,
    "topics": [
     "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "JI blames ‘corruption system’ for Karachi’s civic woes",
-   "url": "https://www.brecorder.com/news/40451150/ji-blames-corruption-system-for-karachis-civic-woes",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "KARACHI: Jamaat-i-Islami (JI) Karachi chief Monem Zafar has held the Pakistan Peoples Party (PPP) and its “corruption system” in Sindh responsible for the decline of the city’s civic infrastructure. He accused the provincial government of usurping the city’s institutions and resources. He was addressing the inauguratio…",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "SBCA, ABAD discuss steps to expedite projects",
-   "url": "https://www.brecorder.com/news/40451156/sbca-abad-discuss-steps-to-expedite-projects",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "KARACHI: Sindh Building Control Authority’s Director General Abid Saleem Qureshi and Association of Builders and Developers’ Chairman Hanif Gohar have discussed measures to facilitate construction activities, expedite project approvals and address administrative hurdles facing builders and developers in the city. The d…",
-   "image": null,
-   "topics": [
-    "Construction & projects"
    ],
    "relevant": true,
    "domestic": true
@@ -234,6 +208,33 @@
    "domestic": true
   },
   {
+   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+   "url": "https://www.brecorder.com/news/40451250/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
+   "source": "Business Recorder",
+   "published": "2026-11-29T09:11:31+00:00",
+   "summary": "LONDON: OPEC+ is set to keep oil output targets unchanged in the first three months of 2027 at its meeting on Sunday, people with ​knowledge of the discussion said, as the Iran war disrupts Gulf ‌exports and its members argue over how much they are able to produce. The war and disagreements over production capacity thr…",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
+   "url": "https://www.brecorder.com/news/40451246/india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading",
+   "source": "Business Recorder",
+   "published": "2026-11-29T08:49:09+00:00",
+   "summary": "NEW DELHI: India says Volkswagen has made “misleading” claims about the practices of rivals including Mercedes-Benz to argue they also ‌pay lower tariffs on imports of car parts, as the government demands a record $1.2 billion in back taxes. Indian tax authorities in 2024 accused Volkswagen of importing hundreds of par…",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Swiss vote on easing weapons exports in test of neutrality",
    "url": "https://www.brecorder.com/news/40451243/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality",
    "source": "Business Recorder",
@@ -298,32 +299,6 @@
     "Economy"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Govt takes step to draw lessons from China’s economic experience",
-   "url": "https://www.brecorder.com/news/40451154/govt-takes-step-to-draw-lessons-from-chinas-economic-experience",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "BEIJING: Federal Minister for Planning, Development and Special Initiatives Professor Ahsan Iqbal on Saturday discussed research cooperation with China to develop a practical road-map for increasing Pakistan’s annual exports to over USD100 billion by 2035. During a meeting with Lu Hao, President of the Development Rese…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Food security, subject to availability",
-   "url": "https://www.brecorder.com/news/40451157/food-security-subject-to-availability",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "EDITORIAL: It is a remarkable indictment of modern economic progress that the world can transform technology at breathtaking speed yet still struggles to make something as fundamental as food reliably affordable. The Food and Agriculture Organisation expects the global food import bill to reach USD2,267 billion in 2026…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -403,19 +378,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Oil on track to snap three-week losing streak over supply fears",
-   "url": "https://www.brecorder.com/news/40450986/oil-on-track-to-snap-three-week-losing-streak-over-supply-fears",
-   "source": "Business Recorder",
-   "published": "2026-11-27T15:50:45+00:00",
-   "summary": "LONDON: Oil prices were set to snap a three-week losing streak on Friday, riding four sessions of gains, as attacks on tankers in the Strait of Hormuz and Saudi energy infrastructure fanned concerns over Middle East supplies. Brent crude futures edged up 3 cents to $96.60 a barrel by 1239 GMT. Brent hit its highest sin…",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -575,19 +537,6 @@
    "domestic": false
   },
   {
-   "title": "Dollar lingers near 22-month peak as AI worries simmer",
-   "url": "https://www.brecorder.com/news/40450987/dollar-lingers-near-22-month-peak-as-ai-worries-simmer",
-   "source": "Business Recorder",
-   "published": "2026-11-27T02:53:00+00:00",
-   "summary": "TOKYO: The US dollar hovered below a 22-month peak in holiday-thinned trading on Friday , with traders looking to equity markets for clues on ​direction as doubts about the AI trade triggers heightened volatility. The dollar ‌index , which measures the currency against a basket of six peers, was steady at 103.81, at th…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX edges lower in range-bound session",
    "url": "https://tribune.com.pk/story/2642555/psx-edges-lower-in-range-bound-session",
    "source": "The Express Tribune",
@@ -659,19 +608,6 @@
    "source": "ARY News",
    "published": null,
    "summary": "PSX: Stock closes as KSE-100 index sheds 60 points",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan’s mobile phone imports surge 25.21% in October 2026",
-   "url": "https://arynews.tv/pakistans-mobile-phone-imports-surge-25-21-in-october-2026",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan’s mobile phone imports surge 25.21% in October 2026",
    "image": null,
    "topics": [
     "Economy"
