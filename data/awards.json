@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:45:44+00:00",
+ "generated": "2026-11-29T23:02:51+00:00",
  "count": 1015,
  "with_value": 964,
  "with_winner": 364,
@@ -19333,6 +19333,70 @@
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005611",
+   "tender_no": "TS0000015326E",
+   "reference": "P141966",
+   "title": "Tender for Original Works for the Financial Year 2026–2027- Rawalpindi Cantonment Board(Construction of PCC Street No 19 Awan Town Qasimabad, Rawalpindi Cantt) Civil Works",
+   "organisation": "Ministry of Defence Rawalpindi Cantonment Board Rawalpindi - Pakistan",
+   "bid_count": 4,
+   "lowest": [
+    "ILYAS Khan"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-28",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005611",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005605",
+   "tender_no": "TS0000014726E",
+   "reference": "Public Improvement Works – Allahabad Road &#38; Westridge III (100W LED Street Lights), Ward No. 01",
+   "title": "Public Improvement Works – Allahabad Road & Westridge III (100W LED Street Lights), Ward No. 01 Civil Works",
+   "organisation": "Ministry of Defence Rawalpindi Cantonment Board Rawalpindi - Pakistan",
+   "bid_count": 7,
+   "lowest": [
+    "ILYAS Khan"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-28",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005605",
+   "is_smd": false,
+   "smd_score": 3,
+   "matched_terms": [
+    "led"
+   ]
+  },
+  {
+   "evaluation_no": "EVL00000005603",
+   "tender_no": "TS0000014725E",
+   "reference": "P131032",
+   "title": "Public Improvement Works – Westridge I & II (120W LED Street Lights), Ward No. 02 Civil Works",
+   "organisation": "Ministry of Defence Rawalpindi Cantonment Board Rawalpindi - Pakistan",
+   "bid_count": 9,
+   "lowest": [
+    "ILYAS Khan"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-28",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005603",
+   "is_smd": false,
+   "smd_score": 3,
+   "matched_terms": [
+    "led"
+   ]
   },
   {
    "evaluation_no": "EVL00000005601",
@@ -58222,71 +58286,6 @@
    "city": "Islamabad",
    "province": "Islamabad",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003508",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003507",
-   "tender_no": "TS0000008206E",
-   "reference": "FCS/MDR/TE/023/26",
-   "title": "Tyre Consumable Items",
-   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) SNGPL Karak - Pakistan",
-   "bid_count": 4,
-   "lowest": [
-    "M. Hashim International, Lahore"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-15",
-   "city": null,
-   "province": null,
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003507",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003506",
-   "tender_no": "TS0000009773E",
-   "reference": "FCS/DIK/TE/030/26",
-   "title": "Coat & Wrap Material Consumable Items",
-   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) SNGPL Karak - Pakistan",
-   "bid_count": 6,
-   "lowest": [
-    "Pasban",
-    "Aftab",
-    "Salaar",
-    "Multeelinx",
-    "Hassan",
-    "MS Trade"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-15",
-   "city": null,
-   "province": null,
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003506",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003505",
-   "tender_no": "TS0000010827E",
-   "reference": "REDAMCO/01/RFP-Long Term",
-   "title": "Long-term leasing Mardan Property Leasing",
-   "organisation": "Pakistan Railways Railway Estate Development &#38; Marketing Company (Pvt) Ltd (REDAMCO) Islamabad - Pakistan",
-   "bid_count": 1,
-   "lowest": [
-    "Pir Muhammad JV M/s Shah Fahad"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-15",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003505",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
