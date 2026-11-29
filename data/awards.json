@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T00:16:57+00:00",
+ "generated": "2026-11-29T07:53:03+00:00",
  "count": 1015,
  "with_value": 964,
  "with_winner": 364,
@@ -19314,6 +19314,86 @@
   }
  ],
  "evaluations": [
+  {
+   "evaluation_no": "EVL00000005621",
+   "tender_no": "TS0000015860E",
+   "reference": "P152058",
+   "title": "Purchase of Stationery Stationery",
+   "organisation": "Ministry of Finance Directorate of PCA (North), Islamabad Islamabad - Pakistan",
+   "bid_count": 5,
+   "lowest": [
+    "Capital Stationers, Mr. Dilawar Khan Khan, Mr. PRIME TRADERS, Atique Traders."
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-29",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005621",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005601",
+   "tender_no": "TS0000014722E",
+   "reference": "P129208",
+   "title": "Tender for Repair of pump No.05 at Sangjani Treatment Plant. Civil Works",
+   "organisation": "Ministry of Defence Rawalpindi Cantonment Board Rawalpindi - Pakistan",
+   "bid_count": 3,
+   "lowest": [
+    "ILYAS Khan"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-28",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005601",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005599",
+   "tender_no": "TS0000014715E",
+   "reference": "P127858",
+   "title": "Tender for Renovation of 15 x water filtration plants including civil works (Phase-I) Civil Works",
+   "organisation": "Ministry of Defence Rawalpindi Cantonment Board Rawalpindi - Pakistan",
+   "bid_count": 5,
+   "lowest": [
+    "ILYAS Khan"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-28",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005599",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005598",
+   "tender_no": "TS0000014714E",
+   "reference": "P126268",
+   "title": "Tender for Construction of RCB Shopping Center at Tench Road (Phase-II) Civil Works",
+   "organisation": "Ministry of Defence Rawalpindi Cantonment Board Rawalpindi - Pakistan",
+   "bid_count": 2,
+   "lowest": [
+    "ILYAS Khan"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-28",
+   "city": "Rawalpindi",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005598",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
   {
    "evaluation_no": "EVL00000005597",
    "tender_no": "TS0000017432E",
@@ -58216,84 +58296,6 @@
    "city": "Islamabad",
    "province": "Islamabad",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003503",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003502",
-   "tender_no": "TS0000004155E",
-   "reference": "SSGC/SC/NR/EPADS/14291",
-   "title": "DITCHING/BACKFILLING & AFFILATION WORKS: Replacement Of Impl Network To Residential Colony Shah Abdul Latif University Khairpur Services",
-   "organisation": "Ministry of Energy (Petroleum Division) Sui Southern Gas Company Limited (SSGCL) Karachi - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "NEW LUCKY ENTERPRISES"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-15",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003502",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003501",
-   "tender_no": "TS0000006628E",
-   "reference": "FCS/BWP/TE/017/26",
-   "title": "CLAY FOR EARTH FILLING Miscellaneous",
-   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) Project South Spread - Sui Northern Gas Pipelines Limited (SNGPL) Sadiqabad - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "Anas Farzand Traders, Multan"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-15",
-   "city": null,
-   "province": null,
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003501",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003500",
-   "tender_no": "TS0000009104E",
-   "reference": "PIDCL/Sindh/PSDP/Karachi-13 (74 Schemes)",
-   "title": "Construction of Metaled Roads and Providing & Laying CC Tuff Pavers, Sewerage Lines, Water Supply Lines and Providing & Fixing of Electric Poles & Lights at different UCs of district West-I, Karachi (74 Schemes) Civil Works",
-   "organisation": "Ministry of Housing & Works Pakistan Infrastructure Development Company Limited Karachi - Pakistan",
-   "bid_count": 58,
-   "lowest": [
-    "58 Lowest Bidders against 74 Schemes (16 Cancelled)"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-15",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003500",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003499",
-   "tender_no": "TS0000011409E",
-   "reference": "P68267",
-   "title": "Procurement of Consultancy Services for the hiring of Consultant/Consulting firms for drafting Regulations Research & Development Public Procurement Regulatory Authority (PPRA)",
-   "organisation": "Public Procurement Regulatory Authority (PPRA) Public Procurement Regulatory Authority Islamabad - Pakistan",
-   "bid_count": 9,
-   "lowest": [],
-   "sector": null,
-   "evaluation_type": "Technical Evaluation",
-   "advertised": "2026-09-15",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003499",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []

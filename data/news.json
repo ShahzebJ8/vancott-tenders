@@ -1,15 +1,67 @@
 {
- "generated": "2026-11-29T00:17:02+00:00",
- "count": 50,
- "relevant_count": 9,
- "domestic_count": 18,
+ "generated": "2026-11-29T07:53:09+00:00",
+ "count": 51,
+ "relevant_count": 15,
+ "domestic_count": 17,
  "sources": {
-  "Dawn": "ok (13)",
-  "Business Recorder": "ok (15)",
+  "Dawn": "ok (17)",
+  "Business Recorder": "ok (14)",
   "The Express Tribune": "ok (7)",
-  "ARY News": "ok (6)"
+  "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Trade deficit with nine states widens by 26pc",
+   "url": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc",
+   "source": "Dawn",
+   "published": "2026-11-29T02:57:03+00:00",
+   "summary": "ISLAMABAD: Pakistan’s trade deficit with nine regional countries widened by 25.99 per cent to $6.464 billion in the first quarter of FY 2026-27 from $5.131bn in the same period a year earlier. This reflects a contraction in Pakistan’s exports to regional markets, largely due to reduced shipments to Bangladesh, followed…",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Aurangzeb outlines six pillars for economic stabilisation",
+   "url": "https://www.dawn.com/news/2047773/aurangzeb-outlines-six-pillars-for-economic-stabilisation",
+   "source": "Dawn",
+   "published": "2026-11-29T00:23:19+00:00",
+   "summary": "KARACHI: Finance Minister Muhammad Aurangzeb has outlined six priorities for moving the country from economic stabilisation to sustainable growth, inviting the mutual fund industry to submit tax proposals to help broaden the country’s investor base. Speaking at the Mutual Funds Association of Pakistan’s (MUFAP) silver …",
+   "image": null,
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Car imports surge amid lack of clarity on auto policy",
+   "url": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy",
+   "source": "Dawn",
+   "published": "2026-11-29T00:23:19+00:00",
+   "summary": "KARACHI: Amid uncertainty over the delayed announcement and subsequent non-implementation of the new auto policy, buyers continued purchasing new and used cars, as well as locally assembled vehicles, pushing up imports of auto parts and completely built-up (CBU) units. Meanwhile, new entrants continued launching import…",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PSX ends rollover week with marginal gains amid uncertainties",
+   "url": "https://www.dawn.com/news/2047761/psx-ends-rollover-week-with-marginal-gains-amid-uncertainties",
+   "source": "Dawn",
+   "published": "2026-11-29T00:23:19+00:00",
+   "summary": "KARACHI: The Pakistan Stock Exchange (PSX) ended the rollover week with marginal gains as investors remained cautious amid geopolitical uncertainty, domestic political tensions and profit-taking. According to Arif Habib Ltd (AHL), the benchmark KSE-100 index rose 281 points, or 0.16 per cent, week on week to close at 1…",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Punjab supplies 656,000 subsidised flour bags",
    "url": "https://www.brecorder.com/news/40451229/punjab-supplies-656000-subsidised-flour-bags",
@@ -50,32 +102,6 @@
    "domestic": true
   },
   {
-   "title": "516 illegal buildings sealed; demolition of unsafe structures begins",
-   "url": "https://www.brecorder.com/news/40451166/516-illegal-buildings-sealed-demolition-of-unsafe-structures-begins",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "KARACHI: Karachi’s district administrations have sealed 516 unauthorised buildings as part of an ongoing crackdown on illegal construction and the demolition of highly unsafe structures has begun with the support of the Sindh Building Control Authority (SBCA). Commissioner Karachi Syed Hassan Naqvi has submitted a prog…",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "NCCIA arrests 14 in petrol pumps scam",
-   "url": "https://www.brecorder.com/news/40451179/nccia-arrests-14-in-petrol-pumps-scam",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) in various raids in Lahore arrested 14 involved in petrol pumps scam, officials said. The NCCIA conducted raids at Wapda Town and Gulshan Ravi and arrested petrol pump owners and other accused involved in a scam in which 400 million rupees fleeced from petro…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Profit-taking drags PSX below 178,000",
    "url": "https://www.dawn.com/news/2047544/profit-taking-drags-psx-below-178000",
    "source": "Dawn",
@@ -107,19 +133,6 @@
    "source": "Dawn",
    "published": "2026-11-28T00:02:17+00:00",
    "summary": "BEIJING: Federal Minister for Planning, Development and Special Initiatives Ahsan Iqbal has sought China’s support for preferential, zero-tariff access for Pakistani goods to its market, aiming to increase Pakistan’s annual exports to China from around $3 billion to $20-25 billion. The proposal was discussed during a m…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Exporters embrace change to secure EU access",
-   "url": "https://tribune.com.pk/story/2642705/exporters-embrace-change-to-secure-eu-access",
-   "source": "The Express Tribune",
-   "published": "2026-11-27T19:23:58+00:00",
-   "summary": "German importers welcome Pakistani businesses' willingness to adopt modern practices",
    "image": null,
    "topics": [
     "Economy"
@@ -221,30 +234,71 @@
    "domestic": true
   },
   {
-   "title": "Stocks falter on geopolitical uncertainty",
-   "url": "https://www.dawn.com/news/2047125/stocks-falter-on-geopolitical-uncertainty",
-   "source": "Dawn",
-   "published": "2026-11-26T03:42:20+00:00",
-   "summary": "KARACHI: Nervousn­ess gripped the Pakistan Stock Exchange (PSX) on Wednesday. Despite a positive opening, the benchmark KSE-100 index failed to sustain its recovery as investors took profits amid mounting regi­onal concerns and domestic political tensions, overlooking the likely appr­oval of a $1.12 billion disbu­rseme…",
+   "title": "Swiss vote on easing weapons exports in test of neutrality",
+   "url": "https://www.brecorder.com/news/40451243/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality",
+   "source": "Business Recorder",
+   "published": "2026-11-29T06:33:29+00:00",
+   "summary": "ZURICH: Swiss voters will decide on Sunday whether to ease restrictions on weapons exports, a sensitive issue touching the country’s traditional ​neutrality and the future of its arms industry. Switzerland follows the ‌1907 Hague Conventions on neutrality, which prevent it participating in armed conflicts unless direct…",
    "image": null,
    "topics": [
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
+   "domestic": false
   },
   {
-   "title": "PM stresses IT potential for economic growth",
-   "url": "https://www.dawn.com/news/2047128/pm-stresses-it-potential-for-economic-growth",
-   "source": "Dawn",
-   "published": "2026-11-26T01:55:28+00:00",
-   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Wednesday reiterated the government’s commitment to harnessing Pakistan’s IT export potential as a key driver of economic growth and youth employment. He stressed that attracting domestic and foreign investment into the IT and IT-enabled services sectors remained a priority, …",
+   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+   "url": "https://www.brecorder.com/news/40451235/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
+   "source": "Business Recorder",
+   "published": "2026-11-29T05:40:44+00:00",
+   "summary": "Saudi Arabia’s air defences intercepted several projectiles fired towards the kingdom on Saturday, including a cruise missile aimed at Riyadh overnight and further attacks targeting the ​south, the Saudi-led coalition said, as the Houthis claimed attacks on Riyadh’s ‌King Khalid International Airport and energy infrast…",
    "image": null,
    "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong",
+   "url": "https://www.brecorder.com/news/40451232/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong",
+   "source": "Business Recorder",
+   "published": "2026-11-29T05:19:45+00:00",
+   "summary": "SYDNEY: New Zealand Prime Minister Christopher Luxon on Sunday held talks with the ​centrist Opportunity Party to try to keep ‌his ruling centre-right coalition in power after this month’s election failed to produce a clear winner. Luxon’s ​National Party is seeking the support ​of the Qiulae Wong-led Opportunity Party…",
+   "image": null,
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Kinnow exports begin; clearance directives issued to airports, seaports, border crossings nationwide",
+   "url": "https://www.dawn.com/news/2047851/kinnow-exports-begin-clearance-directives-issued-to-airports-seaports-border-crossings-nationwide",
+   "source": "Dawn",
+   "published": "2026-11-29T02:52:59+00:00",
+   "summary": null,
+   "image": null,
+   "topics": [
+    "Construction & projects",
     "Economy"
    ],
-   "relevant": false,
-   "domestic": true
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Govt asked to allow private wheat imports",
+   "url": "https://www.dawn.com/news/2047765/govt-asked-to-allow-private-wheat-imports",
+   "source": "Dawn",
+   "published": "2026-11-29T00:23:19+00:00",
+   "summary": "HYDERABAD: A leader of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to allow private wheat imports alongside public procurement, warning that the shortage is too severe for the Trading Corporation of Pakistan to manage alone. Adeel Siddiqui, a member of the FPCCI Executi…",
+   "image": null,
+   "topics": [
+    "Procurement",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "Govt takes step to draw lessons from China’s economic experience",
@@ -273,50 +327,38 @@
    "domestic": false
   },
   {
-   "title": "US inflation rises",
-   "url": "https://www.brecorder.com/news/40451172/us-inflation-rises",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "WASHINGTON: US inflation increased further in October, reinforcing expectations that the Federal Reserve could continue raising interest rates into early 2027. The Personal Consumption Expenditures Price Index rose 0.3 percent last month after an unrevised 0.5 percent gain in September, the Commerce Department’s Bureau…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Japan’s key services inflation gauge hits 36-year high",
-   "url": "https://www.brecorder.com/news/40451174/japans-key-services-inflation-gauge-hits-36-year-high",
-   "source": "Business Recorder",
-   "published": "2026-11-28T21:20:53+00:00",
-   "summary": "TOKYO: A key gauge of Japan’s service-sector inflation jumped 4.2 percent in October for the fastest annual pace since 1990, data showed on Wednesday, a sign of broadening price pressures that bolster the case for a near-term interest rate hike by the central bank. The year-on-year rise in the services producer price i…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "ECC raises wheat import to 2.5mt",
-   "url": "https://tribune.com.pk/story/2642702/ecc-raises-wheat-import-to-25mt",
+   "title": "FinMin seeks tax proposals from MUFAP",
+   "url": "https://tribune.com.pk/story/2642861/finmin-seeks-tax-proposals-from-mufap",
    "source": "The Express Tribune",
-   "published": "2026-11-27T19:23:58+00:00",
-   "summary": "Decision comes after price surge as some of public stocks found unfit for consumption",
+   "published": "2026-11-28T16:34:33+00:00",
+   "summary": "Assets under management reach Rs4.72tr; investor accounts at 1.94m",
    "image": null,
    "topics": [
-    "Economy"
+    "Budget & spending"
    ],
-   "relevant": false,
+   "relevant": true,
    "domestic": false
   },
   {
-   "title": "Govt asked to restore sugar export land routes",
-   "url": "https://tribune.com.pk/story/2642710/govt-asked-to-restore-sugar-export-land-routes",
+   "title": "Exports to China just 0.1% of its $3tr imports",
+   "url": "https://tribune.com.pk/story/2642866/exports-to-china-just-01-of-its-3tr-imports",
    "source": "The Express Tribune",
-   "published": "2026-11-27T19:23:58+00:00",
-   "summary": "Millers demand early cabinet nod for export of 416,000 tonnes",
+   "published": "2026-11-28T16:34:33+00:00",
+   "summary": "Minister seeks faster SEZ establishment under CPEC 2.0, zero-tariff access",
+   "image": null,
+   "topics": [
+    "Construction & projects",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Trade officers urged to clinch export deals",
+   "url": "https://tribune.com.pk/story/2642860/trade-officers-urged-to-clinch-export-deals",
+   "source": "The Express Tribune",
+   "published": "2026-11-28T16:34:33+00:00",
+   "summary": "Jam Kamal says expo discussions be converted into long-term partnerships",
    "image": null,
    "topics": [
     "Economy"
@@ -546,19 +588,6 @@
    "domestic": false
   },
   {
-   "title": "Euro zone bond yields rise as stocks bounce",
-   "url": "https://www.brecorder.com/news/40450943/euro-zone-bond-yields-rise-as-stocks-bounce",
-   "source": "Business Recorder",
-   "published": "2026-11-27T01:14:43+00:00",
-   "summary": "FRANKFURT: Euro zone bond yields climbed on Thursday after four straight sessions of declines, as a recovery in global stock markets and a rise in oil prices prompted investors to dial back demand for safe-haven assets. Markets showed little obvious reaction to the news that Spain’s Pablo Hernandez de Cos was set to be…",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX edges lower in range-bound session",
    "url": "https://tribune.com.pk/story/2642555/psx-edges-lower-in-range-bound-session",
    "source": "The Express Tribune",
@@ -643,19 +672,6 @@
    "source": "ARY News",
    "published": null,
    "summary": "Pakistan’s mobile phone imports surge 25.21% in October 2026",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Another imported wheat shipment arrives at KPT",
-   "url": "https://arynews.tv/another-imported-wheat-shipment-arrives-at-kpt",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Another imported wheat shipment arrives at KPT",
    "image": null,
    "topics": [
     "Economy"
