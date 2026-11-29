@@ -1,21 +1,73 @@
 {
- "generated": "2026-11-28T18:43:45+00:00",
- "count": 51,
- "relevant_count": 11,
+ "generated": "2026-11-29T00:17:02+00:00",
+ "count": 50,
+ "relevant_count": 9,
  "domestic_count": 18,
  "sources": {
   "Dawn": "ok (13)",
   "Business Recorder": "ok (15)",
-  "The Express Tribune": "ok (8)",
+  "The Express Tribune": "ok (7)",
   "ARY News": "ok (6)"
  },
  "stories": [
   {
-   "title": "SMEs: banks ordered to ease lending requirements",
-   "url": "https://www.brecorder.com/news/40451094/smes-banks-ordered-to-ease-lending-requirements",
+   "title": "Punjab supplies 656,000 subsidised flour bags",
+   "url": "https://www.brecorder.com/news/40451229/punjab-supplies-656000-subsidised-flour-bags",
    "source": "Business Recorder",
-   "published": "2026-11-28T05:34:51+00:00",
-   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Friday directed banks to ease lending requirements for small and medium-sized enterprises (SMEs), including allowing business cash flows and digital export records to serve as alternatives to conventional collateral. Chairing a meeting on improving access to finance for SMEs,…",
+   "published": "2026-11-28T21:20:54+00:00",
+   "summary": "LAHORE: The Punjab government supplied 656,475 bags of subsidised flour across the province on November 27, while action was taken against 25 flour mills for violations, Punjab Minister for Food Safety and Consumer Protection Salma Butt said on Saturday. In a statement issued today, the minister said subsidised flour w…",
+   "image": null,
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "JI blames ‘corruption system’ for Karachi’s civic woes",
+   "url": "https://www.brecorder.com/news/40451150/ji-blames-corruption-system-for-karachis-civic-woes",
+   "source": "Business Recorder",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "KARACHI: Jamaat-i-Islami (JI) Karachi chief Monem Zafar has held the Pakistan Peoples Party (PPP) and its “corruption system” in Sindh responsible for the decline of the city’s civic infrastructure. He accused the provincial government of usurping the city’s institutions and resources. He was addressing the inauguratio…",
+   "image": null,
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBCA, ABAD discuss steps to expedite projects",
+   "url": "https://www.brecorder.com/news/40451156/sbca-abad-discuss-steps-to-expedite-projects",
+   "source": "Business Recorder",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "KARACHI: Sindh Building Control Authority’s Director General Abid Saleem Qureshi and Association of Builders and Developers’ Chairman Hanif Gohar have discussed measures to facilitate construction activities, expedite project approvals and address administrative hurdles facing builders and developers in the city. The d…",
+   "image": null,
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "516 illegal buildings sealed; demolition of unsafe structures begins",
+   "url": "https://www.brecorder.com/news/40451166/516-illegal-buildings-sealed-demolition-of-unsafe-structures-begins",
+   "source": "Business Recorder",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "KARACHI: Karachi’s district administrations have sealed 516 unauthorised buildings as part of an ongoing crackdown on illegal construction and the demolition of highly unsafe structures has begun with the support of the Sindh Building Control Authority (SBCA). Commissioner Karachi Syed Hassan Naqvi has submitted a prog…",
+   "image": null,
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "NCCIA arrests 14 in petrol pumps scam",
+   "url": "https://www.brecorder.com/news/40451179/nccia-arrests-14-in-petrol-pumps-scam",
+   "source": "Business Recorder",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "LAHORE: The National Cyber Crime Investigation Agency (NCCIA) in various raids in Lahore arrested 14 involved in petrol pumps scam, officials said. The NCCIA conducted raids at Wapda Town and Gulshan Ravi and arrested petrol pump owners and other accused involved in a scam in which 400 million rupees fleeced from petro…",
    "image": null,
    "topics": [
     "Economy"
@@ -58,58 +110,6 @@
    "image": null,
    "topics": [
     "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "SNGPL shareholders approve 30pc cash dividend for FY25-26",
-   "url": "https://www.brecorder.com/news/40451082/sngpl-shareholders-approve-30pc-cash-dividend-for-fy25-26",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "LAHORE: The shareholders, at 62nd Annual General Meeting of Sui Northern Gas Pipelines Limited approved the annual audited financial statements for the financial year ended June 30, 2026. The company posted a profit before levy and income tax of Rs 34,656 million, an increase of approximately 42 percent over Rs 24,446 …",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "KMC City Council approves 34 resolutions",
-   "url": "https://www.brecorder.com/news/40451085/kmc-city-council-approves-34-resolutions",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "KARACHI: The Karachi Metropolitan Corporation (KMC) City Council on Friday approved 34 resolutions covering infrastructure development, healthcare, public land protection and municipal services, including Rs249.823 million for the rehabilitation of Burns Road Food Street and an annual grant of Rs100 million to Karachi …",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan, KSA and Turkiye condemn attacks by Houthis",
-   "url": "https://www.brecorder.com/news/40451095/pakistan-ksa-and-turkiye-condemn-attacks-by-houthis",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "ISLAMABAD: Pakistan, Saudi Arabia and Türkiye on Friday reaffirmed their commitment to collective defence, mutual solidarity and enhanced military cooperation, strongly condemning persistent attacks by the Houthi militia targeting civilians and civilian infrastructure in the Kingdom of Saudi Arabia. The three countries…",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "NAB launches probe into ‘irregularities’ in two power projects",
-   "url": "https://www.brecorder.com/news/40451096/nab-launches-probe-into-irregularities-in-two-power-projects",
-   "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "ISLAMABAD: The National Accountability Bureau (NAB) has initiated an inquiry into alleged irregularities in two major transmission-sector projects involving the Ministry of Energy (Power Division), National Grid Company (NGC) and other officials, seeking explanations and relevant inquiry reports from the Power Division…",
-   "image": null,
-   "topics": [
-    "Energy & power"
    ],
    "relevant": false,
    "domestic": true
@@ -247,37 +247,11 @@
    "domestic": true
   },
   {
-   "title": "WhatsApp announces new e-SIM feature for international travel",
-   "url": "https://www.brecorder.com/news/40451138/whatsapp-announces-new-e-sim-feature-for-international-travel",
+   "title": "Govt takes step to draw lessons from China’s economic experience",
+   "url": "https://www.brecorder.com/news/40451154/govt-takes-step-to-draw-lessons-from-chinas-economic-experience",
    "source": "Business Recorder",
-   "published": "2026-11-28T14:18:51+00:00",
-   "summary": "WhatsApp has announced a new feature that will let users buy and install a data e-SIM for international travel in a few taps, without leaving the app. Travellers around the world rely on WhatsApp for boarding passes, airport pick-ups and letting family know they have arrived safely, the company said in a statement earl…",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "S&P revises Hungary outlook to stable as fiscal risks ease",
-   "url": "https://www.brecorder.com/news/40451130/sampp-revises-hungary-outlook-to-stable-as-fiscal-risks-ease",
-   "source": "Business Recorder",
-   "published": "2026-11-28T10:10:40+00:00",
-   "summary": "BUDAPEST: Credit ratings agency S&P revised Hungary’s outlook to stable from negative, saying strong institutional and fiscal frameworks would ensure a steady decline in budget deficits over the next two years. The second outlook revision in two weeks follows six months of reforms by Prime Minister Peter Magyar that ha…",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Govt seeks follow-up with FoodAg buyers to secure export deals",
-   "url": "https://www.brecorder.com/news/40451128/govt-seeks-follow-up-with-foodag-buyers-to-secure-export-deals",
-   "source": "Business Recorder",
-   "published": "2026-11-28T10:01:32+00:00",
-   "summary": "Federal Minister for Commerce Jam Kamal Khan directed Pakistan’s Trade and Investment Officers (TIOs) to urgently follow up with international buyers met during the fourth FoodAg Pakistan exhibition and convert business discussions into export orders and long-term partnerships. Jam Kamal Khan held a post-exhibition rev…",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "BEIJING: Federal Minister for Planning, Development and Special Initiatives Professor Ahsan Iqbal on Saturday discussed research cooperation with China to develop a practical road-map for increasing Pakistan’s annual exports to over USD100 billion by 2035. During a meeting with Lu Hao, President of the Development Rese…",
    "image": null,
    "topics": [
     "Economy"
@@ -286,17 +260,42 @@
    "domestic": false
   },
   {
-   "title": "‘Apna Ghar’ lending target",
-   "url": "https://www.brecorder.com/news/40451076/apna-ghar-lending-target",
+   "title": "Food security, subject to availability",
+   "url": "https://www.brecorder.com/news/40451157/food-security-subject-to-availability",
    "source": "Business Recorder",
-   "published": "2026-11-27T21:09:37+00:00",
-   "summary": "EDITORIAL: While addressing a ceremony marking the disbursement of 112 billion rupees in loans under the housing scheme, Prime Minister Shehbaz Sharif declared that there would be no limit on the number of homes the government would finance for the deserving poor. A detailed national housing policy was launched in Marc…",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "EDITORIAL: It is a remarkable indictment of modern economic progress that the world can transform technology at breathtaking speed yet still struggles to make something as fundamental as food reliably affordable. The Food and Agriculture Organisation expects the global food import bill to reach USD2,267 billion in 2026…",
    "image": null,
    "topics": [
-    "Construction & projects",
     "Economy"
    ],
-   "relevant": true,
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US inflation rises",
+   "url": "https://www.brecorder.com/news/40451172/us-inflation-rises",
+   "source": "Business Recorder",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "WASHINGTON: US inflation increased further in October, reinforcing expectations that the Federal Reserve could continue raising interest rates into early 2027. The Personal Consumption Expenditures Price Index rose 0.3 percent last month after an unrevised 0.5 percent gain in September, the Commerce Department’s Bureau…",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Japan’s key services inflation gauge hits 36-year high",
+   "url": "https://www.brecorder.com/news/40451174/japans-key-services-inflation-gauge-hits-36-year-high",
+   "source": "Business Recorder",
+   "published": "2026-11-28T21:20:53+00:00",
+   "summary": "TOKYO: A key gauge of Japan’s service-sector inflation jumped 4.2 percent in October for the fastest annual pace since 1990, data showed on Wednesday, a sign of broadening price pressures that bolster the case for a near-term interest rate hike by the central bank. The year-on-year rise in the services producer price i…",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
@@ -318,19 +317,6 @@
    "source": "The Express Tribune",
    "published": "2026-11-27T19:23:58+00:00",
    "summary": "Millers demand early cabinet nod for export of 416,000 tonnes",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SPI inflation moderates to single digits",
-   "url": "https://tribune.com.pk/story/2642703/spi-inflation-moderates-to-single-digits",
-   "source": "The Express Tribune",
-   "published": "2026-11-27T19:23:58+00:00",
-   "summary": "Slows to 9.49% YoY; week-on-week prices of vegetables and fuel fall",
    "image": null,
    "topics": [
     "Economy"
