@@ -1,15 +1,54 @@
 {
- "generated": "2026-11-30T04:05:34+00:00",
- "count": 41,
+ "generated": "2026-11-30T16:01:09+00:00",
+ "count": 45,
  "relevant_count": 9,
- "domestic_count": 13,
+ "domestic_count": 14,
  "sources": {
-  "Dawn": "ok (16)",
-  "Business Recorder": "ok (12)",
-  "The Express Tribune": "ok (7)",
-  "ARY News": "ok (5)"
+  "Dawn": "ok (15)",
+  "Business Recorder": "ok (16)",
+  "The Express Tribune": "ok (6)",
+  "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "Committees formed for development of local currency bond market",
+   "url": "https://www.dawn.com/news/2048140/committees-formed-for-development-of-local-currency-bond-market",
+   "source": "Dawn",
+   "published": "2026-11-30T15:42:20+00:00",
+   "summary": "ISLAMABAD: The government on Monday constituted a steering committee and a technical committee for the development of the local currency bond market (LCBM) over a period of two years as required under the Intern­ational Monetary Fund (IMF) programme. In a notification, the Ministry of Finance said the seven-member stee…",
+   "image": "https://i.dawn.com/large/2026/11/302004442fae44a.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan rupee records gain against US dollar",
+   "url": "https://www.brecorder.com/news/40451308/pakistan-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-11-30T13:43:22+00:00",
+   "summary": "The Pakistani rupee continued its upward trajectory against the US dollar, registering another marginal gain on Monday. The local unit closed the day at 276.41, a gain of Re0.01 against the greenback. On Friday, the local unit closed at 276.42 against the greenback. Internationally, the dollar edged towards ​a 20-month…",
+   "image": "https://i.brecorder.com/large/2026/01/05053507e87e348.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "SBP to issue Rs100 coin to honour 25 years of microfinance NGO Akhuwat Foundation",
+   "url": "https://www.brecorder.com/news/40451288/sbp-to-issue-rs100-coin-to-honour-25-years-of-microfinance-ngo-akhuwat-foundation",
+   "source": "Business Recorder",
+   "published": "2026-11-30T09:53:41+00:00",
+   "summary": "The State Bank of Pakistan (SBP) will issue a Rs100 commemorative coin from Monday to mark 25 years of service by Akhuwat Foundation to the nation, the central bank said. “To recognise the social services rendered by Akhuwat Foundation to the nation, the Federal Government is pleased to issue a commemorative coin of Rs…",
+   "image": "https://i.brecorder.com/large/2026/11/301350279a9c8d1.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Stretching laws and regulations for vehicles beyond limits",
    "url": "https://www.dawn.com/news/2047836/stretching-laws-and-regulations-for-vehicles-beyond-limits",
@@ -128,19 +167,6 @@
    "domestic": true
   },
   {
-   "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40451026/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-11-27T14:49:29+00:00",
-   "summary": "The Pakistani rupee gained against the US dollar, appreciating 0.01% in the inter-bank market on Friday. The local unit closed the day at 276.42, a gain of Re0.03 against the greenback. On Thursday , the local unit closed at 276.45. Globally, the US dollar hovered below a 22-month peak in holiday-thinned trading on Fri…",
-   "image": "https://i.brecorder.com/large/2026/11/270750479edcfe5.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "SBP issues Rs200 commemorative coin to mark Mata Sahib Hasi Devi’s 200th birth anniversary",
    "url": "https://www.dawn.com/news/2047495/sbp-issues-rs200-commemorative-coin-to-mark-mata-sahib-hasi-devis-200th-birth-anniversary",
    "source": "Dawn",
@@ -167,17 +193,161 @@
    "domestic": true
   },
   {
-   "title": "PM Shehbaz orders gemstone labs upgrade",
-   "url": "https://www.dawn.com/news/2047350/pm-shehbaz-orders-gemstone-labs-upgrade",
-   "source": "Dawn",
-   "published": "2026-11-27T00:48:34+00:00",
-   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Thursday directed authorities to accelerate reforms in Pakistan’s gemstone sector, emphasising the need to establish international-standard laboratories, introduce modern mining techniques and develop a complete value chain to boost exports. Presiding over a review meeting, t…",
-   "image": "https://i.dawn.com/large/2024/08/271849374f5e346.png",
+   "title": "Oil gains but heads for first monthly loss since June on Middle East exports",
+   "url": "https://www.brecorder.com/news/40451259/oil-gains-but-heads-for-first-monthly-loss-since-june-on-middle-east-exports",
+   "source": "Business Recorder",
+   "published": "2026-11-30T15:50:51+00:00",
+   "summary": "LONDON: Oil prices rose on Monday, but were headed for their first monthly loss since June as Middle East producers pushed on with crude exports despite attacks on tankers in the Strait of Hormuz and strikes on Saudi energy facilities and ports. Brent crude futures were up 88 cents, or 0.9%, at $96.32 a barrel by 1350 …",
+   "image": "https://i.brecorder.com/large/2026/10/2707484120ec1ba.jpg",
    "topics": [
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
+   "domestic": false
+  },
+  {
+   "title": "KSE-100 sheds over 900 points as selling erases intra-day gains",
+   "url": "https://www.brecorder.com/news/40451272/kse-100-sheds-over-900-points-as-selling-erases-intra-day-gains",
+   "source": "Business Recorder",
+   "published": "2026-11-30T13:11:19+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Monday, with the benchmark KSE-100 Index shedding over 900 points as selling pressure in the latter hours wiped out early gains. The benchmark index started the session on a positive note, with buying activity helping it register gains and hittin…",
+   "image": "https://i.brecorder.com/large/2026/11/27142640bff388a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
+   "url": "https://www.brecorder.com/news/40451303/indian-rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint",
+   "source": "Business Recorder",
+   "published": "2026-11-30T11:37:22+00:00",
+   "summary": "MUMBAI: The Indian rupee logged its best monthly performance in eight years in November, as a turnaround in foreign buying of Indian stocks converged with sharply lower oil prices and the central bank holding off on dollar purchases to replenish FX reserves. The rupee closed at 92.30 per dollar, up 0.7% from its previo…",
+   "image": "https://i.brecorder.com/large/2022/09/20102628b456d27.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "SNGPL to set up LPG storage, bottling plant",
+   "url": "https://www.brecorder.com/news/40451290/sngpl-to-set-up-lpg-storage-bottling-plant",
+   "source": "Business Recorder",
+   "published": "2026-11-30T07:46:14+00:00",
+   "summary": "Sui Northern Gas Pipelines Limited (SNGPL) will set up an LPG storage and bottling plant through a wholly owned subsidiary after its board approved raising authorised capital to Rs10 billion. The state-owned company disclosed the development in a notice to the Pakistan Stock Exchange on Monday. “We hereby convey that t…",
+   "image": "https://i.brecorder.com/large/2026/11/210448358ebdba8.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Thai baht/US dollar weaker on Monday",
+   "url": "https://www.brecorder.com/news/40451289/thai-bahtus-dollar-weaker-on-monday",
+   "source": "Business Recorder",
+   "published": "2026-11-30T07:00:44+00:00",
+   "summary": "BANGKOK: The Thai baht weakened against the US dollar on Monday . At 0250 GMT, the baht was 0.13% lower at 33.95 versus the dollar, after trading in a range of 33.920 to 34.010. It ended the previous session at 33.905 per dollar, as per LSEG data.",
+   "image": "https://i.brecorder.com/large/2026/10/06110522285e208.gif",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Copper edges higher but heads for worst month in 15 years",
+   "url": "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years",
+   "source": "Business Recorder",
+   "published": "2026-11-30T06:58:16+00:00",
+   "summary": "SINGAPORE: Copper edged up on Monday , supported by a rebound in stock markets, but was still headed for its worst month in London in more than 15 years. Benchmark three-month copper on the London Metal Exchange was up 0.31% at $12,289 a metric ton by 0317 GMT. It was on track to close November more than 13% lower, for…",
+   "image": "https://i.brecorder.com/large/2026/01/261100488199ff1.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China's yuan hovers at 4-week high, set for 5th straight monthly rise",
+   "url": "https://www.brecorder.com/news/40451286/chinas-yuan-hovers-at-4-week-high-set-for-5th-straight-monthly-rise",
+   "source": "Business Recorder",
+   "published": "2026-11-30T06:49:35+00:00",
+   "summary": "SHANGHAI: China’s yuan hovered at a four-week high against a buoyant dollar on Monday , as year-end corporate demand for the local currency offset broad greenback strength in global markets. The Chinese currency was on track for a fifth monthly gain in November, but gains were marginal, after the central bank raised th…",
+   "image": "https://i.brecorder.com/large/2026/01/151045427d1257b.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "BOJ chief signals strong chance of December rate hike",
+   "url": "https://www.brecorder.com/news/40451283/boj-chief-signals-strong-chance-of-december-rate-hike",
+   "source": "Business Recorder",
+   "published": "2026-11-30T06:39:47+00:00",
+   "summary": "NAGOYA: Bank of Japan Governor Kazuo Ueda said on Monday the central bank would make “appropriate” policy decisions including at next month’s meeting, cementing the likelihood of an interest rate hike in mid-December. With underlying inflation having roughly achieved its 2% target, the central bank must focus on keepin…",
+   "image": "https://i.brecorder.com/large/2026/09/19033157d6a16fe.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Kuwait offers more December naphtha in FOB tender, document shows",
+   "url": "https://www.brecorder.com/news/40451281/kuwait-offers-more-december-naphtha-in-fob-tender-document-shows",
+   "source": "Business Recorder",
+   "published": "2026-11-30T06:32:24+00:00",
+   "summary": "NEW DELHI: Kuwait Petroleum Corp (KPC) has offered 50,000 metric tons of full-range naphtha via a tender on a free-on-board (FOB) basis from its ports, a document reviewed by Reuters showed on Monday. The cargo is set to load between December 11 and 12 from Kuwaiti ports, the tender, which closes on December 1, showed.…",
+   "image": "https://i.brecorder.com/large/2026/09/08111909180e187.webp",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "India bonds sink as traders fear larger move in RBI policy",
+   "url": "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy",
+   "source": "Business Recorder",
+   "published": "2026-11-30T06:16:11+00:00",
+   "summary": "MUMBAI: Indian government bonds extended losses early on Monday amid fears of a 50-basis-point rate hike this week, with growth data due later in the day adding to investor caution. Rebounding crude oil prices and central bank warnings of mounting food-price pressures have reignited inflation concerns, after retail inf…",
+   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Chinese banks to cut rate on interbank demand deposits, sources say",
+   "url": "https://www.brecorder.com/news/40451274/chinese-banks-to-cut-rate-on-interbank-demand-deposits-sources-say",
+   "source": "Business Recorder",
+   "published": "2026-11-30T06:00:22+00:00",
+   "summary": "Some major Chinese banks will lower the interest rate they pay on demand deposits from other financial institutions, people with knowledge of the matter said, in a move aimed at easing lenders’ cost pressure and freeing up capital to support the economy. Banks will set the benchmark rate on interbank demand deposits at…",
+   "image": "https://i.brecorder.com/large/2022/11/63630016315a1.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold poised for third monthly decline as focus shifts to US jobs data",
+   "url": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data",
+   "source": "Business Recorder",
+   "published": "2026-11-30T04:13:17+00:00",
+   "summary": "Gold prices ticked higher on Monday but were on ‌track for a third monthly fall, pressured by a stronger US dollar and a hawkish Federal Reserve, as investors awaited the US employment report for clues on the trajectory of US ​interest rates. Spot gold rose 0.6% to $3,673.99 per ounce by 0324 GMT, while US gold futures…",
+   "image": "https://i.brecorder.com/large/2026/11/300910439820482.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "Traders gauge scope of Indian rupee rally with equity flows; RBI rate path in focus",
@@ -220,11 +390,24 @@
   },
   {
    "title": "Oil heads for first monthly loss in five on Middle East exports",
-   "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
-   "source": "Business Recorder",
-   "published": "2026-11-30T02:48:13+00:00",
-   "summary": "SINGAPORE: Oil prices slipped on Monday , heading for their first monthly loss in ​five, as Middle East producers pushed on with crude exports despite attacks on tankers in the Strait ‌of Hormuz and hits on Saudi energy facilities and ports. Brent crude futures slipped 50 cents, or 0.52%, to $94.94 a barrel by 0129 GMT…",
-   "image": "https://i.brecorder.com/large/2026/10/2707484120ec1ba.jpg",
+   "url": "https://tribune.com.pk/story/2643122/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+   "source": "The Express Tribune",
+   "published": "2026-11-30T02:12:30+00:00",
+   "summary": "Oil prices rebound as Middle East exports continue despite attacks, but both benchmarks remain on losses",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US tariffs: road ahead for Pakistan",
+   "url": "https://tribune.com.pk/story/2643036/us-tariffs-road-ahead-for-pakistan",
+   "source": "The Express Tribune",
+   "published": "2026-11-29T16:21:51+00:00",
+   "summary": "Exporters can raise market share due to tariff advantage over competitors",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -259,19 +442,6 @@
    "domestic": false
   },
   {
-   "title": "Swiss vote on easing weapons exports in test of neutrality",
-   "url": "https://www.brecorder.com/news/40451243/swiss-vote-on-easing-weapons-exports-in-test-of-neutrality",
-   "source": "Business Recorder",
-   "published": "2026-11-29T06:33:29+00:00",
-   "summary": "ZURICH: Swiss voters will decide on Sunday whether to ease restrictions on weapons exports, a sensitive issue touching the country’s traditional ​neutrality and the future of its arms industry. Switzerland follows the ‌1907 Hague Conventions on neutrality, which prevent it participating in armed conflicts unless direct…",
-   "image": "https://i.brecorder.com/large/2026/11/29113104bc32741.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Kinnow exports begin; clearance directives issued to airports, seaports, border crossings nationwide",
    "url": "https://www.dawn.com/news/2047851/kinnow-exports-begin-clearance-directives-issued-to-airports-seaports-border-crossings-nationwide",
    "source": "Dawn",
@@ -297,46 +467,6 @@
     "Economy"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "FinMin seeks tax proposals from MUFAP",
-   "url": "https://tribune.com.pk/story/2642861/finmin-seeks-tax-proposals-from-mufap",
-   "source": "The Express Tribune",
-   "published": "2026-11-28T16:34:33+00:00",
-   "summary": "Assets under management reach Rs4.72tr; investor accounts at 1.94m",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Exports to China just 0.1% of its $3tr imports",
-   "url": "https://tribune.com.pk/story/2642866/exports-to-china-just-01-of-its-3tr-imports",
-   "source": "The Express Tribune",
-   "published": "2026-11-28T16:34:33+00:00",
-   "summary": "Minister seeks faster SEZ establishment under CPEC 2.0, zero-tariff access",
-   "image": null,
-   "topics": [
-    "Construction & projects",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Trade officers urged to clinch export deals",
-   "url": "https://tribune.com.pk/story/2642860/trade-officers-urged-to-clinch-export-deals",
-   "source": "The Express Tribune",
-   "published": "2026-11-28T16:34:33+00:00",
-   "summary": "Jam Kamal says expo discussions be converted into long-term partnerships",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -366,97 +496,6 @@
    "domestic": false
   },
   {
-   "title": "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy",
-   "url": "https://www.dawn.com/news/2047462/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy",
-   "source": "Dawn",
-   "published": "2026-11-27T13:26:27+00:00",
-   "summary": "Airline Norse Atlantic’s Norwegian operating unit has declared bankruptcy, the long-haul budget carrier said on Friday, succumbing to soaring fuel costs wrought by the war on Iran. Norse Atlantic ASA, which is listed on the Oslo Euronext Expand bourse, and other group companies are not part of the filing and are still …",
-   "image": "https://i.dawn.com/large/2026/11/2718254021b8e88.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "OPEC+ set to keep oil production targets steady, sources say",
-   "url": "https://www.brecorder.com/news/40451030/opec-set-to-keep-oil-production-targets-steady-sources-say",
-   "source": "Business Recorder",
-   "published": "2026-11-27T11:57:34+00:00",
-   "summary": "MOSCOW/LONDON: OPEC+ oil producers are set to keep first-quarter 2027 output targets unchanged at Sunday’s meeting, three sources told Reuters , with uncertainty over the Iran war and disagreements over capacity estimates clouding discussions. OPEC+ includes the Organization of the Petroleum Exporting Countries and all…",
-   "image": "https://i.brecorder.com/large/2026/04/2817411964a8b75.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Thai baht/US dollar steady on Friday",
-   "url": "https://www.brecorder.com/news/40451014/thai-bahtus-dollar-steady-on-friday",
-   "source": "Business Recorder",
-   "published": "2026-11-27T06:25:41+00:00",
-   "summary": "BANGKOK: The Thai baht was steady against the US dollar on Friday . At 0230 GMT, the baht was 0.01% higher at 34.03 versus the dollar, after trading in a range of 34.040 to 34.060. It ended the previous session at 34.035 per dollar, as per LSEG data.",
-   "image": "https://i.brecorder.com/large/2026/10/06110522285e208.gif",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Thailand's October exports rise 27.5% on year, highest in 5 years",
-   "url": "https://www.brecorder.com/news/40451011/thailands-october-exports-rise-275-on-year-highest-in-5-years",
-   "source": "Business Recorder",
-   "published": "2026-11-27T06:13:27+00:00",
-   "summary": "BANGKOK: Thailand’s customs-cleared exports rose 27.5% in October from a year earlier, the highest rate in five years, the commerce ministry said on Friday. The October reading was above the forecast increase of 26.2% in a Reuters poll. Imports rose 53.2% in October from a year earlier, compared with the poll’s forecas…",
-   "image": "https://i.brecorder.com/large/2026/11/271113033c3e25f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Yuan eases on tariff fears despite four-year fixing high",
-   "url": "https://www.brecorder.com/news/40451010/yuan-eases-on-tariff-fears-despite-four-year-fixing-high",
-   "source": "Business Recorder",
-   "published": "2026-11-27T06:08:09+00:00",
-   "summary": "HONG KONG: China’s yuan edged lower against the US dollar on Friday even as the central bank lifted its daily midpoint guidance to a fresh more than four-year high, curbed by a firm greenback on growing expectations of near-term rate hikes. Sentiment was also weighed by US President Donald Trump’s new tariff threat. Th…",
-   "image": "https://i.brecorder.com/large/2026/01/151045427d1257b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "India bonds decline ahead of fresh debt sale as elevated oil prices fan inflation worries",
-   "url": "https://www.brecorder.com/news/40451007/india-bonds-decline-ahead-of-fresh-debt-sale-as-elevated-oil-prices-fan-inflation-worries",
-   "source": "Business Recorder",
-   "published": "2026-11-27T05:54:34+00:00",
-   "summary": "MUMBAI: Indian government bonds tumbled in early deals on Friday, pinched by higher oil prices one week before the central bank’s monetary policy decision, while investors also remained cautious in the face of large fresh debt supply through the weekly auction. The benchmark 6.94% 2036 bond yield traded at 7.2696% as o…",
-   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "India-US trade deal is nearing completion, minister says",
-   "url": "https://www.brecorder.com/news/40451004/india-us-trade-deal-is-nearing-completion-minister-says",
-   "source": "Business Recorder",
-   "published": "2026-11-27T05:39:13+00:00",
-   "summary": "MUMBAI: India and the United States are close to wrapping up a long-anticipated trade deal, Trade Minister Piyush Goyal said on Friday, signalling progress in talks as both sides seek to avert higher US tariffs on Indian imports. The comments came after US Trade Representative Jamieson Greer said on Wednesday Washingto…",
-   "image": "https://i.brecorder.com/large/2026/03/0622022992eb85a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX edges lower in range-bound session",
    "url": "https://tribune.com.pk/story/2642555/psx-edges-lower-in-range-bound-session",
    "source": "The Express Tribune",
@@ -476,6 +515,32 @@
    "published": "2026-11-25T16:28:34+00:00",
    "summary": "Hits lowest level since Sept 2025 globally; rupee inches up",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock closes lower as KSE-100 index sheds over 900 points",
+   "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-sheds-over-900-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock closes lower as KSE-100 index sheds over 900 points",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks-1.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan plans easy loans for shrimp farmers to boost exports",
+   "url": "https://arynews.tv/pakistan-plans-easy-loans-for-shrimp-farmers-to-boost-exports",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan plans easy loans for shrimp farmers to boost exports",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Shrimps-farming-loans-Pakisan.jpg",
    "topics": [
     "Economy"
    ],
@@ -529,19 +594,6 @@
    "published": null,
    "summary": "Pakistan seeks zero-tariff access to Chinese market to boost exports to US$ 25bln",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Ahsan-Iqbal-1.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: Stock closes as KSE-100 index sheds 60 points",
-   "url": "https://arynews.tv/psx-stock-closes-as-kse-100-index-sheds-60-points",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PSX: Stock closes as KSE-100 index sheds 60 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/PSX.jpg",
    "topics": [
     "Economy"
    ],
