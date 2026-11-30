@@ -1,15 +1,28 @@
 {
- "generated": "2026-11-29T23:02:56+00:00",
- "count": 46,
- "relevant_count": 12,
- "domestic_count": 14,
+ "generated": "2026-11-30T04:05:34+00:00",
+ "count": 41,
+ "relevant_count": 9,
+ "domestic_count": 13,
  "sources": {
-  "Dawn": "ok (17)",
-  "Business Recorder": "ok (14)",
+  "Dawn": "ok (16)",
+  "Business Recorder": "ok (12)",
   "The Express Tribune": "ok (7)",
   "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Stretching laws and regulations for vehicles beyond limits",
+   "url": "https://www.dawn.com/news/2047836/stretching-laws-and-regulations-for-vehicles-beyond-limits",
+   "source": "Dawn",
+   "published": "2026-11-30T01:04:28+00:00",
+   "summary": "On Nov 16, the Federal Board of Revenue (FBR) settled a question that should never have needed settling twice. It rejected an appeal by a Japanese carmaker against Public Notice No. 02 of 2026, under which the Karachi Customs Classification Committee had classified range-extended electric vehicles (REEV) under PCT 8703…",
+   "image": "https://i.dawn.com/large/2025/11/090737157c6004e.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Trade deficit with nine states widens by 26pc",
    "url": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc",
@@ -167,32 +180,56 @@
    "domestic": true
   },
   {
-   "title": "FBR sets quota for solvent supplies",
-   "url": "https://www.dawn.com/news/2047352/fbr-sets-quota-for-solvent-supplies",
-   "source": "Dawn",
-   "published": "2026-11-27T00:48:34+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) on Thursday introduced a quota allocation mechanism for eligible manufacturers to import and locally procure white spirit and solvent oil without paying federal excise duty (FED). The new mechanism also provides for monitoring the consumption of these products, adjusting du…",
-   "image": "https://i.dawn.com/large/2026/08/01073835a15dc31.webp",
-   "topics": [
-    "Budget & spending",
-    "Procurement",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "PSX stays sluggish amid political tensions",
-   "url": "https://www.dawn.com/news/2047346/psx-stays-sluggish-amid-political-tensions",
-   "source": "Dawn",
-   "published": "2026-11-27T00:48:34+00:00",
-   "summary": "KARACHI: The Pakis­tan Stock Exchange (PSX) remained sluggish on Thursday, extending overnight bearish sentiment despite opening positively. Investors exercised caution amid mounting political tensions and a lack of positive triggers, fuelling uncertainty over the economic outlook. Topline Securities Ltd. said the mark…",
-   "image": "https://i.dawn.com/large/2024/11/24092253422b00e.jpg",
+   "title": "Traders gauge scope of Indian rupee rally with equity flows; RBI rate path in focus",
+   "url": "https://www.brecorder.com/news/40451267/traders-gauge-scope-of-indian-rupee-rally-with-equity-flows-rbi-rate-path-in-focus",
+   "source": "Business Recorder",
+   "published": "2026-11-30T03:22:29+00:00",
+   "summary": "MUMBAI: The Indian rupee is expected to open steady on Monday as traders assess foreign portfolio flows for clues on whether the currency’s ​rally has further room to run, ahead of the central ‌bank’s monetary policy decision later this week. The Indian rupee is expected to open in a 92.90-92.95 range, per traders, hav…",
+   "image": "https://i.brecorder.com/large/2026/11/3008200919b5eac.jpg",
    "topics": [
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
+   "domestic": false
+  },
+  {
+   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+   "url": "https://www.brecorder.com/news/40451260/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
+   "source": "Business Recorder",
+   "published": "2026-11-30T02:51:38+00:00",
+   "summary": "TOKYO: The dollar edged towards ​a 20-month high on Monday , buoyed by a reinvigorated AI-linked stock rally and bets ‌on tighter Federal Reserve policy. The US dollar index USD, which measures the currency against six major peers, rose slightly to 104.08 and was on track for a gain of more than 2% this month. In early…",
+   "image": "https://i.brecorder.com/large/2026/11/270750479edcfe5.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Uraan Pakistan: the long road ahead",
+   "url": "https://www.dawn.com/news/2047968/uraan-pakistan-the-long-road-ahead",
+   "source": "Dawn",
+   "published": "2026-11-30T02:50:03+00:00",
+   "summary": "To reach $100 billion in exports by 2035, Pakistan needs export growth of 12.6pc a year. Over the past decade it has managed 3.3pc. The gap has rightly drawn the attention of policymakers and academics. It is crucial to highlight the disconcerting trends and the grim conditions in the external trade sector. The ambitio…",
+   "image": "https://i.dawn.com/large/2021/09/613583bd70558.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Oil heads for first monthly loss in five on Middle East exports",
+   "url": "https://www.brecorder.com/news/40451259/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
+   "source": "Business Recorder",
+   "published": "2026-11-30T02:48:13+00:00",
+   "summary": "SINGAPORE: Oil prices slipped on Monday , heading for their first monthly loss in ​five, as Middle East producers pushed on with crude exports despite attacks on tankers in the Strait ‌of Hormuz and hits on Saudi energy facilities and ports. Brent crude futures slipped 50 cents, or 0.52%, to $94.94 a barrel by 0129 GMT…",
+   "image": "https://i.brecorder.com/large/2026/10/2707484120ec1ba.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
@@ -232,32 +269,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
-   "url": "https://www.brecorder.com/news/40451235/saudi-arabia-intercepts-missiles-as-houthis-claim-attacks-on-riyadh-airport-energy-sites",
-   "source": "Business Recorder",
-   "published": "2026-11-29T05:40:44+00:00",
-   "summary": "Saudi Arabia’s air defences intercepted several projectiles fired towards the kingdom on Saturday, including a cruise missile aimed at Riyadh overnight and further attacks targeting the ​south, the Saudi-led coalition said, as the Houthis claimed attacks on Riyadh’s ‌King Khalid International Airport and energy infrast…",
-   "image": "https://i.brecorder.com/large/2026/11/1510545079e8b74.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "New Zealand PM Luxon holds 'constructive' coalition talks with Opportunity's Wong",
-   "url": "https://www.brecorder.com/news/40451232/new-zealand-pm-luxon-holds-constructive-coalition-talks-with-opportunitys-wong",
-   "source": "Business Recorder",
-   "published": "2026-11-29T05:19:45+00:00",
-   "summary": "SYDNEY: New Zealand Prime Minister Christopher Luxon on Sunday held talks with the ​centrist Opportunity Party to try to keep ‌his ruling centre-right coalition in power after this month’s election failed to produce a clear winner. Luxon’s ​National Party is seeking the support ​of the Qiulae Wong-led Opportunity Party…",
-   "image": "https://i.brecorder.com/large/2026/11/29101800bb348a0.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -355,19 +366,6 @@
    "domestic": false
   },
   {
-   "title": "PSX: KSE-100 falls nearly 400 points on volatile trading",
-   "url": "https://www.brecorder.com/news/40451001/psx-kse-100-falls-nearly-400-points-on-volatile-trading",
-   "source": "Business Recorder",
-   "published": "2026-11-27T16:02:30+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) observed a volatile trading session on Friday, with the benchmark KSE-100 Index closing lower after remaining under pressure for most of the day, despite a recovery towards the trading end. The market opened around the previous closing level but faced selling pressure during the mornin…",
-   "image": "https://i.brecorder.com/large/2026/10/261007060efd62b.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Airline Norse Atlantic's Norwegian operating unit declares bankruptcy",
    "url": "https://www.dawn.com/news/2047462/airline-norse-atlantics-norwegian-operating-unit-declares-bankruptcy",
    "source": "Dawn",
@@ -452,71 +450,6 @@
    "published": "2026-11-27T05:39:13+00:00",
    "summary": "MUMBAI: India and the United States are close to wrapping up a long-anticipated trade deal, Trade Minister Piyush Goyal said on Friday, signalling progress in talks as both sides seek to avert higher US tariffs on Indian imports. The comments came after US Trade Representative Jamieson Greer said on Wednesday Washingto…",
    "image": "https://i.brecorder.com/large/2026/03/0622022992eb85a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Trump demands probe of GDP data released before midterms",
-   "url": "https://www.brecorder.com/news/40450997/trump-demands-probe-of-gdp-data-released-before-midterms",
-   "source": "Business Recorder",
-   "published": "2026-11-27T04:03:12+00:00",
-   "summary": "US President Donald Trump on Thursday demanded an immediate probe into what he alleged was a deliberate decision to release “fake” growth ​numbers before this month’s midterm elections. The US Commerce Department’s Bureau of Economic Analysis ‌on Wednesday revised third-quarter annualized growth up to 4.3% from the adv…",
-   "image": "https://i.brecorder.com/large/2026/11/27090056e9a2eda.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Mari­time Affairs minister urges seafood exporters to improve value-added product sales",
-   "url": "https://www.dawn.com/news/2047427/maritime-affairs-minister-urges-seafood-exporters-to-improve-value-added-product-sales",
-   "source": "Dawn",
-   "published": "2026-11-27T03:47:06+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/01/080824234db8c99.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Mercedes-Benz plans new China JV for local auto part supplies",
-   "url": "https://www.brecorder.com/news/40450991/mercedes-benz-plans-new-china-jv-for-local-auto-part-supplies",
-   "source": "Business Recorder",
-   "published": "2026-11-27T03:06:38+00:00",
-   "summary": "BEIJING: Mercedes-Benz plans to set ​up a new joint ‌venture in Beijing to procure passenger vehicle ​components for ​supply to its manufacturing venture ⁠with BAIC ​Motor, according to a ​filing with China’s market regulator on Friday. Under the ​arrangement, Mercedes-Benz China ​will hold a 70% stake ‌in ⁠the new com…",
-   "image": "https://i.brecorder.com/large/2026/11/270805163055316.webp",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee rally faces oil test; inflows, positive sentiment provide cushion",
-   "url": "https://www.brecorder.com/news/40450989/indian-rupee-rally-faces-oil-test-inflows-positive-sentiment-provide-cushion",
-   "source": "Business Recorder",
-   "published": "2026-11-27T03:01:34+00:00",
-   "summary": "MUMBAI: The Indian rupee’s recent rally faces a fresh test from rising oil prices , though sustained foreign inflows and positive sentiment towards local assets ​are expected to help cushion the currency. The Indian rupee is expected to ‌open largely flat, having settled at 92.4450 to the dollar on Thursday. The South …",
-   "image": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Shares find footing after bruising month, dollar set for third monthly gain",
-   "url": "https://www.brecorder.com/news/40450988/shares-find-footing-after-bruising-month-dollar-set-for-third-monthly-gain",
-   "source": "Business Recorder",
-   "published": "2026-11-27T02:58:13+00:00",
-   "summary": "SYDNEY: Asian shares were set to end a bruising month on a steadier note as a holiday lull offered some respite from AI jitters, while the ​dollar reigned supreme, riding a wave of safe-haven demand and rate hike bets towards a third month of gains. Oil prices were headed ‌for the first weekly rise in four on renewed c…",
-   "image": "https://i.brecorder.com/large/2026/11/260744392e806bf.jpg",
    "topics": [
     "Economy"
    ],
