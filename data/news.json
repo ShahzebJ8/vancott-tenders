@@ -1,15 +1,28 @@
 {
- "generated": "2026-11-30T16:01:09+00:00",
- "count": 45,
- "relevant_count": 9,
- "domestic_count": 14,
+ "generated": "2026-12-01T06:30:21+00:00",
+ "count": 44,
+ "relevant_count": 11,
+ "domestic_count": 8,
  "sources": {
-  "Dawn": "ok (15)",
+  "Dawn": "ok (11)",
   "Business Recorder": "ok (16)",
-  "The Express Tribune": "ok (6)",
+  "The Express Tribune": "ok (8)",
   "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "25 years of Akhuwat services: SBP to issue Rs100 commemorative coin",
+   "url": "https://www.brecorder.com/news/40451405/25-years-of-akhuwat-services-sbp-to-issue-rs100-commemorative-coin",
+   "source": "Business Recorder",
+   "published": "2026-11-30T23:11:44+00:00",
+   "summary": "KARACHI: The State Bank of Pakistan (SBP) to issue Rs. 100/- commemorative coin in recognition of 25 years of Akhuwat services to the nation. To recognize the social services rendered by Akhuwat Foundation to the Nation, the Federal Government is pleased to issue a commemorative coin of Rs. 100 denomination. The coin w…",
+   "image": "https://i.brecorder.com/large/2025/08/689d1b60279b7.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Committees formed for development of local currency bond market",
    "url": "https://www.dawn.com/news/2048140/committees-formed-for-development-of-local-currency-bond-market",
@@ -30,19 +43,6 @@
    "published": "2026-11-30T13:43:22+00:00",
    "summary": "The Pakistani rupee continued its upward trajectory against the US dollar, registering another marginal gain on Monday. The local unit closed the day at 276.41, a gain of Re0.01 against the greenback. On Friday, the local unit closed at 276.42 against the greenback. Internationally, the dollar edged towards ​a 20-month…",
    "image": "https://i.brecorder.com/large/2026/01/05053507e87e348.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "SBP to issue Rs100 coin to honour 25 years of microfinance NGO Akhuwat Foundation",
-   "url": "https://www.brecorder.com/news/40451288/sbp-to-issue-rs100-coin-to-honour-25-years-of-microfinance-ngo-akhuwat-foundation",
-   "source": "Business Recorder",
-   "published": "2026-11-30T09:53:41+00:00",
-   "summary": "The State Bank of Pakistan (SBP) will issue a Rs100 commemorative coin from Monday to mark 25 years of service by Akhuwat Foundation to the nation, the central bank said. “To recognise the social services rendered by Akhuwat Foundation to the nation, the Federal Government is pleased to issue a commemorative coin of Rs…",
-   "image": "https://i.brecorder.com/large/2026/11/301350279a9c8d1.webp",
    "topics": [
     "Economy"
    ],
@@ -115,90 +115,12 @@
    "domestic": true
   },
   {
-   "title": "Profit-taking drags PSX below 178,000",
-   "url": "https://www.dawn.com/news/2047544/profit-taking-drags-psx-below-178000",
-   "source": "Dawn",
-   "published": "2026-11-28T02:53:53+00:00",
-   "summary": "KARACHI: The Pakistan Stock Exchange (PSX) on Friday remained depressed as mounting political tensions continued to influence market sentiment, which turned cautious. Investors also took profits, pushing the benchmark KSE-100 index below the 178,000 mark at the close of the weekend session. Oil prices resumed their upw…",
-   "image": "https://i.dawn.com/large/2026/11/280753347c3b0c0.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Privatisation drive gains momentum",
-   "url": "https://www.dawn.com/news/2047550/privatisation-drive-gains-momentum",
-   "source": "Dawn",
-   "published": "2026-11-28T02:51:33+00:00",
-   "summary": "KARACHI: Work is underway on 17 major privatisation transactions, including nine power distribution companies, three major airports, financial institutions and the insurance sector, said Prime Minister’s Adviser on Privatisation and Chairman of the Privatisation Commission Muhammad Ali. The privatisation of PIA and Fir…",
-   "image": "https://i.dawn.com/large/2025/12/24142514f6b3719.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Ahsan seeks zero-tariff access to Chinese market",
-   "url": "https://www.dawn.com/news/2047560/ahsan-seeks-zero-tariff-access-to-chinese-market",
-   "source": "Dawn",
-   "published": "2026-11-28T00:02:17+00:00",
-   "summary": "BEIJING: Federal Minister for Planning, Development and Special Initiatives Ahsan Iqbal has sought China’s support for preferential, zero-tariff access for Pakistani goods to its market, aiming to increase Pakistan’s annual exports to China from around $3 billion to $20-25 billion. The proposal was discussed during a m…",
-   "image": "https://i.dawn.com/large/2021/11/6180cc5e8cdae.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Govt increases wheat import ceiling to curb price increases",
-   "url": "https://www.dawn.com/news/2047509/govt-increases-wheat-import-ceiling-to-curb-price-increases",
-   "source": "Dawn",
-   "published": "2026-11-27T18:51:24+00:00",
-   "summary": "ISLAMABAD: The government on Friday decided to increase the wheat import ceiling by 150 per cent to 2.5 million tonnes to check continuously rising prices of wheat and wheat flour in the market. The decision was taken at a hurriedly called and virtually conducted meeting of the Economic Coordination Committee (ECC) of …",
-   "image": "https://i.dawn.com/large/2017/12/5a40368f82c7e.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "SBP issues Rs200 commemorative coin to mark Mata Sahib Hasi Devi’s 200th birth anniversary",
-   "url": "https://www.dawn.com/news/2047495/sbp-issues-rs200-commemorative-coin-to-mark-mata-sahib-hasi-devis-200th-birth-anniversary",
-   "source": "Dawn",
-   "published": "2026-11-27T14:25:58+00:00",
-   "summary": "The State Bank of Pakistan (SBP) has issued a Rs200 commemorative coin to mark the 200th birth anniversary of Pujya Mata Sahib Hasi Devi, the bank said in a statement on Friday. Mata Sahib Hasi Devi was the fifth head of the historic Shadani Darbar located in the Hayat Pitafi area of Sukkur division’s Ghotki district. …",
-   "image": "https://i.dawn.com/large/2026/11/27190835c2a349b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Short-term inflation clocks in at 9.49pc driven by wheat flour prices",
-   "url": "https://www.dawn.com/news/2047490/short-term-inflation-clocks-in-at-949pc-driven-by-wheat-flour-prices",
-   "source": "Dawn",
-   "published": "2026-11-27T13:31:10+00:00",
-   "summary": "ISLAMABAD: Short-term inflation was recorded at 9.49 per cent year-on-year in the week ending on Nov 26, driven largely by wheat flour prices, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The index comprises 51 items, with prices collected from 50 markets in 17 cities, and i…",
-   "image": "https://i.dawn.com/large/2026/11/2718055282b535b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Oil gains but heads for first monthly loss since June on Middle East exports",
-   "url": "https://www.brecorder.com/news/40451259/oil-gains-but-heads-for-first-monthly-loss-since-june-on-middle-east-exports",
+   "title": "Indonesia January-October palm oil exports up 5.9% y/y, government data shows",
+   "url": "https://www.brecorder.com/news/40451516/indonesia-january-october-palm-oil-exports-up-59-yy-government-data-shows",
    "source": "Business Recorder",
-   "published": "2026-11-30T15:50:51+00:00",
-   "summary": "LONDON: Oil prices rose on Monday, but were headed for their first monthly loss since June as Middle East producers pushed on with crude exports despite attacks on tankers in the Strait of Hormuz and strikes on Saudi energy facilities and ports. Brent crude futures were up 88 cents, or 0.9%, at $96.32 a barrel by 1350 …",
-   "image": "https://i.brecorder.com/large/2026/10/2707484120ec1ba.jpg",
+   "published": "2026-12-01T06:20:46+00:00",
+   "summary": "JAKARTA: Indonesia exported 20.64 million metric tons of crude and refined palm oil from January to October, up 5.91% from a year earlier, statistics bureau data showed on Tuesday. The shipments were valued at $22.95 billion, up 13.59% from the same period last year. The bureau’s data excludes palm kernel oil, oleochem…",
+   "image": "https://i.brecorder.com/large/2025/09/0111452642c7026.webp",
    "topics": [
     "Economy"
    ],
@@ -206,12 +128,221 @@
    "domestic": false
   },
   {
-   "title": "KSE-100 sheds over 900 points as selling erases intra-day gains",
-   "url": "https://www.brecorder.com/news/40451272/kse-100-sheds-over-900-points-as-selling-erases-intra-day-gains",
+   "title": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
+   "url": "https://www.brecorder.com/news/40451515/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike",
    "source": "Business Recorder",
-   "published": "2026-11-30T13:11:19+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Monday, with the benchmark KSE-100 Index shedding over 900 points as selling pressure in the latter hours wiped out early gains. The benchmark index started the session on a positive note, with buying activity helping it register gains and hittin…",
-   "image": "https://i.brecorder.com/large/2026/11/27142640bff388a.webp",
+   "published": "2026-12-01T06:18:26+00:00",
+   "summary": "MUMBAI: I ndian government bonds recouped most of their opening losses on Tuesday as falling oil prices and a sharp rally in the rupee offset fears of an outsized central bank rate hike. The benchmark 6.94% 2036 bond yield was at 7.2990% as of 10:05 a.m. IST, against Monday’s close of 7.3027%. It had earlier risen to 7…",
+   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold steadies as markets await US jobs data",
+   "url": "https://www.brecorder.com/news/40451512/gold-steadies-as-markets-await-us-jobs-data",
+   "source": "Business Recorder",
+   "published": "2026-12-01T06:05:46+00:00",
+   "summary": "Gold prices steadied on Tuesday , paring back losses after dropping 1% earlier in the session, as investors awaited a slew of US jobs data for further clues on the Federal Reserve’s interest rate trajectory. Spot gold was little changed at $3,628.79 per ounce by 0424 GMT, after posting a decline of 6.4% last month. US …",
+   "image": "https://i.brecorder.com/large/2026/11/300910439820482.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan, IFC explore collaboration on privatisation, infrastructure",
+   "url": "https://www.brecorder.com/news/40451511/pakistan-ifc-explore-collaboration-on-privatisation-infrastructure",
+   "source": "Business Recorder",
+   "published": "2026-12-01T05:59:29+00:00",
+   "summary": "Pakistan sought support from the International Finance Corporation (IFC), a member of the World Bank Group, to expand its public-private partnership (PPP) pipeline and advance the privatisation of power distribution companies. The development followed a meeting on Tuesday between Muhammad Ali, Adviser to the Prime Mini…",
+   "image": "https://i.brecorder.com/large/2026/12/01105639aed5487.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "FBR misses collection target by Rs230bn for first five months of FY2027",
+   "url": "https://www.dawn.com/news/2048298/fbr-misses-collection-target-by-rs230bn-for-first-five-months-of-fy2027",
+   "source": "Dawn",
+   "published": "2026-12-01T04:58:56+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2023/03/08075543a535616.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX: stocks surge, KSE-100 gains over 500 points",
+   "url": "https://www.brecorder.com/news/40451509/psx-stocks-surge-kse-100-gains-over-500-points",
+   "source": "Business Recorder",
+   "published": "2026-12-01T04:55:16+00:00",
+   "summary": "Buying sentiment was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 500 points during the opening minutes of trading on Tuesday. At 9:40am, the benchmark KSE-100 Index hovered at 177,293.58, up 554.42 points or 0.31%. Buying was observed in key sectors, including automobile…",
+   "image": "https://i.brecorder.com/large/2026/01/10045116b8ba411.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Japan manufacturing growth picks up in November, PMI shows",
+   "url": "https://www.brecorder.com/news/40451506/japan-manufacturing-growth-picks-up-in-november-pmi-shows",
+   "source": "Business Recorder",
+   "published": "2026-12-01T04:05:55+00:00",
+   "summary": "TOKYO: Japan’s manufacturing sector picked up growth in November as output and new orders strengthened, helped by a surge in export demand, ​a business survey showed on Tuesday. The S&P Global Japan Manufacturing Purchasing ‌Managers’ Index (PMI) rose to 53.6 in November from 53.3 in October, when it reached a seven-mo…",
+   "image": "https://i.brecorder.com/large/2026/12/01090343056b551.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Tax deadline extension in AJK sought",
+   "url": "https://www.dawn.com/news/2048240/tax-deadline-extension-in-ajk-sought",
+   "source": "Dawn",
+   "published": "2026-12-01T03:38:08+00:00",
+   "summary": "MUZAFFARABAD: Tr­a­ders, lawyers and tax practitioners in Azad Jam­mu and Kashmir have urged authorities to extend the Nov 30 deadline for filing income tax returns, citing internet shutdowns and technical problems with the region’s online tax system. The demands have come against the backdrop of months-long internet d…",
+   "image": "https://i.dawn.com/large/2016/04/57090e1732a11.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
+   "url": "https://www.brecorder.com/news/40451500/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment",
+   "source": "Business Recorder",
+   "published": "2026-12-01T03:09:26+00:00",
+   "summary": "Indian shares are likely to open little changed on Tuesday after a robust November, with sustained foreign flows, easing oil prices and strong domestic growth backing sentiment ahead of the central ​bank’s policy decision later this week. GIFT Nifty futures were at 26,094 points as of ‌7:51 a.m. IST, indicating a muted…",
+   "image": "https://i.brecorder.com/large/2026/11/30075510309b93c.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee likely to extend rally as corporate dollar sales bolster inflows",
+   "url": "https://www.brecorder.com/news/40451499/indian-rupee-likely-to-extend-rally-as-corporate-dollar-sales-bolster-inflows",
+   "source": "Business Recorder",
+   "published": "2026-12-01T03:06:50+00:00",
+   "summary": "MUMBAI: The Indian rupee’s rally is expected to extend into December on Tuesday , as strong foreign buying of domestic stocks ​and a pickup in corporate dollar sales keep the currency at ‌its strongest level in over eight months. The Indian rupee is expected to open around 92.20 per dollar, traders said, having settled…",
+   "image": "https://i.brecorder.com/large/2026/12/0108042577e8484.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Dollar hovers near 20-month high ahead of US labour data",
+   "url": "https://www.brecorder.com/news/40451498/dollar-hovers-near-20-month-high-ahead-of-us-labour-data",
+   "source": "Business Recorder",
+   "published": "2026-12-01T03:03:34+00:00",
+   "summary": "SINGAPORE: The US dollar held near a 20-month high on Tuesday after clocking its strongest monthly ​gain since July 2025, as traders positioned for key US labour data ahead of a Federal Reserve ‌meeting next week where markets have priced in a rate increase. The euro bought $1.0885, hovering near its lowest level since…",
+   "image": "https://i.brecorder.com/large/2026/12/010802279869f8d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+   "url": "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
+   "source": "Business Recorder",
+   "published": "2026-12-01T03:00:43+00:00",
+   "summary": "TOKYO: Asian stocks were mixed on Tuesday while rising US bond yields supported the dollar as a new month began ​with markets focused on the outlook for Federal Reserve policy and the AI trade. Tech shares spurred a solid end ‌to November for Wall Street, capping a volatile month. Investor faith in the AI infrastructur…",
+   "image": "https://i.brecorder.com/large/2026/11/260744392e806bf.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Marginal prices stay high",
+   "url": "https://www.brecorder.com/news/40451404/marginal-prices-stay-high",
+   "source": "Business Recorder",
+   "published": "2026-11-30T23:50:29+00:00",
+   "summary": "Pakistan’s grid now runs on two prices. Between April and October 2026, the hourly marginal price averaged Rs35.0/kWh, more than double the Rs16.8 of the same months in 2025. The average hides the real story: the cheapest hours barely moved, while the costliest hours doubled. Solar has put a floor under the day. Fuel i…",
+   "image": "https://i.brecorder.com/large/2025/05/683b5ea3eb3d3.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "FBR tax shortfall hits Rs230b in five months",
+   "url": "https://tribune.com.pk/story/2643212/fbr-tax-shortfall-hits-rs230b-in-five-months",
+   "source": "The Express Tribune",
+   "published": "2026-11-30T16:43:19+00:00",
+   "summary": "Faces Rs2tr collection target in December to meet IMF's binding Rs7.022tr first-half condition",
+   "image": null,
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Govt, IFC eye private investment to create jobs",
+   "url": "https://tribune.com.pk/story/2643210/govt-ifc-eye-private-investment-to-create-jobs",
+   "source": "The Express Tribune",
+   "published": "2026-11-30T16:43:19+00:00",
+   "summary": "Talks focus on infrastructure partnerships, power sector reforms, SME and farm credit",
+   "image": null,
+   "topics": [
+    "Construction & projects",
+    "Energy & power"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Gold gains Rs1,000 as investors await US data",
+   "url": "https://tribune.com.pk/story/2643215/gold-gains-rs1000-as-investors-await-us-data",
+   "source": "The Express Tribune",
+   "published": "2026-11-30T16:43:19+00:00",
+   "summary": "Globally, bullion weakens ahead of Fed decision; rupee inches up",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan, Uzbekistan target $2b trade by 2030",
+   "url": "https://tribune.com.pk/story/2643218/pakistan-uzbekistan-target-2b-trade-by-2030",
+   "source": "The Express Tribune",
+   "published": "2026-11-30T16:43:19+00:00",
+   "summary": "KCCI, Uzbek exporters sign MoU to identify trade opportunities",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Shrimp export target set at $107.5m",
+   "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
+   "source": "The Express Tribune",
+   "published": "2026-11-30T16:43:19+00:00",
+   "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -229,20 +360,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SNGPL to set up LPG storage, bottling plant",
-   "url": "https://www.brecorder.com/news/40451290/sngpl-to-set-up-lpg-storage-bottling-plant",
-   "source": "Business Recorder",
-   "published": "2026-11-30T07:46:14+00:00",
-   "summary": "Sui Northern Gas Pipelines Limited (SNGPL) will set up an LPG storage and bottling plant through a wholly owned subsidiary after its board approved raising authorised capital to Rs10 billion. The state-owned company disclosed the development in a notice to the Pakistan Stock Exchange on Monday. “We hereby convey that t…",
-   "image": "https://i.brecorder.com/large/2026/11/210448358ebdba8.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -311,71 +428,6 @@
    "domestic": false
   },
   {
-   "title": "India bonds sink as traders fear larger move in RBI policy",
-   "url": "https://www.brecorder.com/news/40451276/india-bonds-sink-as-traders-fear-larger-move-in-rbi-policy",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:16:11+00:00",
-   "summary": "MUMBAI: Indian government bonds extended losses early on Monday amid fears of a 50-basis-point rate hike this week, with growth data due later in the day adding to investor caution. Rebounding crude oil prices and central bank warnings of mounting food-price pressures have reignited inflation concerns, after retail inf…",
-   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Chinese banks to cut rate on interbank demand deposits, sources say",
-   "url": "https://www.brecorder.com/news/40451274/chinese-banks-to-cut-rate-on-interbank-demand-deposits-sources-say",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:00:22+00:00",
-   "summary": "Some major Chinese banks will lower the interest rate they pay on demand deposits from other financial institutions, people with knowledge of the matter said, in a move aimed at easing lenders’ cost pressure and freeing up capital to support the economy. Banks will set the benchmark rate on interbank demand deposits at…",
-   "image": "https://i.brecorder.com/large/2022/11/63630016315a1.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold poised for third monthly decline as focus shifts to US jobs data",
-   "url": "https://www.brecorder.com/news/40451271/gold-poised-for-third-monthly-decline-as-focus-shifts-to-us-jobs-data",
-   "source": "Business Recorder",
-   "published": "2026-11-30T04:13:17+00:00",
-   "summary": "Gold prices ticked higher on Monday but were on ‌track for a third monthly fall, pressured by a stronger US dollar and a hawkish Federal Reserve, as investors awaited the US employment report for clues on the trajectory of US ​interest rates. Spot gold rose 0.6% to $3,673.99 per ounce by 0324 GMT, while US gold futures…",
-   "image": "https://i.brecorder.com/large/2026/11/300910439820482.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Traders gauge scope of Indian rupee rally with equity flows; RBI rate path in focus",
-   "url": "https://www.brecorder.com/news/40451267/traders-gauge-scope-of-indian-rupee-rally-with-equity-flows-rbi-rate-path-in-focus",
-   "source": "Business Recorder",
-   "published": "2026-11-30T03:22:29+00:00",
-   "summary": "MUMBAI: The Indian rupee is expected to open steady on Monday as traders assess foreign portfolio flows for clues on whether the currency’s ​rally has further room to run, ahead of the central ‌bank’s monetary policy decision later this week. The Indian rupee is expected to open in a 92.90-92.95 range, per traders, hav…",
-   "image": "https://i.brecorder.com/large/2026/11/3008200919b5eac.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
-   "url": "https://www.brecorder.com/news/40451260/dollar-hovers-near-20-month-high-on-ai-rally-hawkish-fed-bets",
-   "source": "Business Recorder",
-   "published": "2026-11-30T02:51:38+00:00",
-   "summary": "TOKYO: The dollar edged towards ​a 20-month high on Monday , buoyed by a reinvigorated AI-linked stock rally and bets ‌on tighter Federal Reserve policy. The US dollar index USD, which measures the currency against six major peers, rose slightly to 104.08 and was on track for a gain of more than 2% this month. In early…",
-   "image": "https://i.brecorder.com/large/2026/11/270750479edcfe5.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Uraan Pakistan: the long road ahead",
    "url": "https://www.dawn.com/news/2047968/uraan-pakistan-the-long-road-ahead",
    "source": "Dawn",
@@ -386,59 +438,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Oil heads for first monthly loss in five on Middle East exports",
-   "url": "https://tribune.com.pk/story/2643122/oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T02:12:30+00:00",
-   "summary": "Oil prices rebound as Middle East exports continue despite attacks, but both benchmarks remain on losses",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US tariffs: road ahead for Pakistan",
-   "url": "https://tribune.com.pk/story/2643036/us-tariffs-road-ahead-for-pakistan",
-   "source": "The Express Tribune",
-   "published": "2026-11-29T16:21:51+00:00",
-   "summary": "Exporters can raise market share due to tariff advantage over competitors",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-   "url": "https://www.brecorder.com/news/40451250/opec-set-to-keep-oil-output-unchanged-as-iran-war-capacity-rifts-persist",
-   "source": "Business Recorder",
-   "published": "2026-11-29T09:11:31+00:00",
-   "summary": "LONDON: OPEC+ is set to keep oil output targets unchanged in the first three months of 2027 at its meeting on Sunday, people with ​knowledge of the discussion said, as the Iran war disrupts Gulf ‌exports and its members argue over how much they are able to produce. The war and disagreements over production capacity thr…",
-   "image": "https://i.brecorder.com/large/2026/11/2914075805975fd.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "India says VW's claim rivals import car parts the same way is 'misleading'",
-   "url": "https://www.brecorder.com/news/40451246/india-says-vws-claim-rivals-import-car-parts-the-same-way-is-misleading",
-   "source": "Business Recorder",
-   "published": "2026-11-29T08:49:09+00:00",
-   "summary": "NEW DELHI: India says Volkswagen has made “misleading” claims about the practices of rivals including Mercedes-Benz to argue they also ‌pay lower tariffs on imports of car parts, as the government demands a record $1.2 billion in back taxes. Indian tax authorities in 2024 accused Volkswagen of importing hundreds of par…",
-   "image": "https://i.brecorder.com/large/2026/11/29134821436bff4.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -501,19 +500,6 @@
    "source": "The Express Tribune",
    "published": "2026-11-26T16:21:16+00:00",
    "summary": "KSE-100 settles at 178,061 after marginal 61-point decline",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold loses Rs11,500 amid US inflation fears",
-   "url": "https://tribune.com.pk/story/2642345/gold-loses-rs11500-amid-us-inflation-fears",
-   "source": "The Express Tribune",
-   "published": "2026-11-25T16:28:34+00:00",
-   "summary": "Hits lowest level since Sept 2025 globally; rupee inches up",
    "image": null,
    "topics": [
     "Economy"
