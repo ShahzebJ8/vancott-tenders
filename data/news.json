@@ -1,22 +1,156 @@
 {
- "generated": "2026-12-01T06:30:21+00:00",
- "count": 44,
- "relevant_count": 11,
- "domestic_count": 8,
+ "generated": "2026-12-02T03:22:50+00:00",
+ "count": 49,
+ "relevant_count": 15,
+ "domestic_count": 14,
  "sources": {
   "Dawn": "ok (11)",
-  "Business Recorder": "ok (16)",
+  "Business Recorder": "ok (18)",
   "The Express Tribune": "ok (8)",
-  "ARY News": "ok (6)"
+  "ARY News": "ok (5)"
  },
  "stories": [
   {
-   "title": "25 years of Akhuwat services: SBP to issue Rs100 commemorative coin",
-   "url": "https://www.brecorder.com/news/40451405/25-years-of-akhuwat-services-sbp-to-issue-rs100-commemorative-coin",
+   "title": "PSX bounces back after overnight losses",
+   "url": "https://www.dawn.com/news/2048466/psx-bounces-back-after-overnight-losses",
+   "source": "Dawn",
+   "published": "2026-12-02T03:03:58+00:00",
+   "summary": "KARACHI: Despite rising oil prices amid growing geopolitical uncertainty, the Pakistan Stock Exchange (PSX) recouped some of its overnight losses as investors cherry-picked stocks at attractive valuations. The benchmark index closed above 177,500 points on the first day of the calendar year’s final month. Topline Secur…",
+   "image": "https://i.dawn.com/large/2026/04/0118242012466bd.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PM’s adviser urges faster privatisation, wider PPP role",
+   "url": "https://www.dawn.com/news/2048473/pms-adviser-urges-faster-privatisation-wider-ppp-role",
+   "source": "Dawn",
+   "published": "2026-12-02T03:01:17+00:00",
+   "summary": "ISLAMABAD: Adviser to the Prime Minister on Privatisation Muhammad Ali has emphasised the need to accelerate the privatisation programme and promote public-private partnerships (PPPs) to ease the fiscal burden on taxpayers and attract investment. Speaking during a panel discussion on ‘Unlocking State Assets: Privatisat…",
+   "image": "https://i.dawn.com/large/2026/12/02075932d889452.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Power sector monitoring system goes live",
+   "url": "https://www.dawn.com/news/2048474/power-sector-monitoring-system-goes-live",
+   "source": "Dawn",
+   "published": "2026-12-02T02:00:00+00:00",
+   "summary": "ISLAMABAD: NationalGrid-Pakistan (NGP) on Tuesday put the $145 million Supervisory Control and Data Acquisition (SCADA-III) project into operation, upgrading and modernising telecommunications infrastructure across the country’s power system. Funded by the Asian Development Bank (ADB), the project has been completed at…",
+   "image": "https://i.dawn.com/large/2018/12/5c11caf220323.jpg",
+   "topics": [
+    "Construction & projects",
+    "Energy & power"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "IMF, industry clash over trade liberalisation",
+   "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation",
+   "source": "Dawn",
+   "published": "2026-12-02T01:59:05+00:00",
+   "summary": "• Businesses warn tariff cuts will undermine local manufacturing • IMF calls for trade liberalisation and genuine competition to attract investment • Business leaders seek long-term policies and competitive energy tariffs • State minister hints at abolishing super tax in next budget ISLAMABAD: The Interna­tional Moneta…",
+   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Injunction against coal procurement bidding: Appellate court asks civil court to decide plea in 7 days",
+   "url": "https://www.brecorder.com/news/40451649/injunction-against-coal-procurement-bidding-appellate-court-asks-civil-court-to-decide-plea-in-7-days",
    "source": "Business Recorder",
-   "published": "2026-11-30T23:11:44+00:00",
-   "summary": "KARACHI: The State Bank of Pakistan (SBP) to issue Rs. 100/- commemorative coin in recognition of 25 years of Akhuwat services to the nation. To recognize the social services rendered by Akhuwat Foundation to the Nation, the Federal Government is pleased to issue a commemorative coin of Rs. 100 denomination. The coin w…",
-   "image": "https://i.brecorder.com/large/2025/08/689d1b60279b7.jpg",
+   "published": "2026-12-01T23:43:29+00:00",
+   "summary": "ISLAMABAD: An appellate court in Islamabad has directed a civil court to decide within seven days an application seeking an interim injunction against coal procurement bidding for the Sahiwal Coal Power Plant, prolonging uncertainty over the procurement process amid concerns about timely fuel availability. In an order …",
+   "image": "https://i.brecorder.com/large/2026/03/0708263858d2c16.webp",
+   "topics": [
+    "Energy & power",
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PTI assails govt over move to raise wheat import ceiling",
+   "url": "https://www.brecorder.com/news/40451650/pti-assails-govt-over-move-to-raise-wheat-import-ceiling",
+   "source": "Business Recorder",
+   "published": "2026-12-01T23:43:29+00:00",
+   "summary": "ISLAMABAD: Pakistan Tehreek-e-Insaf (PTI) on Tuesday blasted the government over its decision to raise the wheat import ceiling for 2026-27 fiscal year to 2.5 million tonnes from 1 million, warning that the move could threaten food security and expose deeper flaws in agricultural policy. In a statement, PTI spokesman S…",
+   "image": "https://i.brecorder.com/large/2023/03/640d1d634137f.jpg",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Violation in NA-77 by-poll: Two more PML-N lawmakers tender apologies to ECP",
+   "url": "https://www.brecorder.com/news/40451651/violation-in-na-77-by-poll-two-more-pml-n-lawmakers-tender-apologies-to-ecp",
+   "source": "Business Recorder",
+   "published": "2026-12-01T23:43:29+00:00",
+   "summary": "ISLAMABAD: Over 10 days after Information Minister Atta Tarar tendered an unconditional apology to the Election Commission of Pakistan (ECP) over alleged violation of the electoral code of conduct in a by-election on a National Assembly seat last month, two other lawmakers from the ruling PML-N followed the course on T…",
+   "image": "https://i.brecorder.com/large/2026/03/1401172039a423c.webp",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "FBR has not uploaded Form ATL-U yet",
+   "url": "https://www.brecorder.com/news/40451660/fbr-has-not-uploaded-form-atl-u-yet",
+   "source": "Business Recorder",
+   "published": "2026-12-01T23:43:29+00:00",
+   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has not yet uploaded the new form or undertaking (Form ATL-U) for non-filers or late filers to become active taxpayers without paying a Rs 25,000 surcharge, provided they commit not to purchase property for the next six months. The FBR has issued a new undertaking (Form ATL…",
+   "image": "https://i.brecorder.com/large/2025/12/310118429a01896.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Customs values of dry battery cells revised",
+   "url": "https://www.brecorder.com/news/40451664/customs-values-of-dry-battery-cells-revised",
+   "source": "Business Recorder",
+   "published": "2026-12-01T23:43:29+00:00",
+   "summary": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has upwardly revised customs values of dry battery cells, including alkaline-based cells imported from China and other origins. A new valuation ruling number 2135 of 2026 issued on Tuesday revealed that the dry battery cells have been divided into three …",
+   "image": "https://i.brecorder.com/large/2023/01/63c0a6cabfde9.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "November inflation edges up to 9.7pc, reversing two-month decline",
+   "url": "https://www.dawn.com/news/2048349/november-inflation-edges-up-to-97pc-reversing-two-month-decline",
+   "source": "Dawn",
+   "published": "2026-12-01T14:27:46+00:00",
+   "summary": "ISLAMABAD: Inflation edged up to 9.7 per cent in November from 9.6pc a month earlier as rising food prices and electricity charges continued to weigh on household budgets, the Pakistan Bureau of Statistics said on Tuesday. The slight increase in November reversed the two-month declining trend despite a substantial decl…",
+   "image": "https://i.dawn.com/large/2026/12/01190039982bf4b.webp",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan rupee records gain against US dollar",
+   "url": "https://www.brecorder.com/news/40451553/pakistan-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-01T13:58:19+00:00",
+   "summary": "The Pakistani rupee continued its upward trajectory against the US dollar, registering another marginal gain on Tuesday. The local unit closed the day at 276.40, a gain of Re0.01 against the greenback. On Monday , the local unit closed at 276.41 against the greenback. Internationally, the US dollar held near a 20-month…",
+   "image": "https://i.brecorder.com/large/2026/12/011610564aed0f8.webp",
    "topics": [
     "Economy"
    ],
@@ -37,19 +171,6 @@
    "domestic": true
   },
   {
-   "title": "Pakistan rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40451308/pakistan-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-11-30T13:43:22+00:00",
-   "summary": "The Pakistani rupee continued its upward trajectory against the US dollar, registering another marginal gain on Monday. The local unit closed the day at 276.41, a gain of Re0.01 against the greenback. On Friday, the local unit closed at 276.42 against the greenback. Internationally, the dollar edged towards ​a 20-month…",
-   "image": "https://i.brecorder.com/large/2026/01/05053507e87e348.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Stretching laws and regulations for vehicles beyond limits",
    "url": "https://www.dawn.com/news/2047836/stretching-laws-and-regulations-for-vehicles-beyond-limits",
    "source": "Dawn",
@@ -63,12 +184,12 @@
    "domestic": true
   },
   {
-   "title": "Trade deficit with nine states widens by 26pc",
-   "url": "https://www.dawn.com/news/2047769/trade-deficit-with-nine-states-widens-by-26pc",
-   "source": "Dawn",
-   "published": "2026-11-29T02:57:03+00:00",
-   "summary": "ISLAMABAD: Pakistan’s trade deficit with nine regional countries widened by 25.99 per cent to $6.464 billion in the first quarter of FY 2026-27 from $5.131bn in the same period a year earlier. This reflects a contraction in Pakistan’s exports to regional markets, largely due to reduced shipments to Bangladesh, followed…",
-   "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
+   "title": "Pakistani Rupee edges higher against US Dollar",
+   "url": "https://arynews.tv/pakistani-rupee-edges-higher-against-us-dollar-3",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistani Rupee edges higher against US Dollar",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Dollar-PKR.jpg",
    "topics": [
     "Economy"
    ],
@@ -76,51 +197,116 @@
    "domestic": true
   },
   {
-   "title": "Aurangzeb outlines six pillars for economic stabilisation",
-   "url": "https://www.dawn.com/news/2047773/aurangzeb-outlines-six-pillars-for-economic-stabilisation",
+   "title": "US lawmakers say Nvidia's Huang was evasive after denying sharing secrets",
+   "url": "https://www.brecorder.com/news/40451706/us-lawmakers-say-nvidias-huang-was-evasive-after-denying-sharing-secrets",
+   "source": "Business Recorder",
+   "published": "2026-12-02T03:07:06+00:00",
+   "summary": "WASHINGTON: US House lawmakers criticized Nvidia CEO Jensen Huang on Tuesday for not being ​forthcoming during an hours-long closed-door interview, raising concerns about how the company’s ‌advanced AI chips reached China despite US export restrictions. “His national security credibility has taken a serious hit,” House…",
+   "image": "https://i.brecorder.com/large/2026/12/0208040969b94e3.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Asian stocks bounce while dollar climbs on hawkish Fed bets",
+   "url": "https://www.brecorder.com/news/40451705/asian-stocks-bounce-while-dollar-climbs-on-hawkish-fed-bets",
+   "source": "Business Recorder",
+   "published": "2026-12-02T03:01:36+00:00",
+   "summary": "SINGAPORE: Stocks in Asia rose on Wednesday , extending the upbeat overnight momentum of their Wall Street peers, while the dollar climbed alongside US yields as traders priced in a more hawkish Federal ​Reserve rate outlook. Global equity markets have started December on a steadier footing, after a month of sharp sell…",
+   "image": "https://i.brecorder.com/large/2026/11/260744392e806bf.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Firmer dollar, RBI's partial easing of FX measures may temper Indian rupee rally",
+   "url": "https://www.brecorder.com/news/40451703/firmer-dollar-rbis-partial-easing-of-fx-measures-may-temper-indian-rupee-rally",
+   "source": "Business Recorder",
+   "published": "2026-12-02T02:55:18+00:00",
+   "summary": "MUMBAI: The Indian rupee is expected to open modestly weaker on Wednesday , with traders expecting outflows, as a broadly firmer dollar ​and the partial easing of currency-support measures temper its recent rally. The ‌Indian rupee is expected to open in the 92.55 to 92.60 range, per traders, having settled at 92.50 to…",
+   "image": "https://i.brecorder.com/large/2026/12/02075319b8fa7c5.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Dollar holds near 21-month high, yen faces rising intervention risk",
+   "url": "https://www.brecorder.com/news/40451700/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk",
+   "source": "Business Recorder",
+   "published": "2026-12-02T02:46:27+00:00",
+   "summary": "HONG KONG: The dollar hung near a 21-month peak on Wednesday as bets on a more ​hawkish Federal Reserve and rising Treasury yields continued to buoy its momentum, while the Japanese yen slid towards intervention ‌territory, leaving traders on alert. The dollar’s persistent strength pushed the euro down to $1.0853 in ea…",
+   "image": "https://i.brecorder.com/large/2026/12/020743429edcfe5.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "South Korea November inflation softens to 7-month low",
+   "url": "https://www.brecorder.com/news/40451699/south-korea-november-inflation-softens-to-7-month-low",
+   "source": "Business Recorder",
+   "published": "2026-12-02T02:42:57+00:00",
+   "summary": "SEOUL: South Korea’s consumer inflation eased to a seven-month low ‌in November, missing market expectations, but policymakers stayed wary of persistent price pressures from a chip-driven export boom and high oil prices triggered by the Middle East conflict. The consumer price index rose 2.7% ​from a year earlier, the …",
+   "image": "https://i.brecorder.com/large/2026/12/020742153a17e85.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan State Oil: performance and outlook",
+   "url": "https://www.brecorder.com/news/40451648/pakistan-state-oil-performance-and-outlook",
+   "source": "Business Recorder",
+   "published": "2026-12-02T02:04:00+00:00",
+   "summary": "Pakistan State Oil (PSX: PSO) is Pakistan’s largest oil marketing company, with a portfolio spanning petrol, high-speed diesel, furnace oil, aviation fuel, kerosene, LNG, LPG, and lubricants. With a nationwide network of over 3,600 retail outlets and 1.2 million tons of storage capacity, PSO plays a critical role in th…",
+   "image": "https://i.brecorder.com/large/2026/10/091621194fdf9d5.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Taxpayers in AJK get 15-day relief",
+   "url": "https://www.dawn.com/news/2048467/taxpayers-in-ajk-get-15-day-relief",
    "source": "Dawn",
-   "published": "2026-11-29T00:23:19+00:00",
-   "summary": "KARACHI: Finance Minister Muhammad Aurangzeb has outlined six priorities for moving the country from economic stabilisation to sustainable growth, inviting the mutual fund industry to submit tax proposals to help broaden the country’s investor base. Speaking at the Mutual Funds Association of Pakistan’s (MUFAP) silver …",
-   "image": "https://i.dawn.com/large/2025/11/07073455454b947.webp",
+   "published": "2026-12-02T02:00:00+00:00",
+   "summary": "MUZAFFARABAD: The Azad Jammu and Kash­­mir (AJK) Central Bo­­ard of Revenue has gra­­nted taxpayers 15 days’ relief from late-filing penalties for tax year 2026, while retaining Nov 30 as the statutory deadline. Under the relaxation announced on Tuesday, no late-filing penalty will be imposed on taxpayers who submit th…",
+   "image": "https://i.dawn.com/large/2023/12/101001276f4e63f.jpg",
    "topics": [
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": true
+   "domestic": false
   },
   {
-   "title": "Car imports surge amid lack of clarity on auto policy",
-   "url": "https://www.dawn.com/news/2047770/car-imports-surge-amid-lack-of-clarity-on-auto-policy",
-   "source": "Dawn",
-   "published": "2026-11-29T00:23:19+00:00",
-   "summary": "KARACHI: Amid uncertainty over the delayed announcement and subsequent non-implementation of the new auto policy, buyers continued purchasing new and used cars, as well as locally assembled vehicles, pushing up imports of auto parts and completely built-up (CBU) units. Meanwhile, new entrants continued launching import…",
-   "image": "https://i.dawn.com/large/2026/07/201100475e9fb19.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "PSX ends rollover week with marginal gains amid uncertainties",
-   "url": "https://www.dawn.com/news/2047761/psx-ends-rollover-week-with-marginal-gains-amid-uncertainties",
-   "source": "Dawn",
-   "published": "2026-11-29T00:23:19+00:00",
-   "summary": "KARACHI: The Pakistan Stock Exchange (PSX) ended the rollover week with marginal gains as investors remained cautious amid geopolitical uncertainty, domestic political tensions and profit-taking. According to Arif Habib Ltd (AHL), the benchmark KSE-100 index rose 281 points, or 0.16 per cent, week on week to close at 1…",
-   "image": "https://i.dawn.com/large/2026/04/0118242012466bd.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Indonesia January-October palm oil exports up 5.9% y/y, government data shows",
-   "url": "https://www.brecorder.com/news/40451516/indonesia-january-october-palm-oil-exports-up-59-yy-government-data-shows",
+   "title": "Refineries under the squeeze",
+   "url": "https://www.brecorder.com/news/40451647/refineries-under-the-squeeze",
    "source": "Business Recorder",
-   "published": "2026-12-01T06:20:46+00:00",
-   "summary": "JAKARTA: Indonesia exported 20.64 million metric tons of crude and refined palm oil from January to October, up 5.91% from a year earlier, statistics bureau data showed on Tuesday. The shipments were valued at $22.95 billion, up 13.59% from the same period last year. The bureau’s data excludes palm kernel oil, oleochem…",
-   "image": "https://i.brecorder.com/large/2025/09/0111452642c7026.webp",
+   "published": "2026-12-02T01:53:43+00:00",
+   "summary": "The government is becoming habitual in passing on the burden of supposed relief to the masses to businesses while keeping its fiscal revenues intact. At the start of November, when international oil prices were rising, the government decided to pass on part of the burden of duties and taxes on petrol to refineries for …",
+   "image": "https://i.brecorder.com/large/2024/01/65b82bfdb7a6d.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Flour millers blame import delays for soaring wheat prices",
+   "url": "https://www.brecorder.com/news/40451568/flour-millers-blame-import-delays-for-soaring-wheat-prices",
+   "source": "Business Recorder",
+   "published": "2026-12-01T15:35:46+00:00",
+   "summary": "Pakistan’s wheat crisis has intensified amid a sharp increase in domestic prices, delayed government imports, and logistical challenges at the country’s seaports, prompting flour millers to question the government’s handling of the wheat supply situation. Leaders of the Pakistan Flour Mills Association (PFMA) and trade…",
+   "image": "https://i.brecorder.com/large/2025/11/2705573862a793e.webp",
    "topics": [
     "Economy"
    ],
@@ -128,12 +314,12 @@
    "domestic": false
   },
   {
-   "title": "Stronger rupee aids Indian bonds amid fears of larger RBI rate hike",
-   "url": "https://www.brecorder.com/news/40451515/stronger-rupee-aids-indian-bonds-amid-fears-of-larger-rbi-rate-hike",
+   "title": "Most Gulf markets fall on naval attacks, Saudi-Houthi conflict",
+   "url": "https://www.brecorder.com/news/40451565/most-gulf-markets-fall-on-naval-attacks-saudi-houthi-conflict",
    "source": "Business Recorder",
-   "published": "2026-12-01T06:18:26+00:00",
-   "summary": "MUMBAI: I ndian government bonds recouped most of their opening losses on Tuesday as falling oil prices and a sharp rally in the rupee offset fears of an outsized central bank rate hike. The benchmark 6.94% 2036 bond yield was at 7.2990% as of 10:05 a.m. IST, against Monday’s close of 7.3027%. It had earlier risen to 7…",
-   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
+   "published": "2026-12-01T13:45:42+00:00",
+   "summary": "Most stock markets in the Gulf ended lower on Tuesday, with traders pulling back amid naval attacks and the widening Saudi-Houthi conflict. Three oil tankers struck mines while attempting to leave the Strait of Hormuz on Tuesday, causing explosions and fires, Iran’s Revolutionary Guards navy said. Dubai’s main share in…",
+   "image": "https://i.brecorder.com/large/2026/11/051847052919c9d.webp",
    "topics": [
     "Economy"
    ],
@@ -141,12 +327,12 @@
    "domestic": false
   },
   {
-   "title": "Gold steadies as markets await US jobs data",
-   "url": "https://www.brecorder.com/news/40451512/gold-steadies-as-markets-await-us-jobs-data",
+   "title": "Pakistan inflation clocks in at 9.7% in November 2026",
+   "url": "https://www.brecorder.com/news/40451510/pakistan-inflation-clocks-in-at-97-in-november-2026",
    "source": "Business Recorder",
-   "published": "2026-12-01T06:05:46+00:00",
-   "summary": "Gold prices steadied on Tuesday , paring back losses after dropping 1% earlier in the session, as investors awaited a slew of US jobs data for further clues on the Federal Reserve’s interest rate trajectory. Spot gold was little changed at $3,628.79 per ounce by 0424 GMT, after posting a decline of 6.4% last month. US …",
-   "image": "https://i.brecorder.com/large/2026/11/300910439820482.jpg",
+   "published": "2026-12-01T12:53:58+00:00",
+   "summary": "Pakistan’s headline inflation clocked in at 9.7% on a year-on-year (YoY) basis in November 2026, up from 9.6% recorded in October , as shown by Pakistan Bureau of Statistics (PBS) data on Tuesday. The consumer price index (CPI) was recorded at 6.1% in November 2025. On month-on-month basis, it increased by 0.5% in Nove…",
+   "image": "https://i.brecorder.com/large/2026/12/01103314e5a5013.webp",
    "topics": [
     "Economy"
    ],
@@ -154,16 +340,120 @@
    "domestic": false
   },
   {
-   "title": "Pakistan, IFC explore collaboration on privatisation, infrastructure",
-   "url": "https://www.brecorder.com/news/40451511/pakistan-ifc-explore-collaboration-on-privatisation-infrastructure",
+   "title": "Copper bounces after worst monthly loss in 15 years as dollar softens",
+   "url": "https://www.brecorder.com/news/40451556/copper-bounces-after-worst-monthly-loss-in-15-years-as-dollar-softens",
    "source": "Business Recorder",
-   "published": "2026-12-01T05:59:29+00:00",
-   "summary": "Pakistan sought support from the International Finance Corporation (IFC), a member of the World Bank Group, to expand its public-private partnership (PPP) pipeline and advance the privatisation of power distribution companies. The development followed a meeting on Tuesday between Muhammad Ali, Adviser to the Prime Mini…",
-   "image": "https://i.brecorder.com/large/2026/12/01105639aed5487.webp",
+   "published": "2026-12-01T11:40:11+00:00",
+   "summary": "LONDON: Copper prices rose on Tuesday after tumbling 15% in November, their steepest monthly decline in 15 years, as a softer dollar and improving sentiment in technology stocks offset pressure from rising inventories. Benchmark three-month copper on the London Metal Exchange was up 1.9% at $12,326.50 a metric ton by 1…",
+   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee slips after RBI asks oil firms to partly tap market for dollars",
+   "url": "https://www.brecorder.com/news/40451546/indian-rupee-slips-after-rbi-asks-oil-firms-to-partly-tap-market-for-dollars",
+   "source": "Business Recorder",
+   "published": "2026-12-01T10:22:47+00:00",
+   "summary": "MUMBAI: The Indian rupee closed modestly weaker on Tuesday, reversing early gains and slipping past the 92-per-dollar level after Reuters reported that the central bank had asked state-run oil companies to source half their dollar needs from the market. Earlier in the session, the South Asian currency climbed to a peak…",
+   "image": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Thai baht/US dollar steady on Tuesday",
+   "url": "https://www.brecorder.com/news/40451535/thai-bahtus-dollar-steady-on-tuesday",
+   "source": "Business Recorder",
+   "published": "2026-12-01T07:56:19+00:00",
+   "summary": "BANGKOK: The Thai baht was little changed against the US dollar on Tuesday . At 0223 GMT, the baht was 0.07% lower at 33.91 versus the dollar, after trading in a range of 33.885 to 33.965. It ended the previous session at 33.8875 per dollar, as per LSEG data.",
+   "image": "https://i.brecorder.com/large/2026/10/06110522285e208.gif",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "TotalEnergies, RWE to merge three German sites for 5 GW wind hub",
+   "url": "https://www.brecorder.com/news/40451533/totalenergies-rwe-to-merge-three-german-sites-for-5-gw-wind-hub",
+   "source": "Business Recorder",
+   "published": "2026-12-01T07:52:02+00:00",
+   "summary": "TotalEnergies said on Tuesday it would merge three sites in Germany with RWE to create a 5-gigawatt offshore wind hub. The French oil major will hold 60% and RWE 40% in the joint portfolio following a share swap, with RWE leading development and construction.",
+   "image": "https://i.brecorder.com/large/2026/10/1212005424f666f.webp",
    "topics": [
     "Construction & projects"
    ],
    "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "South Korean shares end over 1% higher on record chip exports",
+   "url": "https://www.brecorder.com/news/40451530/south-korean-shares-end-over-1-higher-on-record-chip-exports",
+   "source": "Business Recorder",
+   "published": "2026-12-01T07:44:59+00:00",
+   "summary": "SEOUL: Round-up of South Korean financial markets: South Korean shares closed more than 1% higher on Tuesday, led by gains in chipmakers on record exports and a rebound in US tech stocks. Benchmark KOSPI closed up 63.41 points, or 1.21%, at 5,284.58, extending its gaining streak to a fourth consecutive session and mark…",
+   "image": "https://i.brecorder.com/large/2026/11/30080412a9b53e7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "South African rand edges up ahead of GDP data",
+   "url": "https://www.brecorder.com/news/40451529/south-african-rand-edges-up-ahead-of-gdp-data",
+   "source": "Business Recorder",
+   "published": "2026-12-01T07:42:48+00:00",
+   "summary": "JOHANNESBURG: The South African rand edged up in early trade on Tuesday ahead of third-quarter gross domestic product data, which is expected to show the economy grew after shrinking in the second quarter. Here are more details: The rand traded at 17.3350 against the dollar at 0621 GMT, about 0.2% stronger than its pre…",
+   "image": "https://i.brecorder.com/large/2026/10/261200232edd6aa.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Australian shares close at 2-week high as housing slump boosts rate pause bets",
+   "url": "https://www.brecorder.com/news/40451526/australian-shares-close-at-2-week-high-as-housing-slump-boosts-rate-pause-bets",
+   "source": "Business Recorder",
+   "published": "2026-12-01T07:39:06+00:00",
+   "summary": "The Australian share benchmark closed at a two-week high on Tuesday as banks and property stocks rose on growing bets that the central bank may be done hiking interest rates after fresh signs of weakness in the housing market. The S&P/ASX 200 index ended 0.8% higher at 8,998.20 points. The benchmark has risen nearly 9%…",
+   "image": "https://i.brecorder.com/large/2026/09/2511164607afb57.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China's crude imports to rebound in 2027, but miss peak, CNOOC think tank says",
+   "url": "https://www.brecorder.com/news/40451524/chinas-crude-imports-to-rebound-in-2027-but-miss-peak-cnooc-think-tank-says",
+   "source": "Business Recorder",
+   "published": "2026-12-01T06:53:06+00:00",
+   "summary": "BEIJING: China’s crude imports will rebound next year but miss a record high set in 2025, according to new forecasts from state oil major CNOOC’s think tank that suggest oil demand in the world’s largest crude importer may already have peaked. Crude oil imports are forecast to rebound from this year’s lows to hit 540 m…",
+   "image": "https://i.brecorder.com/large/2025/12/151051172870cb8.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Tata Group stocks add $834 million as Tata Sons moves towards listing",
+   "url": "https://www.brecorder.com/news/40451523/tata-group-stocks-add-834-million-as-tata-sons-moves-towards-listing",
+   "source": "Business Recorder",
+   "published": "2026-12-01T06:51:31+00:00",
+   "summary": "Shares of Tata Group companies jumped on Tuesday, adding 77.56 billion rupees ($834.1 million) in market value on Tata Sons’ move towards a stock market listing that analysts said could unlock value across the conglomerate. Investment holding firm Tata Investment Corp surged 8.4%, while Tata Chemicals gained 6.7% by 10…",
+   "image": "https://i.brecorder.com/large/2026/12/0111500928737cb.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
@@ -180,32 +470,6 @@
    "domestic": false
   },
   {
-   "title": "PSX: stocks surge, KSE-100 gains over 500 points",
-   "url": "https://www.brecorder.com/news/40451509/psx-stocks-surge-kse-100-gains-over-500-points",
-   "source": "Business Recorder",
-   "published": "2026-12-01T04:55:16+00:00",
-   "summary": "Buying sentiment was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 500 points during the opening minutes of trading on Tuesday. At 9:40am, the benchmark KSE-100 Index hovered at 177,293.58, up 554.42 points or 0.31%. Buying was observed in key sectors, including automobile…",
-   "image": "https://i.brecorder.com/large/2026/01/10045116b8ba411.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Japan manufacturing growth picks up in November, PMI shows",
-   "url": "https://www.brecorder.com/news/40451506/japan-manufacturing-growth-picks-up-in-november-pmi-shows",
-   "source": "Business Recorder",
-   "published": "2026-12-01T04:05:55+00:00",
-   "summary": "TOKYO: Japan’s manufacturing sector picked up growth in November as output and new orders strengthened, helped by a surge in export demand, ​a business survey showed on Tuesday. The S&P Global Japan Manufacturing Purchasing ‌Managers’ Index (PMI) rose to 53.6 in November from 53.3 in October, when it reached a seven-mo…",
-   "image": "https://i.brecorder.com/large/2026/12/01090343056b551.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Tax deadline extension in AJK sought",
    "url": "https://www.dawn.com/news/2048240/tax-deadline-extension-in-ajk-sought",
    "source": "Dawn",
@@ -219,66 +483,14 @@
    "domestic": false
   },
   {
-   "title": "Indian shares to open muted after November rally; strong GDP growth supports sentiment",
-   "url": "https://www.brecorder.com/news/40451500/indian-shares-to-open-muted-after-november-rally-strong-gdp-growth-supports-sentiment",
-   "source": "Business Recorder",
-   "published": "2026-12-01T03:09:26+00:00",
-   "summary": "Indian shares are likely to open little changed on Tuesday after a robust November, with sustained foreign flows, easing oil prices and strong domestic growth backing sentiment ahead of the central ​bank’s policy decision later this week. GIFT Nifty futures were at 26,094 points as of ‌7:51 a.m. IST, indicating a muted…",
-   "image": "https://i.brecorder.com/large/2026/11/30075510309b93c.webp",
+   "title": "PSX kicks off December with 842-point rally",
+   "url": "https://tribune.com.pk/story/2643307/psx-rings-in-december-with-strong-769-point-rally",
+   "source": "The Express Tribune",
+   "published": "2026-12-01T03:13:46+00:00",
+   "summary": "KSE-100 closes near session high as buying gathers momentum across major sectors",
+   "image": null,
    "topics": [
     "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee likely to extend rally as corporate dollar sales bolster inflows",
-   "url": "https://www.brecorder.com/news/40451499/indian-rupee-likely-to-extend-rally-as-corporate-dollar-sales-bolster-inflows",
-   "source": "Business Recorder",
-   "published": "2026-12-01T03:06:50+00:00",
-   "summary": "MUMBAI: The Indian rupee’s rally is expected to extend into December on Tuesday , as strong foreign buying of domestic stocks ​and a pickup in corporate dollar sales keep the currency at ‌its strongest level in over eight months. The Indian rupee is expected to open around 92.20 per dollar, traders said, having settled…",
-   "image": "https://i.brecorder.com/large/2026/12/0108042577e8484.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Dollar hovers near 20-month high ahead of US labour data",
-   "url": "https://www.brecorder.com/news/40451498/dollar-hovers-near-20-month-high-ahead-of-us-labour-data",
-   "source": "Business Recorder",
-   "published": "2026-12-01T03:03:34+00:00",
-   "summary": "SINGAPORE: The US dollar held near a 20-month high on Tuesday after clocking its strongest monthly ​gain since July 2025, as traders positioned for key US labour data ahead of a Federal Reserve ‌meeting next week where markets have priced in a rate increase. The euro bought $1.0885, hovering near its lowest level since…",
-   "image": "https://i.brecorder.com/large/2026/12/010802279869f8d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
-   "url": "https://www.brecorder.com/news/40451497/asia-stocks-pause-dollar-supported-as-ai-fed-risks-in-focus",
-   "source": "Business Recorder",
-   "published": "2026-12-01T03:00:43+00:00",
-   "summary": "TOKYO: Asian stocks were mixed on Tuesday while rising US bond yields supported the dollar as a new month began ​with markets focused on the outlook for Federal Reserve policy and the AI trade. Tech shares spurred a solid end ‌to November for Wall Street, capping a volatile month. Investor faith in the AI infrastructur…",
-   "image": "https://i.brecorder.com/large/2026/11/260744392e806bf.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Marginal prices stay high",
-   "url": "https://www.brecorder.com/news/40451404/marginal-prices-stay-high",
-   "source": "Business Recorder",
-   "published": "2026-11-30T23:50:29+00:00",
-   "summary": "Pakistan’s grid now runs on two prices. Between April and October 2026, the hourly marginal price averaged Rs35.0/kWh, more than double the Rs16.8 of the same months in 2025. The average hides the real story: the cheapest hours barely moved, while the costliest hours doubled. Solar has put a floor under the day. Fuel i…",
-   "image": "https://i.brecorder.com/large/2025/05/683b5ea3eb3d3.jpg",
-   "topics": [
-    "Energy & power"
    ],
    "relevant": false,
    "domestic": false
@@ -292,20 +504,6 @@
    "image": null,
    "topics": [
     "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Govt, IFC eye private investment to create jobs",
-   "url": "https://tribune.com.pk/story/2643210/govt-ifc-eye-private-investment-to-create-jobs",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T16:43:19+00:00",
-   "summary": "Talks focus on infrastructure partnerships, power sector reforms, SME and farm credit",
-   "image": null,
-   "topics": [
-    "Construction & projects",
-    "Energy & power"
    ],
    "relevant": true,
    "domestic": false
@@ -350,84 +548,6 @@
    "domestic": false
   },
   {
-   "title": "Indian rupee logs best month in eight years on foreign inflows, lower oil and RBI restraint",
-   "url": "https://www.brecorder.com/news/40451303/indian-rupee-logs-best-month-in-eight-years-on-foreign-inflows-lower-oil-and-rbi-restraint",
-   "source": "Business Recorder",
-   "published": "2026-11-30T11:37:22+00:00",
-   "summary": "MUMBAI: The Indian rupee logged its best monthly performance in eight years in November, as a turnaround in foreign buying of Indian stocks converged with sharply lower oil prices and the central bank holding off on dollar purchases to replenish FX reserves. The rupee closed at 92.30 per dollar, up 0.7% from its previo…",
-   "image": "https://i.brecorder.com/large/2022/09/20102628b456d27.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Thai baht/US dollar weaker on Monday",
-   "url": "https://www.brecorder.com/news/40451289/thai-bahtus-dollar-weaker-on-monday",
-   "source": "Business Recorder",
-   "published": "2026-11-30T07:00:44+00:00",
-   "summary": "BANGKOK: The Thai baht weakened against the US dollar on Monday . At 0250 GMT, the baht was 0.13% lower at 33.95 versus the dollar, after trading in a range of 33.920 to 34.010. It ended the previous session at 33.905 per dollar, as per LSEG data.",
-   "image": "https://i.brecorder.com/large/2026/10/06110522285e208.gif",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Copper edges higher but heads for worst month in 15 years",
-   "url": "https://www.brecorder.com/news/40451287/copper-edges-higher-but-heads-for-worst-month-in-15-years",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:58:16+00:00",
-   "summary": "SINGAPORE: Copper edged up on Monday , supported by a rebound in stock markets, but was still headed for its worst month in London in more than 15 years. Benchmark three-month copper on the London Metal Exchange was up 0.31% at $12,289 a metric ton by 0317 GMT. It was on track to close November more than 13% lower, for…",
-   "image": "https://i.brecorder.com/large/2026/01/261100488199ff1.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "China's yuan hovers at 4-week high, set for 5th straight monthly rise",
-   "url": "https://www.brecorder.com/news/40451286/chinas-yuan-hovers-at-4-week-high-set-for-5th-straight-monthly-rise",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:49:35+00:00",
-   "summary": "SHANGHAI: China’s yuan hovered at a four-week high against a buoyant dollar on Monday , as year-end corporate demand for the local currency offset broad greenback strength in global markets. The Chinese currency was on track for a fifth monthly gain in November, but gains were marginal, after the central bank raised th…",
-   "image": "https://i.brecorder.com/large/2026/01/151045427d1257b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "BOJ chief signals strong chance of December rate hike",
-   "url": "https://www.brecorder.com/news/40451283/boj-chief-signals-strong-chance-of-december-rate-hike",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:39:47+00:00",
-   "summary": "NAGOYA: Bank of Japan Governor Kazuo Ueda said on Monday the central bank would make “appropriate” policy decisions including at next month’s meeting, cementing the likelihood of an interest rate hike in mid-December. With underlying inflation having roughly achieved its 2% target, the central bank must focus on keepin…",
-   "image": "https://i.brecorder.com/large/2026/09/19033157d6a16fe.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Kuwait offers more December naphtha in FOB tender, document shows",
-   "url": "https://www.brecorder.com/news/40451281/kuwait-offers-more-december-naphtha-in-fob-tender-document-shows",
-   "source": "Business Recorder",
-   "published": "2026-11-30T06:32:24+00:00",
-   "summary": "NEW DELHI: Kuwait Petroleum Corp (KPC) has offered 50,000 metric tons of full-range naphtha via a tender on a free-on-board (FOB) basis from its ports, a document reviewed by Reuters showed on Monday. The cargo is set to load between December 11 and 12 from Kuwaiti ports, the tender, which closes on December 1, showed.…",
-   "image": "https://i.brecorder.com/large/2026/09/08111909180e187.webp",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Uraan Pakistan: the long road ahead",
    "url": "https://www.dawn.com/news/2047968/uraan-pakistan-the-long-road-ahead",
    "source": "Dawn",
@@ -438,34 +558,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Kinnow exports begin; clearance directives issued to airports, seaports, border crossings nationwide",
-   "url": "https://www.dawn.com/news/2047851/kinnow-exports-begin-clearance-directives-issued-to-airports-seaports-border-crossings-nationwide",
-   "source": "Dawn",
-   "published": "2026-11-29T02:52:59+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2021/12/61ad90ee2ab79.jpg",
-   "topics": [
-    "Construction & projects",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Govt asked to allow private wheat imports",
-   "url": "https://www.dawn.com/news/2047765/govt-asked-to-allow-private-wheat-imports",
-   "source": "Dawn",
-   "published": "2026-11-29T00:23:19+00:00",
-   "summary": "HYDERABAD: A leader of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the government to allow private wheat imports alongside public procurement, warning that the shortage is too severe for the Trading Corporation of Pakistan to manage alone. Adeel Siddiqui, a member of the FPCCI Executi…",
-   "image": "https://i.dawn.com/large/2026/11/29024405937231e.webp",
-   "topics": [
-    "Procurement",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -508,6 +600,19 @@
    "domestic": false
   },
   {
+   "title": "PSX: Stock closes higher as KSE-100 index gains 842 points",
+   "url": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-index-gains-842-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock closes higher as KSE-100 index gains 842 points",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Envato.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "PSX: Stock closes lower as KSE-100 index sheds over 900 points",
    "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-sheds-over-900-points",
    "source": "ARY News",
@@ -540,46 +645,6 @@
    "published": null,
    "summary": "Carpet exporters seek reversal of sharp cut in customs rebate",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/FotoJet-99.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan raises wheat import ceiling to 2.5 million tonnes",
-   "url": "https://arynews.tv/pakistan-raises-wheat-import-ceiling-to-2-5-million-tonnes",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan raises wheat import ceiling to 2.5 million tonnes",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/07/Wheat.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Qatar LNG exports reach highest level since war began despite Strait of Hormuz risks",
-   "url": "https://arynews.tv/qatar-lng-exports-reach-highest-level-since-war-began-despite-strait-of-hormuz-risks",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Qatar LNG exports reach highest level since war began despite Strait of Hormuz risks",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Qatar-LNG-exports.jpg",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan seeks zero-tariff access to Chinese market to boost exports to US$ 25bln",
-   "url": "https://arynews.tv/pakistan-seeks-zero-tariff-access-to-chinese-market-to-boost-exports-to-us-25bln",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan seeks zero-tariff access to Chinese market to boost exports to US$ 25bln",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Ahsan-Iqbal-1.jpg",
    "topics": [
     "Economy"
    ],
