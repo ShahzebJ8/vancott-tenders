@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:55:52+00:00",
+ "generated": "2026-12-04T21:51:29+00:00",
  "count": 1028,
  "with_value": 977,
  "with_winner": 371,
@@ -19561,6 +19561,62 @@
   }
  ],
  "evaluations": [
+  {
+   "evaluation_no": "EVL00000005797",
+   "tender_no": "TS0000081128E",
+   "reference": "TCP/T&#38;R/Local Sugar/26-1/2026",
+   "title": "TENDER FOR PROCUREMENT OF 200,000 MT (TWO HUNDRED THOUSAND METRIC TONS) SUGAR FROM LOCAL SUGAR MILLS Agricultural Products",
+   "organisation": "Trading Corporation of Pakistan (TCP) Trading Corporation of Pakistan (TCP) Karachi - Pakistan",
+   "bid_count": 22,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-04",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005797",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005796",
+   "tender_no": "TS0000081128E",
+   "reference": "TCP/T&#38;R/Local Sugar/26-1/2026",
+   "title": "TENDER FOR PROCUREMENT OF 200,000 MT (TWO HUNDRED THOUSAND METRIC TONS) SUGAR FROM LOCAL SUGAR MILLS Agricultural Products Trading Corporation of Pakistan (TCP)",
+   "organisation": "Trading Corporation of Pakistan (TCP) Trading Corporation of Pakistan (TCP) Karachi - Pakistan",
+   "bid_count": 25,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-04",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005796",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005795",
+   "tender_no": "TS0000014491E",
+   "reference": "PROVISION OF JANITORIAL SERVICES",
+   "title": "ADMIN: KOHAT-T: 4.16(J) Miscellaneous",
+   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) SNGPL Transmission Office Kohat - Pakistan",
+   "bid_count": 4,
+   "lowest": [
+    "Durrani & Co"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-04",
+   "city": "Kohat",
+   "province": "Khyber Pakhtunkhwa",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005795",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
   {
    "evaluation_no": "EVL00000005792",
    "tender_no": "TS0000018182E",
@@ -58510,66 +58566,6 @@
    "city": "Karachi",
    "province": "Sindh",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003684",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003683",
-   "tender_no": "TS0000003399E",
-   "reference": "HCP/FGPC(FGMI)-II/ME-260305-1/P18-E",
-   "title": "PROCUREMENT OF LABORATORY MICROSCOPES (PACKAGE NO. 18, LOT-E) ON DAP BASIS FOR ESTABLISHMENT OF FEDERAL GOVERNMENT POLYCLINIC (PGMI)-II AT G-11/3, ISLAMABAD Equipments",
-   "organisation": "Government of Punjab Infrastructure Development Authority of the Punjab (IDAP) Head Office Lahore - Pakistan",
-   "bid_count": 3,
-   "lowest": [
-    "The Lab Concern - Cosmos Science Corporation (JV)"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-23",
-   "city": "Lahore",
-   "province": "Punjab",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003683",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003681",
-   "tender_no": "TS0000009757E",
-   "reference": "SSGC/SC/PT/EPADS2/14387",
-   "title": "Civil Works Construction of Septic Tank & Soak Pit at Regional Office Larkana (As Per BOQ) (Having Valid PEC in Category C-6 or Above Having Sub-Category CE-10)(Under Single Stage One Envelope Bidding Procedure)(On Complete Package Basis).. Services",
-   "organisation": "Ministry of Energy (Petroleum Division) Sui Southern Gas Company Limited (SSGCL) Karachi - Pakistan",
-   "bid_count": 3,
-   "lowest": [
-    "milestones"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-23",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003681",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003680",
-   "tender_no": "TS0000008543E",
-   "reference": "SSGC/SC/PT/EPADS/14367",
-   "title": "Renovation of First Floor of Main Building at Gas Metering & Calibration Facility (GM & CF) at Karachi Terminal (as per BOQ/T/C) (Having Valid PEC Certificate Category C-6 or above with Subcategory CE-10) (Under Single Stage Two Envelope Bidding Procedure)(On Complete Package Basis) Services",
-   "organisation": "Ministry of Energy (Petroleum Division) Sui Southern Gas Company Limited (SSGCL) Karachi - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "ZA ENTERPRISES"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-23",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003680",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
