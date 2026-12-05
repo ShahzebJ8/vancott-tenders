@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:28:00+00:00",
+ "generated": "2026-12-05T20:51:04+00:00",
  "count": 1028,
  "with_value": 977,
  "with_winner": 371,
@@ -19561,6 +19561,24 @@
   }
  ],
  "evaluations": [
+  {
+   "evaluation_no": "EVL00000005799",
+   "tender_no": "TS0000015849E",
+   "reference": "HCP/FGPC(PGMI)-II/ME260904-1/P18F",
+   "title": "PROCUREMENT OF LABORATORY MISCELLANEOUS EQUIPMENT (PACKAGE NO. 18 LOT-F) ON DAP AND DDP BASIS FOR ESTABLISHMENT OF FEDERAL GOVERNMENT POLYCLINIC (PGMI)-II AT G-11/3, ISLAMABAD Equipments Government of Punjab",
+   "organisation": "Government of Punjab Infrastructure Development Authority of the Punjab (IDAP) Head Office Lahore - Pakistan",
+   "bid_count": 3,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-06",
+   "city": "Lahore",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005799",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
   {
    "evaluation_no": "EVL00000005798",
    "tender_no": "TS0000016770E",
@@ -58548,24 +58566,6 @@
    "city": "Quetta",
    "province": "Balochistan",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003686",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003685",
-   "tender_no": "TS0000012254E",
-   "reference": "TENDER NO. 4437 11-KV Dropout Cutouts (Single Insulators)",
-   "title": "TENDER NO. 4437 11-KV Dropout Cutouts (Single Insulators) Miscellaneous",
-   "organisation": "Ministry of Energy (Power Division) Material Management Directorate, Lahore Electric Supply Company Ltd (LESCO) Lahore - Pakistan",
-   "bid_count": 5,
-   "lowest": [],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-23",
-   "city": "Lahore",
-   "province": "Punjab",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003685",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
