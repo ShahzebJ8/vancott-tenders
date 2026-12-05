@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-04T21:51:34+00:00",
- "count": 48,
- "relevant_count": 16,
- "domestic_count": 12,
+ "generated": "2026-12-05T03:21:21+00:00",
+ "count": 52,
+ "relevant_count": 19,
+ "domestic_count": 21,
  "sources": {
-  "Dawn": "ok (12)",
+  "Dawn": "ok (13)",
   "Business Recorder": "ok (14)",
   "The Express Tribune": "ok (9)",
   "ARY News": "ok (6)"
  },
  "stories": [
   {
-   "title": "Short-term inflation clocks in at 9.91pc",
-   "url": "https://www.dawn.com/news/2048999/short-term-inflation-clocks-in-at-991pc",
+   "title": "Auto part vendors decry gift scheme misuse",
+   "url": "https://www.dawn.com/news/2049149/auto-part-vendors-decry-gift-scheme-misuse",
    "source": "Dawn",
-   "published": "2026-12-04T17:12:30+00:00",
-   "summary": "ISLAMABAD: Short-term inflation was recorded at 9.91 per cent year-on-year in the week ending on Dec 3, driven largely by higher prices of wheat flour, chicken and energy products, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The index comprises 51 items, with prices collect…",
-   "image": "https://i.dawn.com/large/2026/03/0613020858fca50.webp",
+   "published": "2026-12-05T03:08:15+00:00",
+   "summary": "KARACHI: Auto parts vendors appear frustrated by the continued rise in used car imports under the gift scheme. Citing official figures, they said used car imports under the gift scheme in November rose to 2,374 from 2,037 in October, 2,238 in September, 1,408 in August, 1,876 in July, 806 in June and seven units in May…",
+   "image": "https://i.dawn.com/large/2025/12/69322cca95504.gif",
    "topics": [
     "Economy"
    ],
@@ -24,12 +24,156 @@
    "domestic": true
   },
   {
-   "title": "UBL stocks tumble straight 20% in two days",
-   "url": "https://www.brecorder.com/news/40452111/ubl-stocks-tumble-straight-20-in-two-days",
+   "title": "Nepra rejects costly coal deal at Port Qasim plant",
+   "url": "https://www.dawn.com/news/2049152/nepra-rejects-costly-coal-deal-at-port-qasim-plant",
+   "source": "Dawn",
+   "published": "2026-12-05T03:06:21+00:00",
+   "summary": "ISLAMABAD: Amid growing scrutiny of high fuel cost adjustments (FCAs) in power bills, the National Electric Power Regulatory Authority (Nepra) has asked the Port Qasim Electric Power Company (PQEPC) to correct its coal procurement process, which is currently impacting electricity consumers. In a letter to PQEPC, which …",
+   "image": "https://i.dawn.com/large/2026/12/0508055434c557b.webp",
+   "topics": [
+    "Energy & power",
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "FCC sets aside SHC’s taxation-related order",
+   "url": "https://www.brecorder.com/news/40452159/fcc-sets-aside-shcs-taxation-related-order",
    "source": "Business Recorder",
-   "published": "2026-12-04T16:40:05+00:00",
-   "summary": "Taking cues from its uncertain banking operations in the UAE, United Bank Limited’s (UBL) share price plunged a straight 20% in two days, closing at Rs342.87 on the Pakistan Stock Exchange (PSX) on Friday. The Pakistani bank’s share price declined by Rs80.43 in two days (Thursday and Friday) from Wednesday’s close of R…",
-   "image": "https://i.brecorder.com/large/2026/12/03092922116799c.webp",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: The Federal Constitutional Court (FCC) on Friday suspended the Sindh High Court (SHC) order directing the Federal Board of Revenue (FBR) to issue a tax exemption certificate to the Defence Housing Authority (DHA), Karachi. A three-member bench, headed by Justice Ali Baqar Najafi, heard the Secretary Revenue …",
+   "image": "https://i.brecorder.com/large/2026/02/12072540e4704f4.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Qatar’s visa-on-arrival facility: Thousands of Pakistanis denied entry?",
+   "url": "https://www.brecorder.com/news/40452163/qatars-visa-on-arrival-facility-thousands-of-pakistanis-denied-entry",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: Thousands of Pakistani travelers seeking to benefit from Qatar’s restored visa-on-arrival facility have reportedly been denied entry under the arrangement at Doha International Airport, as airlines and travel agents await formal instructions from Qatar’s Ministry of Interior regarding the revival of the faci…",
+   "image": "https://i.brecorder.com/large/2026/12/050147482f55014.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Aurangzeb, IMF discuss economic performance",
+   "url": "https://www.brecorder.com/news/40452164/aurangzeb-imf-discuss-economic-performance",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: Federal Minister for Finance and Revenue Senator Muhammad Aurangzeb on Friday discussed Pakistan’s economic performance and ongoing reform agenda with senior International Monetary Fund (IMF) officials, while also outlining priorities for the country’s upcoming chairmanship of the G-24 in 2027. During a meet…",
+   "image": "https://i.brecorder.com/large/2025/02/27042934b3e5960.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "FBR implements IRIS interface for input tax adjustments",
+   "url": "https://www.brecorder.com/news/40452166/fbr-implements-iris-interface-for-input-tax-adjustments",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has implemented a dedicated system interface in “IRIS” for the Commissioners Inland Revenue (CIR) to allow the adjustment of sales tax paid via Additional Duty Bills/computerised payment receipts against finalised Goods Declarations (GDs). According to the FBR’s instruction…",
+   "image": "https://i.brecorder.com/large/2023/03/6422205b70d60.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "WAPDA’s tariff determination: CPPA-G seeks comprehensive review",
+   "url": "https://www.brecorder.com/news/40452170/wapdas-tariff-determination-cppa-g-seeks-comprehensive-review",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: Central Power Purchasing Agency-Guaranteed (CPPA-G) has sought a comprehensive review of WAPDA’s hydroelectric tariff determination, raising questions over Rs154.47 billion in financing cost savings and other income retained by WAPDA during FY2015-16 to FY2024-25, escalating costs of under-construction hydro…",
+   "image": "https://i.brecorder.com/large/2023/11/6552b017dd76a.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Customs value of three types of olive oil revised",
+   "url": "https://www.brecorder.com/news/40452171/customs-value-of-three-types-of-olive-oil-revised",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has revised customs values of three types of imported olive oil, including pomace, pure and extra virgin/virgin olive oil, following a review of prevailing international market trends. The directorate issued a Valuation Ruling No. 2139/2026 on Friday and…",
+   "image": "https://i.brecorder.com/large/2026/05/250211443a8d828.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Extension of CSAs: NEPRA rejects PQEPCL’s request",
+   "url": "https://www.brecorder.com/news/40452174/extension-of-csas-nepra-rejects-pqepcls-request",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: National Electric Power Regulatory Authority (NEPRA) has rejected a request by 1,320 MW Port Qasim Electric Power Company Limited (PQEPCL) for an extension of its existing Coal Supply Agreements (CSAs) until completion of the bidding process, while directing the company to provide equal opportunity to all bi…",
+   "image": "https://i.brecorder.com/large/2025/10/68ed861699966.jpg",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBP allows export of additional 416,000 tonnes of sugar",
+   "url": "https://www.brecorder.com/news/40452175/sbp-allows-export-of-additional-416000-tonnes-of-sugar",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "KARACHI: Following the federal government’s approval to export surplus sugar, the State Bank of Pakistan (SBP) has allowed authorised dealers (banks) to process sugar export cases against an additional quota of 416,000 metric tonnes. According to a SBP circular issued on December 4, 2026, the Economic Coordination Comm…",
+   "image": "https://i.brecorder.com/large/2026/09/070643174762a15.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PRA identifies 5,000 businesses refusing digital payments last month",
+   "url": "https://www.brecorder.com/news/40452190/pra-identifies-5000-businesses-refusing-digital-payments-last-month",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "LAHORE: The Punjab Revenue Authority (PRA) has identified more than 5,000 businesses across the province that turned down digital payments last month, and has warned of strict action against those breaching digital payment rules and tax laws. The move followed a special meeting chaired by PRA Chairman Moazzam Iqbal Sip…",
+   "image": "https://i.brecorder.com/large/2026/04/14015549860b3ab.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "World Bank, BISP chairperson discuss PMT recalibration",
+   "url": "https://www.brecorder.com/news/40452192/world-bank-bisp-chairperson-discuss-pmt-recalibration",
+   "source": "Business Recorder",
+   "published": "2026-12-05T00:10:48+00:00",
+   "summary": "ISLAMABAD: The Proxy Means Test (PMT) scoring system, being used by the Benazir Income Support Programme (BISP), to determine the eligibility of households for quarterly stipends, is in the process of “recalibration,” it has emerged. In this context, Chairperson BISP Senator Rubina Khalid presided over an “important” m…",
+   "image": "https://i.brecorder.com/large/2025/11/6909469d13a8f.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Short-term inflation clocks in at 9.91pc",
+   "url": "https://www.dawn.com/news/2048999/short-term-inflation-clocks-in-at-991pc",
+   "source": "Dawn",
+   "published": "2026-12-04T17:12:30+00:00",
+   "summary": "ISLAMABAD: Short-term inflation was recorded at 9.91 per cent year-on-year in the week ending on Dec 3, driven largely by higher prices of wheat flour, chicken and energy products, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The index comprises 51 items, with prices collect…",
+   "image": "https://i.dawn.com/large/2026/03/0613020858fca50.webp",
    "topics": [
     "Economy"
    ],
@@ -47,19 +191,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "UBL seeks Head of Operational Risk following FinCEN concerns over UAE operations",
-   "url": "https://www.brecorder.com/news/40452097/ubl-seeks-head-of-operational-risk-following-fincen-concerns-over-uae-operations",
-   "source": "Business Recorder",
-   "published": "2026-12-04T11:41:16+00:00",
-   "summary": "United Bank Limited (UBL) is seeking to hire a Head of Operational Risk to oversee the bank-wide operational risk management framework, as the Pakistani lender faces increased regulatory scrutiny following recent khkh. According to a job advertisement posted by UBL on LinkedIn 23 hours ago, the bank is looking for a se…",
-   "image": "https://i.brecorder.com/large/2026/12/041554094c4c401.webp",
-   "topics": [
-    "Advertising & media"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -129,19 +260,6 @@
    "domestic": true
   },
   {
-   "title": "PM’s adviser urges faster privatisation, wider PPP role",
-   "url": "https://www.dawn.com/news/2048473/pms-adviser-urges-faster-privatisation-wider-ppp-role",
-   "source": "Dawn",
-   "published": "2026-12-02T03:01:17+00:00",
-   "summary": "ISLAMABAD: Adviser to the Prime Minister on Privatisation Muhammad Ali has emphasised the need to accelerate the privatisation programme and promote public-private partnerships (PPPs) to ease the fiscal burden on taxpayers and attract investment. Speaking during a panel discussion on ‘Unlocking State Assets: Privatisat…",
-   "image": "https://i.dawn.com/large/2026/12/02075932d889452.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "IMF, industry clash over trade liberalisation",
    "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation",
    "source": "Dawn",
@@ -168,56 +286,16 @@
    "domestic": true
   },
   {
-   "title": "PTA, China Mobile discuss accelerating 5G rollout in Pakistan",
-   "url": "https://www.brecorder.com/news/40452117/pta-china-mobile-discuss-accelerating-5g-rollout-in-pakistan",
-   "source": "Business Recorder",
-   "published": "2026-12-04T17:25:06+00:00",
-   "summary": "Pakistan Telecommunication Authority (PTA) Chairman Major General (retd) Hafeez Ur Rehman on Friday met China Mobile Chairman Chen Zhongyue to discuss accelerating 5G deployment and strengthening Pakistan’s digital infrastructure. The meeting, also attended by Zong’s leadership, focused on technological innovation, imp…",
-   "image": "https://i.brecorder.com/large/2026/12/0422234770580c8.webp",
+   "title": "Aurangzeb wraps up key economic meetings in US",
+   "url": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
+   "source": "Dawn",
+   "published": "2026-12-05T02:52:52+00:00",
+   "summary": "• Outlines G-24 chair priorities, discusses climate financing, Borrowers’ Forum with secretariat head • Proposes hosting technical meeting in early February • Highlights energy, critical minerals in talks with Bessent; thanks Washington for IMF backing WASHINGTON: Finance Minister Muhammad Aurangzeb concluded a three-d…",
+   "image": "https://i.dawn.com/large/2026/07/22225449dbe6689.webp",
    "topics": [
-    "Construction & projects"
+    "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
-   "url": "https://www.brecorder.com/news/40452115/oracles-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high",
-   "source": "Business Recorder",
-   "published": "2026-12-04T16:29:31+00:00",
-   "summary": "Oracle’s cost of insuring against default surged to a record and yields across several of its dollar bonds hit new peaks on Friday, as concerns mounted over the cloud infrastructure company’s exposure to OpenAI. The five-year credit default swap (CDS) widened by 21.27 basis points to 384.87 bps, Markit data showed. The…",
-   "image": "https://i.brecorder.com/large/2025/07/1514193335ca5c8.jpg",
-   "topics": [
-    "Construction & projects",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "OECD hikes global growth outlook despite energy shock",
-   "url": "https://www.brecorder.com/news/40452112/oecd-hikes-global-growth-outlook-despite-energy-shock",
-   "source": "Business Recorder",
-   "published": "2026-12-04T15:18:54+00:00",
-   "summary": "PARIS, FRANCE: The global economy has “defied expectations” by continuing to expand despite the energy shock from the US war against Iran, the OECD said Friday as it raised its GDP forecasts again. Global growth this year is now expected to reach 3.2 percent, up from a September forecast of 2.9 percent by the Paris-bas…",
-   "image": "https://i.brecorder.com/large/2026/09/23140201d0eabf0.gif",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Fed seen sticking to rate hike next week",
-   "url": "https://www.brecorder.com/news/40452110/fed-seen-sticking-to-rate-hike-next-week",
-   "source": "Business Recorder",
-   "published": "2026-12-04T14:58:43+00:00",
-   "summary": "An unexpected slide in US jobs last month won’t keep Federal Reserve policymakers from raising interest rates when they meet next week, but does cast some doubt about how much further the US central bank will go with rate hikes next year. US employers shed 6,000 jobs in November and did not add as many jobs in October …",
-   "image": "https://i.brecorder.com/large/2026/11/0621115110a51cc.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -283,19 +361,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Service Industries’ retail arm to buy kids' brand Hopscotch",
-   "url": "https://www.brecorder.com/news/40452086/service-industries-retail-arm-to-buy-kids-brand-hopscotch",
-   "source": "Business Recorder",
-   "published": "2026-12-04T08:19:24+00:00",
-   "summary": "Service Industries Ltd (SIL) said its wholly owned subsidiary Service Retail Pvt Ltd (SRPL) would acquire 100% of children’s apparel retailer Hopscotch Pvt Ltd, along with the Hopscotch brand and intellectual property, for up to Rs1 billion ($3.6 million). The listed company disclosed the development in a notice to the…",
-   "image": "https://i.brecorder.com/large/2026/12/04140031ca6e46d.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -514,19 +579,6 @@
    "published": "2026-12-03T02:23:36+00:00",
    "summary": "WASHINGTON: Fina­nce Minister Muhammad Aurangzeb met US Trea­sury Secretary Scott Bess­ent on Wednesday to discuss Pakistan’s economic reform programme, regio­nal developments and opportunities to deepen bilateral economic ties. During the meeting, Mr Aurangzeb outlined the government’s reform efforts in taxation, the …",
    "image": "https://i.dawn.com/large/2026/12/030316143e610e0.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Tribal industrialists reject tax evasion allegations",
-   "url": "https://www.dawn.com/news/2048371/tribal-industrialists-reject-tax-evasion-allegations",
-   "source": "Dawn",
-   "published": "2026-12-02T01:45:12+00:00",
-   "summary": "PESHAWAR: The Fata-Pata Industrialists Core Committee on Tuesday rejected allegations of tax evasion levelled against industries operating in the former tribal areas, saying the tax exemptions granted on raw materials under a federal government policy should not be portrayed as tax evasion. Addressing a news conference…",
-   "image": "https://i.dawn.com/large/2025/07/25073615d1d544a.jpg",
    "topics": [
     "Budget & spending"
    ],
