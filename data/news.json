@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T03:21:21+00:00",
- "count": 52,
- "relevant_count": 19,
- "domestic_count": 21,
+ "generated": "2026-12-05T12:28:05+00:00",
+ "count": 43,
+ "relevant_count": 13,
+ "domestic_count": 12,
  "sources": {
-  "Dawn": "ok (13)",
-  "Business Recorder": "ok (14)",
-  "The Express Tribune": "ok (9)",
+  "Dawn": "ok (12)",
+  "Business Recorder": "ok (13)",
+  "The Express Tribune": "ok (8)",
   "ARY News": "ok (6)"
  },
  "stories": [
@@ -61,110 +61,6 @@
     "Construction & projects"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Aurangzeb, IMF discuss economic performance",
-   "url": "https://www.brecorder.com/news/40452164/aurangzeb-imf-discuss-economic-performance",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "ISLAMABAD: Federal Minister for Finance and Revenue Senator Muhammad Aurangzeb on Friday discussed Pakistan’s economic performance and ongoing reform agenda with senior International Monetary Fund (IMF) officials, while also outlining priorities for the country’s upcoming chairmanship of the G-24 in 2027. During a meet…",
-   "image": "https://i.brecorder.com/large/2025/02/27042934b3e5960.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "FBR implements IRIS interface for input tax adjustments",
-   "url": "https://www.brecorder.com/news/40452166/fbr-implements-iris-interface-for-input-tax-adjustments",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has implemented a dedicated system interface in “IRIS” for the Commissioners Inland Revenue (CIR) to allow the adjustment of sales tax paid via Additional Duty Bills/computerised payment receipts against finalised Goods Declarations (GDs). According to the FBR’s instruction…",
-   "image": "https://i.brecorder.com/large/2023/03/6422205b70d60.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "WAPDA’s tariff determination: CPPA-G seeks comprehensive review",
-   "url": "https://www.brecorder.com/news/40452170/wapdas-tariff-determination-cppa-g-seeks-comprehensive-review",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "ISLAMABAD: Central Power Purchasing Agency-Guaranteed (CPPA-G) has sought a comprehensive review of WAPDA’s hydroelectric tariff determination, raising questions over Rs154.47 billion in financing cost savings and other income retained by WAPDA during FY2015-16 to FY2024-25, escalating costs of under-construction hydro…",
-   "image": "https://i.brecorder.com/large/2023/11/6552b017dd76a.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Customs value of three types of olive oil revised",
-   "url": "https://www.brecorder.com/news/40452171/customs-value-of-three-types-of-olive-oil-revised",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has revised customs values of three types of imported olive oil, including pomace, pure and extra virgin/virgin olive oil, following a review of prevailing international market trends. The directorate issued a Valuation Ruling No. 2139/2026 on Friday and…",
-   "image": "https://i.brecorder.com/large/2026/05/250211443a8d828.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Extension of CSAs: NEPRA rejects PQEPCL’s request",
-   "url": "https://www.brecorder.com/news/40452174/extension-of-csas-nepra-rejects-pqepcls-request",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "ISLAMABAD: National Electric Power Regulatory Authority (NEPRA) has rejected a request by 1,320 MW Port Qasim Electric Power Company Limited (PQEPCL) for an extension of its existing Coal Supply Agreements (CSAs) until completion of the bidding process, while directing the company to provide equal opportunity to all bi…",
-   "image": "https://i.brecorder.com/large/2025/10/68ed861699966.jpg",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "SBP allows export of additional 416,000 tonnes of sugar",
-   "url": "https://www.brecorder.com/news/40452175/sbp-allows-export-of-additional-416000-tonnes-of-sugar",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "KARACHI: Following the federal government’s approval to export surplus sugar, the State Bank of Pakistan (SBP) has allowed authorised dealers (banks) to process sugar export cases against an additional quota of 416,000 metric tonnes. According to a SBP circular issued on December 4, 2026, the Economic Coordination Comm…",
-   "image": "https://i.brecorder.com/large/2026/09/070643174762a15.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "PRA identifies 5,000 businesses refusing digital payments last month",
-   "url": "https://www.brecorder.com/news/40452190/pra-identifies-5000-businesses-refusing-digital-payments-last-month",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "LAHORE: The Punjab Revenue Authority (PRA) has identified more than 5,000 businesses across the province that turned down digital payments last month, and has warned of strict action against those breaching digital payment rules and tax laws. The move followed a special meeting chaired by PRA Chairman Moazzam Iqbal Sip…",
-   "image": "https://i.brecorder.com/large/2026/04/14015549860b3ab.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "World Bank, BISP chairperson discuss PMT recalibration",
-   "url": "https://www.brecorder.com/news/40452192/world-bank-bisp-chairperson-discuss-pmt-recalibration",
-   "source": "Business Recorder",
-   "published": "2026-12-05T00:10:48+00:00",
-   "summary": "ISLAMABAD: The Proxy Means Test (PMT) scoring system, being used by the Benazir Income Support Programme (BISP), to determine the eligibility of households for quarterly stipends, is in the process of “recalibration,” it has emerged. In this context, Chairperson BISP Senator Rubina Khalid presided over an “important” m…",
-   "image": "https://i.brecorder.com/large/2025/11/6909469d13a8f.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": true
   },
   {
@@ -260,19 +156,6 @@
    "domestic": true
   },
   {
-   "title": "IMF, industry clash over trade liberalisation",
-   "url": "https://www.dawn.com/news/2048496/imf-industry-clash-over-trade-liberalisation",
-   "source": "Dawn",
-   "published": "2026-12-02T01:59:05+00:00",
-   "summary": "• Businesses warn tariff cuts will undermine local manufacturing • IMF calls for trade liberalisation and genuine competition to attract investment • Business leaders seek long-term policies and competitive energy tariffs • State minister hints at abolishing super tax in next budget ISLAMABAD: The Interna­tional Moneta…",
-   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "Perfumes outlet sealed in Karachi over tax and POS system violation",
    "url": "https://arynews.tv/perfumes-outlet-sealed-in-karachi-over-tax-and-pos-system-violation",
    "source": "ARY News",
@@ -286,12 +169,77 @@
    "domestic": true
   },
   {
+   "title": "Hormuz disruption to delay Qatar's North Field expansion, minister says",
+   "url": "https://www.brecorder.com/news/40452210/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says",
+   "source": "Business Recorder",
+   "published": "2026-12-05T12:13:15+00:00",
+   "summary": "The construction of a part of QatarEnergy’s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday. Work on the south and west portions of the project is being delayed because the state-owned energy company cannot ship essen…",
+   "image": "https://i.brecorder.com/large/2026/03/042120460d98cbd.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
+   "url": "https://www.brecorder.com/news/40452196/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts",
+   "source": "Business Recorder",
+   "published": "2026-12-05T04:25:48+00:00",
+   "summary": "Nvidia said on Friday its senior management had failed to set an appropriate “tone at ​the top,” leaving the chipmaker without effective internal controls, following revelations of CEO Jensen Huang’s extramarital affairs and lawmakers’ scrutiny over exports. “Senior management failed ‌to report their relationships as r…",
+   "image": "https://i.brecorder.com/large/2026/12/050923557ca8a64.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "Aurangzeb wraps up key economic meetings in US",
    "url": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
    "source": "Dawn",
    "published": "2026-12-05T02:52:52+00:00",
    "summary": "• Outlines G-24 chair priorities, discusses climate financing, Borrowers’ Forum with secretariat head • Proposes hosting technical meeting in early February • Highlights energy, critical minerals in talks with Bessent; thanks Washington for IMF backing WASHINGTON: Finance Minister Muhammad Aurangzeb concluded a three-d…",
    "image": "https://i.dawn.com/large/2026/07/22225449dbe6689.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX extends losses on banking, cement drag",
+   "url": "https://tribune.com.pk/story/2643969/psx-extends-losses-on-banking-cement-drag",
+   "source": "The Express Tribune",
+   "published": "2026-12-04T16:06:35+00:00",
+   "summary": "KSE-100 falls 453 points; royalty ruling keeps market under pressure",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Expo to showcase $450b gemstone potential",
+   "url": "https://tribune.com.pk/story/2643972/expo-to-showcase-450b-gemstone-potential",
+   "source": "The Express Tribune",
+   "published": "2026-12-04T16:06:35+00:00",
+   "summary": "Jan event expected to attract global buyers, raise exports via value addition",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Aurangzeb meets IMF deputy MD over reforms",
+   "url": "https://tribune.com.pk/story/2643974/aurangzeb-meets-imf-deputy-md-over-reforms",
+   "source": "The Express Tribune",
+   "published": "2026-12-04T16:06:35+00:00",
+   "summary": "As chair of the G-24 for 2027, Aurangzeb also visited the G-24 Secretariat at the IMF headquarters",
+   "image": null,
    "topics": [
     "Budget & spending"
    ],
@@ -403,19 +351,6 @@
    "domestic": false
   },
   {
-   "title": "PSX sheds 453 points on banking, cement concerns",
-   "url": "https://tribune.com.pk/story/2643887/psx-sheds-1402-points-in-mid-day-trade",
-   "source": "The Express Tribune",
-   "published": "2026-12-04T04:22:06+00:00",
-   "summary": "After another volatile trading session, KSE-100 Index closes at 173,789 points",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Gold eases as dollar firms ahead of US payrolls data",
    "url": "https://www.brecorder.com/news/40452071/gold-eases-as-dollar-firms-ahead-of-us-payrolls-data",
    "source": "Business Recorder",
@@ -494,19 +429,6 @@
    "domestic": false
   },
   {
-   "title": "IMF stresses proactive policy response to global shocks in meeting with Aurangzeb",
-   "url": "https://tribune.com.pk/story/2643857/imf-stresses-proactive-policy-response-to-global-shocks-in-meeting-with-aurangzeb",
-   "source": "The Express Tribune",
-   "published": "2026-12-03T23:50:23+00:00",
-   "summary": "FinMin also visits G-24 Secretariat at IMF headquarters in his capacity as Pakistan’s chair of group for 2027",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "PSX plunges 2,852 points on US Treasury move",
    "url": "https://tribune.com.pk/story/2643789/psx-plunges-2852-points-on-us-treasury-move",
    "source": "The Express Tribune",
@@ -546,20 +468,6 @@
    "domestic": false
   },
   {
-   "title": "Wheat eases as Pakistan tender and firm dollar weigh",
-   "url": "https://www.brecorder.com/news/40451933/wheat-eases-as-pakistan-tender-and-firm-dollar-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-03T12:58:13+00:00",
-   "summary": "PARIS/CANBERRA: Chicago wheat futures edged lower on Thursday as reported offers in a Pakistan import tender and a fresh high for the dollar dented export sentiment, traders said. Corn and soybean futures also fell with the dollar’s strength and a drop in oil prices encouraging the crop markets to retreat from multi-we…",
-   "image": "https://i.brecorder.com/large/2026/04/050131142ea616e.webp",
-   "topics": [
-    "Procurement",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Bears take charge as PSX plunges by 2,800 points",
    "url": "https://www.dawn.com/news/2048742/bears-take-charge-as-psx-plunges-by-2800-points",
    "source": "Dawn",
@@ -583,32 +491,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "EPZA set to receive fresh $500m investment",
-   "url": "https://tribune.com.pk/story/2643394/epza-set-to-receive-fresh-500m-investment",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T15:55:49+00:00",
-   "summary": "Records growth in exports that reach $1.12b in FY26",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold falls Rs1,900/tola amid stronger dollar",
-   "url": "https://tribune.com.pk/story/2643399/gold-falls-rs1900tola-amid-stronger-dollar",
-   "source": "The Express Tribune",
-   "published": "2026-12-01T15:55:49+00:00",
-   "summary": "Investors await US jobs data & Fed decision; rupee inches up",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {

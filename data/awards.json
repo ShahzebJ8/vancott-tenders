@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T03:21:16+00:00",
+ "generated": "2026-12-05T12:28:00+00:00",
  "count": 1028,
  "with_value": 977,
  "with_winner": 371,
@@ -19561,6 +19561,26 @@
   }
  ],
  "evaluations": [
+  {
+   "evaluation_no": "EVL00000005798",
+   "tender_no": "TS0000016770E",
+   "reference": "P168870",
+   "title": "HIRING OF RESOURCE AUGMENTATION FIRM FOR EPADS Services",
+   "organisation": "Public Procurement Regulatory Authority (PPRA) Public Procurement Regulatory Authority Islamabad - Pakistan",
+   "bid_count": 5,
+   "lowest": [
+    "Arcana Info Private Limited Public Procurement Regulatory Authority (PPRA)"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-05",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005798",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
   {
    "evaluation_no": "EVL00000005797",
    "tender_no": "TS0000081128E",
@@ -58546,26 +58566,6 @@
    "city": "Lahore",
    "province": "Punjab",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003685",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003684",
-   "tender_no": "TS0000008826E",
-   "reference": "SSGC/LP/EPADS/PT/2165189",
-   "title": "SSGC/LP/EPADS/PT/2165189 (Hardware Material) Miscellaneous",
-   "organisation": "Ministry of Energy (Petroleum Division) Sui Southern Gas Company Ltd. (SSGC) Karachi Head Office Karachi - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "Goodman Traders & M/s. Indus Engineers & General Traders"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-09-23",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003684",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
