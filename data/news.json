@@ -1,15 +1,67 @@
 {
- "generated": "2026-12-06T02:05:14+00:00",
- "count": 49,
+ "generated": "2026-12-06T10:45:05+00:00",
+ "count": 51,
  "relevant_count": 15,
- "domestic_count": 15,
+ "domestic_count": 16,
  "sources": {
-  "Dawn": "ok (12)",
+  "Dawn": "ok (16)",
   "Business Recorder": "ok (14)",
-  "The Express Tribune": "ok (8)",
+  "The Express Tribune": "ok (11)",
   "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "EOBI challenges acquittal of former officials in IHC",
+   "url": "https://www.dawn.com/news/2049345/eobi-challenges-acquittal-of-former-officials-in-ihc",
+   "source": "Dawn",
+   "published": "2026-12-06T04:18:51+00:00",
+   "summary": "ISLAMABAD: The Employees’ Old-Age Benefits Institution (EOBI) has approached the Islamabad High Court (IHC), challenging the acquittal of eight former officials and co-accused in a multi-billion-rupee corruption case involving funds meant for pensioners. The appeal challenges the Sp­­e­cial Court Central’s Sept 14 orde…",
+   "image": "https://i.dawn.com/large/2021/04/6088d78a58303.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Asian Development Bank to help Pakistan build agrifood chains",
+   "url": "https://www.dawn.com/news/2049324/asian-development-bank-to-help-pakistan-build-agrifood-chains",
+   "source": "Dawn",
+   "published": "2026-12-06T02:38:37+00:00",
+   "summary": "ISLAMABAD: The Asian Develo­p­ment Bank will provide technical assistance to Pakistan to develop a pipeline of agrifood value-chain investments, supporting the government’s priority of creating a more export-oriented, high-value-added agri sector. The technical assistance contributes to ADB’s $40 billion commitment to …",
+   "image": "https://i.dawn.com/large/2026/12/06073758b9c6aff.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Domestic bonds attract $1bn inflows in July-Nov",
+   "url": "https://www.dawn.com/news/2049325/domestic-bonds-attract-1bn-inflows-in-july-nov",
+   "source": "Dawn",
+   "published": "2026-12-06T02:36:09+00:00",
+   "summary": "KARACHI: Foreign inflows into domestic bonds exceeded $1 billion in the first five months of the current fiscal year, mirroring a rise in foreign direct investment (FDI) in the country. The State Bank’s latest data showed that Pakistan Investment Bonds (PIBs) and Treasury Bills collectively attracted $1.01bn, reflectin…",
+   "image": "https://i.dawn.com/large/2021/04/606543d296d13.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Spiritual development, intellectual growth should go hand in hand: Speakers",
+   "url": "https://www.brecorder.com/news/40452292/spiritual-development-intellectual-growth-should-go-hand-in-hand-speakers",
+   "source": "Business Recorder",
+   "published": "2026-12-06T02:08:34+00:00",
+   "summary": "ISLAMABAD: Speakers at a seminar observed that contemporary challenges, changing social dynamics and the growing influence of modern lifestyles have made it increasingly important to provide the younger generation with authentic religious guidance, sound knowledge and the ability to distinguish between right and wrong.…",
+   "image": "https://i.brecorder.com/large/2026/12/06070741a87ae3f.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "German FM arrives in country",
    "url": "https://www.brecorder.com/news/40452290/german-fm-arrives-in-country",
@@ -21,6 +73,19 @@
     "Construction & projects"
    ],
    "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Equities shed 3,875 points amid panic selling",
+   "url": "https://www.dawn.com/news/2049317/equities-shed-3875-points-amid-panic-selling",
+   "source": "Dawn",
+   "published": "2026-12-05T23:31:46+00:00",
+   "summary": "KARACHI: The Pakistan Stock Exchange (PSX) suffered massive pruning in the outgoing week dragging the benchmark KSE-100 index below the 174,000 level as a lack of positive triggers and concerns over a US regulatory move involving United Bank Ltd (UBL) ignited panic-selling from the nervous investors. According to Arif …",
+   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": true
   },
   {
@@ -48,32 +113,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Ship carrying 49,510 MT of wheat docks at Karachi",
-   "url": "https://www.brecorder.com/news/40452255/ship-carrying-49510-mt-of-wheat-docks-at-karachi",
-   "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "KARACHI: In order to meet wheat requirements and to keep prices stable, the import of wheat continues. In this connection, seventh ship, Ocean Fleet, carrying imported wheat, ordered by the Trading Corporation of Pakistan (TCP), docked at the Karachi Port on Saturday. The ship has brought 49, 510 metric tonnes of impor…",
-   "image": "https://i.brecorder.com/large/2026/12/06061616a03efe0.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "FBR cancels weekend station leave during fog season",
-   "url": "https://www.brecorder.com/news/40452259/fbr-cancels-weekend-station-leave-during-fog-season",
-   "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "ISLAMABAD: In a surprising move, the Federal Board of Revenue (FBR) has discontinued weekend station leave for all officers working at its headquarters in Islamabad until the end of the fog season, raising concerns among the employees. Through a circular, the FBR has withdrawn the facility of station leave for all week…",
-   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -170,32 +209,6 @@
    "domestic": true
   },
   {
-   "title": "Trade gap swells 22pc in July-Nov",
-   "url": "https://www.dawn.com/news/2048689/trade-gap-swells-22pc-in-july-nov",
-   "source": "Dawn",
-   "published": "2026-12-03T01:48:02+00:00",
-   "summary": "ISLAMABAD: Amid surging imports, Pakistan’s trade deficit widened 22.14 per cent to $18.92 billion in the first five months of 2026-27 compared to $15.49bn in the same period last year. According to data released by the Pakistan Bureau of Statistics (PBS) on Wednesday, the trade deficit swelled 44.56pc to $4.17bn in No…",
-   "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Profit-taking drags PSX into red",
-   "url": "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red",
-   "source": "Dawn",
-   "published": "2026-12-03T01:48:02+00:00",
-   "summary": "KARACHI: After rallying overnight despite rising oil prices, the Pakistan Stock Exchange (PSX) came under renewed selling pressure on Wednesday. Some investors took profits amid a lack of positive triggers, sending the benchmark KSE-100 index lower by the close. Topline Securities Ltd. said the local bourse failed to s…",
-   "image": "https://i.dawn.com/large/2026/04/0118242012466bd.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Perfumes outlet sealed in Karachi over tax and POS system violation",
    "url": "https://arynews.tv/perfumes-outlet-sealed-in-karachi-over-tax-and-pos-system-violation",
    "source": "ARY News",
@@ -209,12 +222,12 @@
    "domestic": true
   },
   {
-   "title": "US suffers surprise job losses",
-   "url": "https://www.brecorder.com/news/40452250/us-suffers-surprise-job-losses",
+   "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
+   "url": "https://www.brecorder.com/news/40452311/boj-has-told-japan-government-it-plans-to-raise-rate-to-15-next-week-kyodo-reports",
    "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "WASHINGTON: The US economy unexpectedly shed jobs in November and employment gains in the prior two months were revised lower, but economists viewed the labour market as stable and believed the Federal Reserve would remain focused on bringing inflation under control. The Labour Department’s closely watched employment r…",
-   "image": "https://i.brecorder.com/large/2025/12/69323cd4946ec.jpg",
+   "published": "2026-12-06T09:06:25+00:00",
+   "summary": "TOKYO: The ​ Bank of Japan has informed ‌the government that it plans to raise its policy interest rate ​to 1.5% from 1.25% ​next week, Kyodo news agency reported ⁠on Sunday. The BOJ is ​all but certain to raise rates by ​25 basis points to 1.5% at its next monetary policy meeting on ​December 17 and 18, Reuters ​repor…",
+   "image": "https://i.brecorder.com/large/2026/12/061405040f481e6.webp",
    "topics": [
     "Economy"
    ],
@@ -222,12 +235,51 @@
    "domestic": false
   },
   {
-   "title": "India’s finance minister confident of meeting FY27 fiscal deficit target",
-   "url": "https://www.brecorder.com/news/40452251/indias-finance-minister-confident-of-meeting-fy27-fiscal-deficit-target",
-   "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "NEW DELHI: India is confident of meeting its fiscal deficit target of 4.3 percent of GDP for 2026-27, Finance Minister Nirmala Sitharaman told reporters on Saturday. India will meet revenue targets as projected in the FY27 budget, she said. India’s net tax revenue target is 28.7 trillion rupees (USD308.64 billion) for …",
-   "image": "https://i.brecorder.com/large/2026/03/23172158034ec45.webp",
+   "title": "India, UK working to resolve Scotch whisky row: British envoy",
+   "url": "https://www.dawn.com/news/2049418/india-uk-working-to-resolve-scotch-whisky-row-british-envoy",
+   "source": "Dawn",
+   "published": "2026-12-06T07:39:15+00:00",
+   "summary": "Britain’s top diplomat in India on Sunday expressed confidence that both countries will soon resolve a row over Scotch whisky imports, saying a “good solution” would be found. The disagreement centres on whether bulk Scotch whisky shipped to India for blending should qualify for lower tariffs granted under the countrie…",
+   "image": "https://i.dawn.com/large/2026/12/06123238f216d31.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US Federal Reserve expected to raise rates as inflation bites",
+   "url": "https://tribune.com.pk/story/2644197/us-federal-reserve-expected-to-raise-rates-as-inflation-bites",
+   "source": "The Express Tribune",
+   "published": "2026-12-06T03:51:06+00:00",
+   "summary": "US inflation runs higher than Fed's long-term two-percent target for almost six years",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan's exports to Europe fall 2.64pc YoY in first four months of FY27",
+   "url": "https://www.dawn.com/news/2049394/pakistans-exports-to-europe-fall-264pc-yoy-in-first-four-months-of-fy27",
+   "source": "Dawn",
+   "published": "2026-12-06T02:48:17+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "IMF seeks auto policy roadmap",
+   "url": "https://tribune.com.pk/story/2644095/imf-seeks-auto-policy-roadmap",
+   "source": "The Express Tribune",
+   "published": "2026-12-05T16:13:32+00:00",
+   "summary": "Asks about practical steps to meet vehicle export, revenue collection targets",
+   "image": null,
    "topics": [
     "Budget & spending",
     "Economy"
@@ -236,31 +288,43 @@
    "domestic": false
   },
   {
-   "title": "Australian housing market suffers its worst downturn in four decades",
-   "url": "https://www.brecorder.com/news/40452253/australian-housing-market-suffers-its-worst-downturn-in-four-decades",
-   "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "SYDNEY: Australia’s slump in home prices deepened in November after interest rate rises and tax changes condemned the market to its worst downturn in 40 years, with few signs the eight-month long slide is nearing an end. Figures on Tuesday from property data firm Cotality showed national home prices fell 1.7 percent in…",
-   "image": "https://i.brecorder.com/large/2026/11/15011424029a66f.webp",
+   "title": "PBF seeks Rs500/maund for sugarcane growers",
+   "url": "https://tribune.com.pk/story/2644097/pbf-seeks-rs500maund-for-sugarcane-growers",
+   "source": "The Express Tribune",
+   "published": "2026-12-05T16:13:32+00:00",
+   "summary": "Warns poorly timed wheat imports could hurt farmers",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX slumps on bank fallout",
+   "url": "https://tribune.com.pk/story/2644100/psx-slumps-on-bank-fallout",
+   "source": "The Express Tribune",
+   "published": "2026-12-05T16:13:32+00:00",
+   "summary": "KSE-100 index loses 2.18%; investor sentiment deteriorates over US action",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India targets Rs28.7tr tax revenue",
+   "url": "https://tribune.com.pk/story/2644099/india-targets-rs287tr-tax-revenue",
+   "source": "The Express Tribune",
+   "published": "2026-12-05T16:13:32+00:00",
+   "summary": "Confident of achieving 4.3% of GDP deficit goal",
+   "image": null,
    "topics": [
     "Budget & spending",
     "Economy"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Qatar plans to buy more US LNG as war disrupts exports",
-   "url": "https://www.brecorder.com/news/40452258/qatar-plans-to-buy-more-us-lng-as-war-disrupts-exports",
-   "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "DOHA: Qatar is ramping up moves to diversify its liquefied natural gas portfolio, the energy minister said Saturday, with plans to purchase millions of tonnes of additional US gas as the war continues to disrupt exports. The tiny Gulf monarchy has had its LNG exports and economy upended by the ongoing war between the U…",
-   "image": "https://i.brecorder.com/large/2023/04/162010268739d4d.jpg",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -485,19 +549,6 @@
    "domestic": false
   },
   {
-   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-   "url": "https://www.brecorder.com/news/40452062/dollar-heads-for-sixth-weekly-gain-as-bets-on-fed-tightening-grow",
-   "source": "Business Recorder",
-   "published": "2026-12-04T02:47:29+00:00",
-   "summary": "HONG KONG: The dollar climbed to a 21-month high on Friday and was set for the longest weekly ​winning streak in nearly two years, as markets repriced a more aggressive US tightening cycle while ‌a crypto slump lifted safe-haven demand. The currency traded near its strongest point since April 2025 versus the euro and s…",
-   "image": "https://i.brecorder.com/large/2026/12/040744332f2f84a.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Aurangzeb meets Inter­nat­­ional Monetary Fund officials",
    "url": "https://www.dawn.com/news/2048941/aurangzeb-meets-international-monetary-fund-officials",
    "source": "Dawn",
@@ -508,32 +559,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "PSX plunges 2,852 points on US Treasury move",
-   "url": "https://tribune.com.pk/story/2643789/psx-plunges-2852-points-on-us-treasury-move",
-   "source": "The Express Tribune",
-   "published": "2026-12-03T15:22:45+00:00",
-   "summary": "Banking stocks drag KSE-100 below 175k, contributing 75% of decline",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP monitors US action against UBL UAE",
-   "url": "https://tribune.com.pk/story/2643782/sbp-monitors-us-action-against-ubl-uae",
-   "source": "The Express Tribune",
-   "published": "2026-12-03T15:22:45+00:00",
-   "summary": "Says FinCEN move does not affect domestic banking",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
