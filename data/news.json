@@ -1,15 +1,121 @@
 {
- "generated": "2026-12-05T20:51:27+00:00",
- "count": 30,
- "relevant_count": 7,
- "domestic_count": 2,
+ "generated": "2026-12-06T02:05:14+00:00",
+ "count": 49,
+ "relevant_count": 15,
+ "domestic_count": 15,
  "sources": {
-  "Dawn": "error: RuntimeError",
+  "Dawn": "ok (12)",
   "Business Recorder": "ok (14)",
   "The Express Tribune": "ok (8)",
   "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "German FM arrives in country",
+   "url": "https://www.brecorder.com/news/40452290/german-fm-arrives-in-country",
+   "source": "Business Recorder",
+   "published": "2026-12-06T01:45:07+00:00",
+   "summary": "ISLAMABAD: On the invitation of DPM/FM Ishaq Dar, the German Minister of Foreign Affairs, Johann Wadephul, arrived in Pakistan Saturday. He was received at the airport by Additional Secretary (Europe) Ambassador Ayesha Ali. During the visit, Foreign Minister Wadephul will hold delegation level talks with the DPM/FM at …",
+   "image": "https://i.brecorder.com/large/2026/05/03192017495d4ef.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Payoneer honours Pakistan’s export champions",
+   "url": "https://www.brecorder.com/news/40452238/payoneer-honours-pakistans-export-champions",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "LAHORE: With Pakistan’s services exports reaching a record $10 billion in FY2025-26, Payoneer has recognised leading exporters, technology firms, freelancers and women entrepreneurs for their contributions to the country’s growing cross-border economy at its sixth annual Cross-Border Excellence Awards 2026. Held in Lah…",
+   "image": "https://i.brecorder.com/large/2026/06/2900581202193c7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PSA urges govt to review solar import duties",
+   "url": "https://www.brecorder.com/news/40452240/psa-urges-govt-to-review-solar-import-duties",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "LAHORE: The Pakistan Solar Association (PSA) has urged the Ministry of Commerce to review import duties on solar panels and inverters and introduce quality and safety standards for battery cells to prevent the import of substandard and used products. According to PSA, the proposal was discussed during a meeting between…",
+   "image": "https://i.brecorder.com/large/2024/06/1408070293d6ecd.jpg",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Ship carrying 49,510 MT of wheat docks at Karachi",
+   "url": "https://www.brecorder.com/news/40452255/ship-carrying-49510-mt-of-wheat-docks-at-karachi",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "KARACHI: In order to meet wheat requirements and to keep prices stable, the import of wheat continues. In this connection, seventh ship, Ocean Fleet, carrying imported wheat, ordered by the Trading Corporation of Pakistan (TCP), docked at the Karachi Port on Saturday. The ship has brought 49, 510 metric tonnes of impor…",
+   "image": "https://i.brecorder.com/large/2026/12/06061616a03efe0.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "FBR cancels weekend station leave during fog season",
+   "url": "https://www.brecorder.com/news/40452259/fbr-cancels-weekend-station-leave-during-fog-season",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "ISLAMABAD: In a surprising move, the Federal Board of Revenue (FBR) has discontinued weekend station leave for all officers working at its headquarters in Islamabad until the end of the fog season, raising concerns among the employees. Through a circular, the FBR has withdrawn the facility of station leave for all week…",
+   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Auto part vendors decry gift scheme misuse",
+   "url": "https://www.dawn.com/news/2049149/auto-part-vendors-decry-gift-scheme-misuse",
+   "source": "Dawn",
+   "published": "2026-12-05T03:08:15+00:00",
+   "summary": "KARACHI: Auto parts vendors appear frustrated by the continued rise in used car imports under the gift scheme. Citing official figures, they said used car imports under the gift scheme in November rose to 2,374 from 2,037 in October, 2,238 in September, 1,408 in August, 1,876 in July, 806 in June and seven units in May…",
+   "image": "https://i.dawn.com/large/2025/12/69322cca95504.gif",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Nepra rejects costly coal deal at Port Qasim plant",
+   "url": "https://www.dawn.com/news/2049152/nepra-rejects-costly-coal-deal-at-port-qasim-plant",
+   "source": "Dawn",
+   "published": "2026-12-05T03:06:21+00:00",
+   "summary": "ISLAMABAD: Amid growing scrutiny of high fuel cost adjustments (FCAs) in power bills, the National Electric Power Regulatory Authority (Nepra) has asked the Port Qasim Electric Power Company (PQEPC) to correct its coal procurement process, which is currently impacting electricity consumers. In a letter to PQEPC, which …",
+   "image": "https://i.dawn.com/large/2026/12/0508055434c557b.webp",
+   "topics": [
+    "Energy & power",
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Short-term inflation clocks in at 9.91pc",
+   "url": "https://www.dawn.com/news/2048999/short-term-inflation-clocks-in-at-991pc",
+   "source": "Dawn",
+   "published": "2026-12-04T17:12:30+00:00",
+   "summary": "ISLAMABAD: Short-term inflation was recorded at 9.91 per cent year-on-year in the week ending on Dec 3, driven largely by higher prices of wheat flour, chicken and energy products, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The index comprises 51 items, with prices collect…",
+   "image": "https://i.dawn.com/large/2026/03/0613020858fca50.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Rupee sees gain against US dollar",
    "url": "https://www.brecorder.com/news/40452099/intra-day-update-rupee-records-gain-against-us-dollar",
@@ -17,6 +123,72 @@
    "published": "2026-12-04T14:54:54+00:00",
    "summary": "The Pakistani rupee continued its upward trajectory against the US dollar on Friday. The local unit closed the day at 276.35, a gain of Re0.01 against the greenback. On Thursday, the local unit closed at 276.36 against the greenback. Globally, the US dollar climbed to a 21-month high on Friday and was set for the longe…",
    "image": "https://i.brecorder.com/large/2026/12/040744332f2f84a.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "State Bank of Pakistan says US action on bank in UAE doesn’t affect domestic operations",
+   "url": "https://www.dawn.com/news/2048910/state-bank-of-pakistan-says-us-action-on-bank-in-uae-doesnt-affect-domestic-operations",
+   "source": "Dawn",
+   "published": "2026-12-04T02:16:52+00:00",
+   "summary": "KARACHI: The State Bank of Pakistan (SBP) on Thursday expressed its commitment to a strong, clean banking system and said it is closely monitoring the recent announcement by the US Depart­ment of the Treasury’s FinCEN and the Office of Foreign Assets Control (OFAC) regarding UBL’s operations in the UAE. In a statement,…",
+   "image": "https://i.dawn.com/large/2026/07/28080031dabb6b8.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Policy delays hamper $4.2bn power equipment localisation potential",
+   "url": "https://www.dawn.com/news/2048946/policy-delays-hamper-42bn-power-equipment-localisation-potential",
+   "source": "Dawn",
+   "published": "2026-12-04T00:02:24+00:00",
+   "summary": "ISLAMABAD: The country has the potential to locally manufacture more than $4.2 billion worth of electrical po­­wer equipment, saving foreign exch­ange by utilising existing domestic manufacturing capacity, but efforts are being hampered by delays in implementing the National Electricity Plan 2023-27. This was one of th…",
+   "image": "https://i.dawn.com/large/2026/01/20072929ecf0506.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "IT sector drives 23pc surge in services exports",
+   "url": "https://www.dawn.com/news/2048945/it-sector-drives-23pc-surge-in-services-exports",
+   "source": "Dawn",
+   "published": "2026-12-04T00:02:24+00:00",
+   "summary": "ISLAMABAD: Services exports surged 23.12 per cent year-on-year in the first four months of fiscal year 2026-27, driven largely by higher earnings from information technology. The continued expansion of services exports contrasts with the mixed trends in goods shipments, as the sector has maintained uninterrupted growth…",
+   "image": "https://i.dawn.com/large/2021/10/617773b65efc4.png",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Trade gap swells 22pc in July-Nov",
+   "url": "https://www.dawn.com/news/2048689/trade-gap-swells-22pc-in-july-nov",
+   "source": "Dawn",
+   "published": "2026-12-03T01:48:02+00:00",
+   "summary": "ISLAMABAD: Amid surging imports, Pakistan’s trade deficit widened 22.14 per cent to $18.92 billion in the first five months of 2026-27 compared to $15.49bn in the same period last year. According to data released by the Pakistan Bureau of Statistics (PBS) on Wednesday, the trade deficit swelled 44.56pc to $4.17bn in No…",
+   "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Profit-taking drags PSX into red",
+   "url": "https://www.dawn.com/news/2048679/profit-taking-drags-psx-into-red",
+   "source": "Dawn",
+   "published": "2026-12-03T01:48:02+00:00",
+   "summary": "KARACHI: After rallying overnight despite rising oil prices, the Pakistan Stock Exchange (PSX) came under renewed selling pressure on Wednesday. Some investors took profits amid a lack of positive triggers, sending the benchmark KSE-100 index lower by the close. Topline Securities Ltd. said the local bourse failed to s…",
+   "image": "https://i.dawn.com/large/2026/04/0118242012466bd.webp",
    "topics": [
     "Economy"
    ],
@@ -37,6 +209,61 @@
    "domestic": true
   },
   {
+   "title": "US suffers surprise job losses",
+   "url": "https://www.brecorder.com/news/40452250/us-suffers-surprise-job-losses",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "WASHINGTON: The US economy unexpectedly shed jobs in November and employment gains in the prior two months were revised lower, but economists viewed the labour market as stable and believed the Federal Reserve would remain focused on bringing inflation under control. The Labour Department’s closely watched employment r…",
+   "image": "https://i.brecorder.com/large/2025/12/69323cd4946ec.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India’s finance minister confident of meeting FY27 fiscal deficit target",
+   "url": "https://www.brecorder.com/news/40452251/indias-finance-minister-confident-of-meeting-fy27-fiscal-deficit-target",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "NEW DELHI: India is confident of meeting its fiscal deficit target of 4.3 percent of GDP for 2026-27, Finance Minister Nirmala Sitharaman told reporters on Saturday. India will meet revenue targets as projected in the FY27 budget, she said. India’s net tax revenue target is 28.7 trillion rupees (USD308.64 billion) for …",
+   "image": "https://i.brecorder.com/large/2026/03/23172158034ec45.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Australian housing market suffers its worst downturn in four decades",
+   "url": "https://www.brecorder.com/news/40452253/australian-housing-market-suffers-its-worst-downturn-in-four-decades",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "SYDNEY: Australia’s slump in home prices deepened in November after interest rate rises and tax changes condemned the market to its worst downturn in 40 years, with few signs the eight-month long slide is nearing an end. Figures on Tuesday from property data firm Cotality showed national home prices fell 1.7 percent in…",
+   "image": "https://i.brecorder.com/large/2026/11/15011424029a66f.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Qatar plans to buy more US LNG as war disrupts exports",
+   "url": "https://www.brecorder.com/news/40452258/qatar-plans-to-buy-more-us-lng-as-war-disrupts-exports",
+   "source": "Business Recorder",
+   "published": "2026-12-05T22:58:15+00:00",
+   "summary": "DOHA: Qatar is ramping up moves to diversify its liquefied natural gas portfolio, the energy minister said Saturday, with plans to purchase millions of tonnes of additional US gas as the war continues to disrupt exports. The tiny Gulf monarchy has had its LNG exports and economy upended by the ongoing war between the U…",
+   "image": "https://i.brecorder.com/large/2023/04/162010268739d4d.jpg",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "Growers urge crackdown on wheat hoarders, black marketeers",
    "url": "https://www.brecorder.com/news/40452211/growers-urge-crackdown-on-wheat-hoarders-black-marketeers",
    "source": "Business Recorder",
@@ -50,29 +277,16 @@
    "domestic": false
   },
   {
-   "title": "Hormuz disruption to delay Qatar's North Field expansion, minister says",
-   "url": "https://www.brecorder.com/news/40452210/hormuz-disruption-to-delay-qatars-north-field-expansion-minister-says",
-   "source": "Business Recorder",
-   "published": "2026-12-05T12:13:15+00:00",
-   "summary": "The construction of a part of QatarEnergy’s North Field gas expansion project will be delayed because shipping disruptions in the Strait of Hormuz, Energy Minister Saad al-Kaabi said on Saturday. Work on the south and west portions of the project is being delayed because the state-owned energy company cannot ship essen…",
-   "image": "https://i.brecorder.com/large/2026/03/042120460d98cbd.webp",
+   "title": "Aurangzeb wraps up key economic meetings in US",
+   "url": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
+   "source": "Dawn",
+   "published": "2026-12-05T02:52:52+00:00",
+   "summary": "• Outlines G-24 chair priorities, discusses climate financing, Borrowers’ Forum with secretariat head • Proposes hosting technical meeting in early February • Highlights energy, critical minerals in talks with Bessent; thanks Washington for IMF backing WASHINGTON: Finance Minister Muhammad Aurangzeb concluded a three-d…",
+   "image": "https://i.dawn.com/large/2026/07/22225449dbe6689.webp",
    "topics": [
-    "Construction & projects"
+    "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-   "url": "https://www.brecorder.com/news/40452196/nvidia-delays-10-q-admits-management-failings-as-scrutiny-over-huang-mounts",
-   "source": "Business Recorder",
-   "published": "2026-12-05T04:25:48+00:00",
-   "summary": "Nvidia said on Friday its senior management had failed to set an appropriate “tone at ​the top,” leaving the chipmaker without effective internal controls, following revelations of CEO Jensen Huang’s extramarital affairs and lawmakers’ scrutiny over exports. “Senior management failed ‌to report their relationships as r…",
-   "image": "https://i.brecorder.com/large/2026/12/050923557ca8a64.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -284,6 +498,19 @@
    "domestic": false
   },
   {
+   "title": "Aurangzeb meets Inter­nat­­ional Monetary Fund officials",
+   "url": "https://www.dawn.com/news/2048941/aurangzeb-meets-international-monetary-fund-officials",
+   "source": "Dawn",
+   "published": "2026-12-04T02:45:17+00:00",
+   "summary": "WASHINGTON: Fina­n­­ce Minister Muhammad Aurangzeb met senior officials of the Inter­nat­­ional Monetary Fund (IMF) on Thursday, ahead of the executive board’s meeting scheduled for Dec 11, to consider the release of $1.21 billion under the Fund’s two ongoing programmes for Pakistan. The meeting comes as the IMF board …",
+   "image": "https://i.dawn.com/large/2026/12/0409422498a1b45.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "PSX plunges 2,852 points on US Treasury move",
    "url": "https://tribune.com.pk/story/2643789/psx-plunges-2852-points-on-us-treasury-move",
    "source": "The Express Tribune",
@@ -320,6 +547,32 @@
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Bears take charge as PSX plunges by 2,800 points",
+   "url": "https://www.dawn.com/news/2048742/bears-take-charge-as-psx-plunges-by-2800-points",
+   "source": "Dawn",
+   "published": "2026-12-03T12:03:42+00:00",
+   "summary": "The Pakistan Stock Exchange’s (PSX) benchmark KSE-100 index plunged by nearly 3,000 points on Thursday. The PSX continued its bearish momentum from Wednesday , when investors took profits, resulting in the KSE-100 closing 486 points lower. The KSE-100 index dropped by 3,134.07 points, or 1.77 per cent, to stand at 173,…",
+   "image": "https://i.dawn.com/large/2026/12/03112302a4e1b5f.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Finance Minister Aurangzeb seeks deeper economic ties with US",
+   "url": "https://www.dawn.com/news/2048695/finance-minister-aurangzeb-seeks-deeper-economic-ties-with-us",
+   "source": "Dawn",
+   "published": "2026-12-03T02:23:36+00:00",
+   "summary": "WASHINGTON: Fina­nce Minister Muhammad Aurangzeb met US Trea­sury Secretary Scott Bess­ent on Wednesday to discuss Pakistan’s economic reform programme, regio­nal developments and opportunities to deepen bilateral economic ties. During the meeting, Mr Aurangzeb outlined the government’s reform efforts in taxation, the …",
+   "image": "https://i.dawn.com/large/2026/12/030316143e610e0.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
