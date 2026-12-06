@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T10:45:05+00:00",
- "count": 51,
- "relevant_count": 15,
- "domestic_count": 16,
+ "generated": "2026-12-06T19:05:03+00:00",
+ "count": 50,
+ "relevant_count": 16,
+ "domestic_count": 13,
  "sources": {
   "Dawn": "ok (16)",
   "Business Recorder": "ok (14)",
@@ -63,19 +63,6 @@
    "domestic": true
   },
   {
-   "title": "German FM arrives in country",
-   "url": "https://www.brecorder.com/news/40452290/german-fm-arrives-in-country",
-   "source": "Business Recorder",
-   "published": "2026-12-06T01:45:07+00:00",
-   "summary": "ISLAMABAD: On the invitation of DPM/FM Ishaq Dar, the German Minister of Foreign Affairs, Johann Wadephul, arrived in Pakistan Saturday. He was received at the airport by Additional Secretary (Europe) Ambassador Ayesha Ali. During the visit, Foreign Minister Wadephul will hold delegation level talks with the DPM/FM at …",
-   "image": "https://i.brecorder.com/large/2026/05/03192017495d4ef.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "Equities shed 3,875 points amid panic selling",
    "url": "https://www.dawn.com/news/2049317/equities-shed-3875-points-amid-panic-selling",
    "source": "Dawn",
@@ -83,33 +70,6 @@
    "summary": "KARACHI: The Pakistan Stock Exchange (PSX) suffered massive pruning in the outgoing week dragging the benchmark KSE-100 index below the 174,000 level as a lack of positive triggers and concerns over a US regulatory move involving United Bank Ltd (UBL) ignited panic-selling from the nervous investors. According to Arif …",
    "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
    "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Payoneer honours Pakistan’s export champions",
-   "url": "https://www.brecorder.com/news/40452238/payoneer-honours-pakistans-export-champions",
-   "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "LAHORE: With Pakistan’s services exports reaching a record $10 billion in FY2025-26, Payoneer has recognised leading exporters, technology firms, freelancers and women entrepreneurs for their contributions to the country’s growing cross-border economy at its sixth annual Cross-Border Excellence Awards 2026. Held in Lah…",
-   "image": "https://i.brecorder.com/large/2026/06/2900581202193c7.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "PSA urges govt to review solar import duties",
-   "url": "https://www.brecorder.com/news/40452240/psa-urges-govt-to-review-solar-import-duties",
-   "source": "Business Recorder",
-   "published": "2026-12-05T22:58:15+00:00",
-   "summary": "LAHORE: The Pakistan Solar Association (PSA) has urged the Ministry of Commerce to review import duties on solar panels and inverters and introduce quality and safety standards for battery cells to prevent the import of substandard and used products. According to PSA, the proposal was discussed during a meeting between…",
-   "image": "https://i.brecorder.com/large/2024/06/1408070293d6ecd.jpg",
-   "topics": [
-    "Energy & power",
     "Economy"
    ],
    "relevant": false,
@@ -220,6 +180,32 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
+   "url": "https://www.brecorder.com/news/40452317/ukraines-zelenskiy-urges-us-to-change-tactics-on-russia",
+   "source": "Business Recorder",
+   "published": "2026-12-06T14:36:05+00:00",
+   "summary": "KYIV: President Volodymyr Zelenskiy called on the US to change tactics in efforts to end the war in Ukraine, saying Russia’s attacks on civilian infrastructure demanded stronger sanctions and an increase in air defence supplies. In an interview with US cable news channel Newsmax on Sunday, Zelenskiy said Russia had fai…",
+   "image": "https://i.brecorder.com/large/2026/11/21202041061b866.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PM Shehbaz reviews wheat stocks, supply and demand situation",
+   "url": "https://www.brecorder.com/news/40452316/pm-shehbaz-reviews-wheat-stocks-supply-and-demand-situation",
+   "source": "Business Recorder",
+   "published": "2026-12-06T14:26:12+00:00",
+   "summary": "Prime Minister Shehbaz Sharif on Sunday chaired a meeting to review the country’s wheat stocks, supply and demand situation, and measures to curb hoarding. The meeting was informed that sufficient wheat stocks were available to meet the country’s requirements. The prime minister directed federal and provincial governme…",
+   "image": "https://i.brecorder.com/large/2026/12/061926052f67b09.webp",
+   "topics": [
+    "Advertising & media"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "BOJ has told Japan government it plans to raise rate to 1.5% next week, Kyodo reports",
