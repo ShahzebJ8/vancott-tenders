@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-06T19:05:03+00:00",
- "count": 50,
- "relevant_count": 16,
- "domestic_count": 13,
+ "generated": "2026-12-07T01:27:14+00:00",
+ "count": 56,
+ "relevant_count": 17,
+ "domestic_count": 18,
  "sources": {
   "Dawn": "ok (16)",
   "Business Recorder": "ok (14)",
@@ -10,6 +10,86 @@
   "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "Advisor for audit, physical verification of official vehicles",
+   "url": "https://www.brecorder.com/news/40452393/advisor-for-audit-physical-verification-of-official-vehicles",
+   "source": "Business Recorder",
+   "published": "2026-12-07T01:04:43+00:00",
+   "summary": "PESHAWAR: Advisor to Governor of Khyber Pakhtunkhwa for Agriculture, Communications and Works, Housing, Livestock, Fisheries and Cooperatives, Local Government and Rural Development, and Transport, Asif Rafiq, has issued several important and immediate directives to ensure financial discipline, transparency, promotion …",
+   "image": "https://i.brecorder.com/large/2025/11/6917e957a9c0a.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PAA unveils nationwide infrastructure uplift report",
+   "url": "https://www.brecorder.com/news/40452367/paa-unveils-nationwide-infrastructure-uplift-report",
+   "source": "Business Recorder",
+   "published": "2026-12-06T23:43:28+00:00",
+   "summary": "KARACHI: The Pakistan Airports Authority (PAA) has unveiled a nationwide infrastructure progress report to mark International Civil Aviation Day, detailing completed runway reconstructions, the revival of dormant regional airfields, and a pipeline of major capital projects exceeding Rs160 billion. According to the auth…",
+   "image": "https://i.brecorder.com/large/2025/10/68e573f1c89a6.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PHC issues notices to FBR in response to plea of tobacco co",
+   "url": "https://www.brecorder.com/news/40452372/phc-issues-notices-to-fbr-in-response-to-plea-of-tobacco-co",
+   "source": "Business Recorder",
+   "published": "2026-12-06T23:43:28+00:00",
+   "summary": "ISLAMABAD: The Peshawar High Court (PHC) has issued notices to the Federal Board of Revenue to file comments on a constitutional petition moved by a tobacco manufacturing company, challenging the conditions the FBR has prescribed for bank guarantees against unmanufactured tobacco. The petitioner calls these conditions …",
+   "image": "https://i.brecorder.com/large/2024/03/65f9fdeb056c1.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Coal-based power plants: KATI raises questions over under-utilisation",
+   "url": "https://www.brecorder.com/news/40452377/coal-based-power-plants-kati-raises-questions-over-under-utilisation",
+   "source": "Business Recorder",
+   "published": "2026-12-06T23:43:28+00:00",
+   "summary": "ISLAMABAD: The Korangi Association of Trade and Industry (KATI) has raised serious questions over the under-utilisation of imported coal-based power plants, delays in coal procurement and sharp increases in coal prices, claiming that weaknesses in fuel planning could result in avoidable electricity generation costs of …",
+   "image": "https://i.brecorder.com/large/2024/08/66bc0066b4cbe.jpg",
+   "topics": [
+    "Energy & power",
+    "Procurement",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Provinces urged to pass lower wheat release prices on to consumers",
+   "url": "https://www.brecorder.com/news/40452380/provinces-urged-to-pass-lower-wheat-release-prices-on-to-consumers",
+   "source": "Business Recorder",
+   "published": "2026-12-06T23:43:28+00:00",
+   "summary": "ISLAMABAD: Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar Sunday chaired a meeting of the Steering Committee on Wheat Import for the year 2026–27 here. The meeting reviewed the prevailing status of wheat and flour prices across the country. Provincial governments apprised that sufficient stocks are c…",
+   "image": "https://i.brecorder.com/large/2023/08/64e12fc4afb51.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Dar directs smooth export of surplus sugar",
+   "url": "https://www.brecorder.com/news/40452385/dar-directs-smooth-export-of-surplus-sugar",
+   "source": "Business Recorder",
+   "published": "2026-12-06T23:43:28+00:00",
+   "summary": "ISLAMABAD: Deputy Prime Minister/Foreign Minister Senator Mohammad Ishaq Dar chaired a meeting of the Committee on the Export of Surplus Sugar Sunday in Islamabad. The committee reviewed the progress of sugarcane crushing across the country. Noting that the government has already granted permission for the export of 41…",
+   "image": "https://i.brecorder.com/large/2026/10/161209544e72d3b.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "EOBI challenges acquittal of former officials in IHC",
    "url": "https://www.dawn.com/news/2049345/eobi-challenges-acquittal-of-former-officials-in-ihc",
@@ -47,19 +127,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Spiritual development, intellectual growth should go hand in hand: Speakers",
-   "url": "https://www.brecorder.com/news/40452292/spiritual-development-intellectual-growth-should-go-hand-in-hand-speakers",
-   "source": "Business Recorder",
-   "published": "2026-12-06T02:08:34+00:00",
-   "summary": "ISLAMABAD: Speakers at a seminar observed that contemporary challenges, changing social dynamics and the growing influence of modern lifestyles have made it increasingly important to provide the younger generation with authentic religious guidance, sound knowledge and the ability to distinguish between right and wrong.…",
-   "image": "https://i.brecorder.com/large/2026/12/06070741a87ae3f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": true
   },
   {
@@ -182,29 +249,42 @@
    "domestic": true
   },
   {
-   "title": "Ukraine's Zelenskiy urges US to change tactics on Russia",
-   "url": "https://www.brecorder.com/news/40452317/ukraines-zelenskiy-urges-us-to-change-tactics-on-russia",
+   "title": "Syria’s Aleppo to draw up to 500MW of power from Turkish grid",
+   "url": "https://www.brecorder.com/news/40452370/syrias-aleppo-to-draw-up-to-500mw-of-power-from-turkish-grid",
    "source": "Business Recorder",
-   "published": "2026-12-06T14:36:05+00:00",
-   "summary": "KYIV: President Volodymyr Zelenskiy called on the US to change tactics in efforts to end the war in Ukraine, saying Russia’s attacks on civilian infrastructure demanded stronger sanctions and an increase in air defence supplies. In an interview with US cable news channel Newsmax on Sunday, Zelenskiy said Russia had fai…",
-   "image": "https://i.brecorder.com/large/2026/11/21202041061b866.webp",
+   "published": "2026-12-06T23:43:28+00:00",
+   "summary": "ALEPPO, (Syria): Syria’s northern province of Aleppo will receive up to 500 megawatts of electricity from neighbouring Turkey’s power grid, energy ministers from both countries said on Sunday. The line, stretching from Turkey’s Birecik to Aleppo, is currently supplying 250 MW and will reach full capacity within two wee…",
+   "image": "https://i.brecorder.com/large/2023/08/08121324fa7f271.jpg",
    "topics": [
-    "Construction & projects"
+    "Energy & power"
    ],
-   "relevant": true,
+   "relevant": false,
    "domestic": false
   },
   {
-   "title": "PM Shehbaz reviews wheat stocks, supply and demand situation",
-   "url": "https://www.brecorder.com/news/40452316/pm-shehbaz-reviews-wheat-stocks-supply-and-demand-situation",
+   "title": "Fed expected to raise rates as inflation bites",
+   "url": "https://www.brecorder.com/news/40452382/fed-expected-to-raise-rates-as-inflation-bites",
    "source": "Business Recorder",
-   "published": "2026-12-06T14:26:12+00:00",
-   "summary": "Prime Minister Shehbaz Sharif on Sunday chaired a meeting to review the country’s wheat stocks, supply and demand situation, and measures to curb hoarding. The meeting was informed that sufficient wheat stocks were available to meet the country’s requirements. The prime minister directed federal and provincial governme…",
-   "image": "https://i.brecorder.com/large/2026/12/061926052f67b09.webp",
+   "published": "2026-12-06T23:43:28+00:00",
+   "summary": "WASHINGTON: US Federal Reserve policymakers are set to meet next week with markets expecting them to resume raising interest rates to combat stubbornly high inflation, which hit another three-year high in October. The central bank’s Federal Open Market Committee (FOMC) will start a two-day meeting on Tuesday, with a ra…",
+   "image": "https://i.brecorder.com/large/2026/01/29012212b085802.webp",
    "topics": [
-    "Advertising & media"
+    "Economy"
    ],
-   "relevant": true,
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Poultry sector urged to adopt modern disease diagnosis",
+   "url": "https://www.brecorder.com/news/40452328/poultry-sector-urged-to-adopt-modern-disease-diagnosis",
+   "source": "Business Recorder",
+   "published": "2026-12-06T23:43:27+00:00",
+   "summary": "FAISALABAD: Pakistan’s poultry sector, which plays a critical role in national food and nutrition security, is increasingly vulnerable to recurring disease threats that cause billions of rupees in losses. Meanwhile, the misuse of antibiotics is accelerating antimicrobial resistance (AMR) in poultry, harming human healt…",
+   "image": "https://i.brecorder.com/large/2021/06/60cfbd19231e9.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
