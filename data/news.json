@@ -1,73 +1,21 @@
 {
- "generated": "2026-12-08T09:50:03+00:00",
- "count": 45,
- "relevant_count": 5,
- "domestic_count": 10,
+ "generated": "2026-12-08T21:47:10+00:00",
+ "count": 34,
+ "relevant_count": 1,
+ "domestic_count": 1,
  "sources": {
-  "Dawn": "ok (14)",
-  "Business Recorder": "ok (15)",
-  "The Express Tribune": "ok (10)",
+  "Dawn": "error: RuntimeError",
+  "Business Recorder": "ok (17)",
+  "The Express Tribune": "ok (9)",
   "ARY News": "ok (5)"
  },
  "stories": [
   {
-   "title": "Govt raises $471m through inaugural rupee-linked bond",
-   "url": "https://www.dawn.com/news/2049851/govt-raises-471m-through-inaugural-rupee-linked-bond",
-   "source": "Dawn",
-   "published": "2026-12-08T08:41:40+00:00",
-   "summary": "ISLAMABAD: Pakistan has raised $471 million (Rs130 billion) through its inaugural rupee-denominated, US dollar-settled bond, Adviser to the Finance Minister Khurram Schehzad announced on Tuesday. “The Ministry of Finance had successfully priced its inaugural PKR-denominated, US dollar-settled international sovereign bo…",
-   "image": "https://i.dawn.com/large/2026/04/22072951eb7d30d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "High energy costs, expensive financing hit export growth",
-   "url": "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth",
-   "source": "Dawn",
-   "published": "2026-12-08T04:44:34+00:00",
-   "summary": "ISLAMABAD: The Ministry of Commerce has informed the National Assembly Standing Committee on Finance that high energy costs and expensive financing remain major impediments to export growth, prompting lawmakers to call for a coherent strategy to address the economy’s underlying structural weaknesses. While export perfo…",
-   "image": "https://i.dawn.com/large/2021/08/610f593c86e00.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Steps to boost agriculture competitiveness discussed",
-   "url": "https://www.dawn.com/news/2049785/steps-to-boost-agriculture-competitiveness-discussed",
-   "source": "Dawn",
-   "published": "2026-12-08T01:10:04+00:00",
-   "summary": "ISLAMABAD: Challenges confronting Pakistan’s agricultural exports, particularly transportation constraints, logistical and regulatory bottlenecks, limited market access and disruptions in traditional trade routes were discussed at a meeting on Monday. The meeting chaired by Minister for National Food Security and Resea…",
-   "image": "https://i.dawn.com/large/2026/04/15073915f62d8c3.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Industrial tariff expected to reduce in next 2-3 months: power minister",
-   "url": "https://www.dawn.com/news/2049650/industrial-tariff-expected-to-reduce-in-next-2-3-months-power-minister",
-   "source": "Dawn",
-   "published": "2026-12-07T14:03:52+00:00",
-   "summary": "Power Minister Sardar Awais Khan Leghari on Monday said that electricity tariff for industrial consumers was expected to reduce to nine cents per unit from 11.7 cents in the next two to three months under a tariff financing programme. Leghari said this while addressing a conference in Islamabad. He said the cost of ele…",
-   "image": "https://i.dawn.com/large/2026/12/07190744e6164fd.webp",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40452455/intra-day-update-rupee-records-gain-against-us-dollar",
+   "url": "https://www.brecorder.com/news/40452632/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
-   "published": "2026-12-07T13:56:52+00:00",
-   "summary": "The Pakistani rupee gained against the US dollar, appreciating 0.01% in the inter-bank market on Monday. The local unit closed the day at 276.32, a gain of Re0.03 against the greenback. During the previous week, the Pakistani rupee extended its marginal gain against the US dollar, appreciating 0.03% in the inter-bank m…",
+   "published": "2026-12-08T15:22:50+00:00",
+   "summary": "The Pakistani rupee gained against the US dollar in the inter-bank market on Tuesday. The local unit closed the day at 276.31, a gain of Re0.01 against the greenback. On Monday , the local unit closed at 276.32 against the greenback. Globally, the US dollar edged up on ​Tuesday, remaining close to its 21-month high as …",
    "image": "https://i.brecorder.com/large/2026/12/07160318923deec.webp",
    "topics": [
     "Economy"
@@ -76,77 +24,12 @@
    "domestic": true
   },
   {
-   "title": "Consumers pay as coal terminal holds back Rs6.4bn in royalties",
-   "url": "https://www.dawn.com/news/2049554/consumers-pay-as-coal-terminal-holds-back-rs64bn-in-royalties",
-   "source": "Dawn",
-   "published": "2026-12-07T04:46:37+00:00",
-   "summary": "• PIBTL’s unpaid dues to Port Qasim Authority rise ninefold in four years; PQA receives just 56 paisa per rupee due during FY26 • Nepra builds royalty into power bills; firm counts late penalties as public contribution ISLAMABAD: The Port Qasim Authority (PQA) has allowed Pakistan International Bulk Terminal Limited (P…",
-   "image": "https://i.dawn.com/large/2026/11/230410562eb3a3a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "EOBI challenges acquittal of former officials in IHC",
-   "url": "https://www.dawn.com/news/2049345/eobi-challenges-acquittal-of-former-officials-in-ihc",
-   "source": "Dawn",
-   "published": "2026-12-06T04:18:51+00:00",
-   "summary": "ISLAMABAD: The Employees’ Old-Age Benefits Institution (EOBI) has approached the Islamabad High Court (IHC), challenging the acquittal of eight former officials and co-accused in a multi-billion-rupee corruption case involving funds meant for pensioners. The appeal challenges the Sp­­e­cial Court Central’s Sept 14 orde…",
-   "image": "https://i.dawn.com/large/2021/04/6088d78a58303.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Asian Development Bank to help Pakistan build agrifood chains",
-   "url": "https://www.dawn.com/news/2049324/asian-development-bank-to-help-pakistan-build-agrifood-chains",
-   "source": "Dawn",
-   "published": "2026-12-06T02:38:37+00:00",
-   "summary": "ISLAMABAD: The Asian Develo­p­ment Bank will provide technical assistance to Pakistan to develop a pipeline of agrifood value-chain investments, supporting the government’s priority of creating a more export-oriented, high-value-added agri sector. The technical assistance contributes to ADB’s $40 billion commitment to …",
-   "image": "https://i.dawn.com/large/2026/12/06073758b9c6aff.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Domestic bonds attract $1bn inflows in July-Nov",
-   "url": "https://www.dawn.com/news/2049325/domestic-bonds-attract-1bn-inflows-in-july-nov",
-   "source": "Dawn",
-   "published": "2026-12-06T02:36:09+00:00",
-   "summary": "KARACHI: Foreign inflows into domestic bonds exceeded $1 billion in the first five months of the current fiscal year, mirroring a rise in foreign direct investment (FDI) in the country. The State Bank’s latest data showed that Pakistan Investment Bonds (PIBs) and Treasury Bills collectively attracted $1.01bn, reflectin…",
-   "image": "https://i.dawn.com/large/2021/04/606543d296d13.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Equities shed 3,875 points amid panic selling",
-   "url": "https://www.dawn.com/news/2049317/equities-shed-3875-points-amid-panic-selling",
-   "source": "Dawn",
-   "published": "2026-12-05T23:31:46+00:00",
-   "summary": "KARACHI: The Pakistan Stock Exchange (PSX) suffered massive pruning in the outgoing week dragging the benchmark KSE-100 index below the 174,000 level as a lack of positive triggers and concerns over a US regulatory move involving United Bank Ltd (UBL) ignited panic-selling from the nervous investors. According to Arif …",
-   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan prices inaugural rupee-denominated international bond",
-   "url": "https://www.brecorder.com/news/40452584/pakistan-prices-inaugural-rupee-denominated-international-bond",
+   "title": "No country can become wealthy without assured energy supply, says Sherry Rehman",
+   "url": "https://www.brecorder.com/news/40452656/no-country-can-become-wealthy-without-assured-energy-supply-says-sherry-rehman",
    "source": "Business Recorder",
-   "published": "2026-12-08T08:53:30+00:00",
-   "summary": "Pakistan has priced its inaugural PKR-denominated, US Dollar-settled international sovereign bond under its Global Medium-Term Note (GMTN) Programme worth Rs130 billion (approx $471 million) , offering a 12.50% coupon on the three-year instrument as the government seeks to diversify its funding sources and tap internat…",
-   "image": "https://i.brecorder.com/large/2026/12/081031045765b29.webp",
+   "published": "2026-12-08T18:07:12+00:00",
+   "summary": "No country can become wealthy without an assured energy supply, and Pakistan must chart a clear path away from imported fossil fuels towards a renewable energy system owned by the people, Senator Sherry Rehman said on Tuesday, according to a press release. Addressing the opening day of the 3rd Asia Energy Transition Su…",
+   "image": "https://i.brecorder.com/large/2026/12/08230657585c4e7.webp",
    "topics": [
     "Economy"
    ],
@@ -154,14 +37,105 @@
    "domestic": false
   },
   {
-   "title": "Doha says Iran targeted one of its LNG tankers in 'hostile act'",
-   "url": "https://www.brecorder.com/news/40452618/doha-says-iran-targeted-one-of-its-lng-tankers-in-hostile-act",
+   "title": "US stocks rise as some AI names advance",
+   "url": "https://www.brecorder.com/news/40452652/us-stocks-rise-as-some-ai-names-advance",
    "source": "Business Recorder",
-   "published": "2026-12-08T08:09:44+00:00",
-   "summary": "DOHA: Qatar Tuesday said Iran targeted one of its liquefied natural gas tankers in a “dangerous escalation”, days after Iranian Foreign Minister Abbas Araghchi met his Qatari counterpart and others top diplomats in Doha. “The State of Qatar condemns, in the strongest terms, the targeting of the liquefied natural gas (L…",
-   "image": "https://i.brecorder.com/large/2026/10/01064342dacbe1c.webp",
+   "published": "2026-12-08T16:10:50+00:00",
+   "summary": "NEW YORK: Wall Street stocks rose early Tuesday, bouncing after two straight down sessions ahead of a Federal Reserve meeting expected to produce another interest rate hike. Nvidia and Oracle were among the artificial intelligence-focused equities that moved higher in the early going, reversing recent weakness. “There’…",
+   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
    "topics": [
-    "Energy & power"
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US Fed opens two-day meeting with rate hike expected",
+   "url": "https://www.brecorder.com/news/40452650/us-fed-opens-two-day-meeting-with-rate-hike-expected",
+   "source": "Business Recorder",
+   "published": "2026-12-08T16:00:34+00:00",
+   "summary": "WASHINGTON: US Federal Reserve policymakers opened a two-day meeting on Tuesday, with markets expecting a 25-basis-point interest rate hike to combat stubbornly high inflation. The decision by the 12 voting members of the Federal Open Market Committee (FOMC) will be announced at 2:00 pm local time (1900 GMT) on Wednesd…",
+   "image": "https://i.brecorder.com/large/2025/10/141957504261ad2.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold edges up as traders brace for Fed's final rate decision of the year",
+   "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
+   "source": "Business Recorder",
+   "published": "2026-12-08T14:59:02+00:00",
+   "summary": "Gold prices edged up on Tuesday and held near a three-week high touched in the previous session as investors awaited the Federal Reserve’s policy meeting and upcoming US inflation data. Spot gold rose 0.2% to $3,783.56 per ounce by 09:33 a.m. ET (1433 GMT) after hitting $3,822.83 in the previous session, its highest si…",
+   "image": "https://i.brecorder.com/large/2026/12/07073834ba5c7ae.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US trade deficit expands to highest level in 19 months",
+   "url": "https://www.brecorder.com/news/40452642/us-trade-deficit-expands-to-highest-level-in-19-months",
+   "source": "Business Recorder",
+   "published": "2026-12-08T14:11:51+00:00",
+   "summary": "WASHINGTON: The US trade deficit expanded to its highest level in 19 months in October, government data showed Wednesday, with imports of goods related to the AI boom driving the gap. The trade gap in the world’s largest economy increased by 15 percent percent to $120.3 billion, according to Commerce Department data fo…",
+   "image": "https://i.brecorder.com/large/2026/02/191917377cf423d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Kenya signs loan deal worth $250 million with China for highway expansion",
+   "url": "https://www.brecorder.com/news/40452638/kenya-signs-loan-deal-worth-250-million-with-china-for-highway-expansion",
+   "source": "Business Recorder",
+   "published": "2026-12-08T13:46:14+00:00",
+   "summary": "NAIROBI: Kenya has signed a 1.68 billion yuan ($250.52 million) loan with China for the expansion of a highway linking the capital to a nearby town, the Kenyan ministry of finance said on Tuesday. The loan, which is equivalent to 32.7 billion shillings, carries a low interest rate, which is also known as concessional t…",
+   "image": "https://i.brecorder.com/large/2026/12/08184603c802e64.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan raises Rs130 billion through first rupee-denominated international bond",
+   "url": "https://tribune.com.pk/story/2644595/pakistan-raises-rs130-billion-through-first-rupee-denominated-international-bond",
+   "source": "The Express Tribune",
+   "published": "2026-12-08T12:59:17+00:00",
+   "summary": "Advisor to the Finance Minister Khurram Schehzad says the three-year bond carries a coupon rate of 12.50 per cent",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Copper claws back ground on China supply squeeze, rising imports",
+   "url": "https://www.brecorder.com/news/40452631/copper-claws-back-ground-on-china-supply-squeeze-rising-imports",
+   "source": "Business Recorder",
+   "published": "2026-12-08T11:16:29+00:00",
+   "summary": "Copper prices climbed on Tuesday, bouncing back from a dip in the previous session on tight availability and rising imports in top metals consumer China. Benchmark three-month copper on the London Metal Exchange was up 0.9% at $12,200.50 a metric ton as of 1030 GMT, after ending down more than 2% on Monday. The metal u…",
+   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee closes at one-week high on foreign inflows, exporter hedging",
+   "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging",
+   "source": "Business Recorder",
+   "published": "2026-12-08T10:09:37+00:00",
+   "summary": "MUMBAI: The Indian rupee closed at its strongest level in a week on Tuesday, as dollar flows that traders linked to likely foreign buying of local stocks and exporter hedging added to support from lower oil prices. The Indian rupee closed at 92.5350 per dollar, up 0.2% from its previous closing level. During the sessio…",
+   "image": "https://i.brecorder.com/large/2026/11/04080610b68c2c9.webp",
+   "topics": [
+    "Economy"
    ],
    "relevant": false,
    "domestic": false
@@ -310,63 +284,11 @@
    "domestic": false
   },
   {
-   "title": "Wheat rises from 5-1/2-month lows as US dollar rally falters",
-   "url": "https://www.brecorder.com/news/40452586/wheat-rises-from-5-12-month-lows-as-us-dollar-rally-falters",
-   "source": "Business Recorder",
-   "published": "2026-12-08T05:58:23+00:00",
-   "summary": "CANBERRA: Chicago wheat futures rose on Tuesday from Monday’s 5-1/2-month low, supported by restricted supply from the Black Sea region and a weakening of the US dollar, but expectations of plentiful supply from Australia and Argentina kept a lid on gains. Soybean and corn futures rose slightly, helped by strong demand…",
-   "image": "https://i.brecorder.com/large/2024/04/661b020607723.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX gives up morning gains, sheds 41 points amid volatile trade",
    "url": "https://tribune.com.pk/story/2644544/psx-gives-up-morning-gains-sheds-41-points-amid-volatile-trade",
    "source": "The Express Tribune",
    "published": "2026-12-08T04:06:30+00:00",
    "summary": "KSE-100 Index slips into negative territory as oil prices fall for fourth straight session",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Wall Street's 23-hour trading era ramps up pressure on rivals",
-   "url": "https://www.brecorder.com/news/40452480/wall-streets-23-hour-trading-era-ramps-up-pressure-on-rivals",
-   "source": "Business Recorder",
-   "published": "2026-12-07T20:01:37+00:00",
-   "summary": "SINGAPORE/HONG KONG: US stocks opened for their first 23-hour session on Monday in Asia, ushering in a new era of round-the-clock trading in the world’s biggest stock markets and heaping pressure on global rivals. The move is meant to help investors react more quickly to news that breaks outside US market hours, though…",
-   "image": "https://i.brecorder.com/large/2026/04/08212230904c73c.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Mohmand Dam cost rises to Rs666b",
-   "url": "https://tribune.com.pk/story/2644434/mohmand-dam-cost-rises-to-rs666b",
-   "source": "The Express Tribune",
-   "published": "2026-12-07T16:01:31+00:00",
-   "summary": "ECNEC approves Rs1tr projects with massive cost overruns",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Smartphone import bill crosses $726.5m",
-   "url": "https://tribune.com.pk/story/2644437/smartphone-import-bill-crosses-7265m",
-   "source": "The Express Tribune",
-   "published": "2026-12-07T16:01:31+00:00",
-   "summary": "Used smartphone imports reach 347,157 units as industry warns of pressure on local manufacturers",
    "image": null,
    "topics": [
     "Economy"
@@ -414,59 +336,6 @@
    "domestic": false
   },
   {
-   "title": "PSX opens week in red, declines by 1,900 points",
-   "url": "https://www.dawn.com/news/2049628/psx-opens-week-in-red-declines-by-1900-points",
-   "source": "Dawn",
-   "published": "2026-12-07T11:49:36+00:00",
-   "summary": "The Pakistan Stock Exchange’s (PSX) benchmark KSE-100 index opened the week on a negative note, declining by 1,900 points. The KSE-100 index opened at 168,976.34 points, down by 4,812.96 points (2.77 per cent) from the previous close of 173,789.30. By 1:24pm, the market recovered some losses to reach 172,296.63 — still…",
-   "image": "https://i.dawn.com/large/2025/04/13104728398908e.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Why firms avoid stock market listing",
-   "url": "https://www.dawn.com/news/2049512/why-firms-avoid-stock-market-listing",
-   "source": "Dawn",
-   "published": "2026-12-07T00:19:52+00:00",
-   "summary": "Pakistan needs to nearly double the number of companies listed on its stock exchange to 1,000 by 2030, but high taxation, undocumented businesses and resistance among family-owned enterprises to sharing ownership are holding back the expansion of the capital market, says LSE Capital Limited Chief Executive Aftab Ahmed …",
-   "image": "https://i.dawn.com/large/2026/12/07031519b61a5f5.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "India, UK working to resolve Scotch whisky row: British envoy",
-   "url": "https://www.dawn.com/news/2049418/india-uk-working-to-resolve-scotch-whisky-row-british-envoy",
-   "source": "Dawn",
-   "published": "2026-12-06T07:39:15+00:00",
-   "summary": "Britain’s top diplomat in India on Sunday expressed confidence that both countries will soon resolve a row over Scotch whisky imports, saying a “good solution” would be found. The disagreement centres on whether bulk Scotch whisky shipped to India for blending should qualify for lower tariffs granted under the countrie…",
-   "image": "https://i.dawn.com/large/2026/12/06123238f216d31.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan's exports to Europe fall 2.64pc YoY in first four months of FY27",
-   "url": "https://www.dawn.com/news/2049394/pakistans-exports-to-europe-fall-264pc-yoy-in-first-four-months-of-fy27",
-   "source": "Dawn",
-   "published": "2026-12-06T02:48:17+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX slumps on bank fallout",
    "url": "https://tribune.com.pk/story/2644100/psx-slumps-on-bank-fallout",
    "source": "The Express Tribune",
@@ -477,19 +346,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Aurangzeb wraps up key economic meetings in US",
-   "url": "https://www.dawn.com/news/2049093/aurangzeb-wraps-up-key-economic-meetings-in-us",
-   "source": "Dawn",
-   "published": "2026-12-05T02:52:52+00:00",
-   "summary": "• Outlines G-24 chair priorities, discusses climate financing, Borrowers’ Forum with secretariat head • Proposes hosting technical meeting in early February • Highlights energy, critical minerals in talks with Bessent; thanks Washington for IMF backing WASHINGTON: Finance Minister Muhammad Aurangzeb concluded a three-d…",
-   "image": "https://i.dawn.com/large/2026/07/22225449dbe6689.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -525,6 +381,19 @@
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock ends lower as KSE 100 index looses over 100 points",
+   "url": "https://arynews.tv/psx-stock-ends-lower-as-kse-100-index-looses-over-100-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock ends lower as KSE 100 index looses over 100 points",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks-1.jpg",
    "topics": [
     "Economy"
    ],
@@ -577,19 +446,6 @@
    "published": null,
    "summary": "Gold prices decline in Pakistan as dollar firms",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/04/Today-Gold-prices-in-Pakistan.jpg.jpeg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: Stock closes lower as KSE-100 index sheds over 400 points",
-   "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-sheds-over-400-points",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PSX: Stock closes lower as KSE-100 index sheds over 400 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks-1.jpg",
    "topics": [
     "Economy"
    ],
