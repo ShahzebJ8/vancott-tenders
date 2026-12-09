@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-09T06:26:03+00:00",
- "count": 43,
- "relevant_count": 5,
- "domestic_count": 9,
+ "generated": "2026-12-09T21:34:08+00:00",
+ "count": 38,
+ "relevant_count": 3,
+ "domestic_count": 8,
  "sources": {
-  "Dawn": "ok (11)",
-  "Business Recorder": "ok (17)",
+  "Dawn": "ok (8)",
+  "Business Recorder": "ok (14)",
   "The Express Tribune": "ok (9)",
   "ARY News": "ok (5)"
  },
  "stories": [
   {
-   "title": "PSX ends marginally lower amid volatility",
-   "url": "https://www.dawn.com/news/2049978/psx-ends-marginally-lower-amid-volatility",
-   "source": "Dawn",
-   "published": "2026-12-09T03:56:47+00:00",
-   "summary": "KARACHI: The Pakis­tan Stock Exchange (PSX) on Tuesday remained under pressure despite a positive opening, as the index failed to sustain the early rally amid profit-taking driven by geopolitical and security concerns, extending losses for the second straight session. Topline Securities said the market witnessed a high…",
-   "image": "https://i.dawn.com/large/2026/04/050846012869c0f.webp",
+   "title": "Rupee records gain against US dollar",
+   "url": "https://www.brecorder.com/news/40452811/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-09T14:08:27+00:00",
+   "summary": "The Pakistani rupee gained against the US dollar in the inter-bank market on Wednesday. The local unit closed the day at 276.30, a gain of Re0.01 against the greenback. On Tuesday , the local unit closed at 276.31 against the dollar. Globally, the US dollar held near a 21-month high in early Asian trade on Wednesday as…",
+   "image": "https://i.brecorder.com/large/2026/12/07160318923deec.webp",
    "topics": [
     "Economy"
    ],
@@ -24,12 +24,12 @@
    "domestic": true
   },
   {
-   "title": "JI accuses PPP of withholding Rs4,032bn Karachi share",
-   "url": "https://www.brecorder.com/news/40452740/ji-accuses-ppp-of-withholding-rs4032bn-karachi-share",
-   "source": "Business Recorder",
-   "published": "2026-12-09T02:10:08+00:00",
-   "summary": "KARACHI: Jamaat-e-Islami (JI) Pakistan chief Hafiz Naeemur Rehman on Monday accused the Pakistan People’s Party (PPP) government of withholding Karachi’s resources, saying it had failed to provide a single rupee in development funds to JI-elected local government representatives over the past three years. He demanded t…",
-   "image": "https://i.brecorder.com/large/2025/12/27075046f4c6173.webp",
+   "title": "PSX ends marginally lower amid volatility",
+   "url": "https://www.dawn.com/news/2049978/psx-ends-marginally-lower-amid-volatility",
+   "source": "Dawn",
+   "published": "2026-12-09T03:56:47+00:00",
+   "summary": "KARACHI: The Pakis­tan Stock Exchange (PSX) on Tuesday remained under pressure despite a positive opening, as the index failed to sustain the early rally amid profit-taking driven by geopolitical and security concerns, extending losses for the second straight session. Topline Securities said the market witnessed a high…",
+   "image": "https://i.dawn.com/large/2026/04/050846012869c0f.webp",
    "topics": [
     "Economy"
    ],
@@ -47,19 +47,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40452632/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-08T15:22:50+00:00",
-   "summary": "The Pakistani rupee gained against the US dollar in the inter-bank market on Tuesday. The local unit closed the day at 276.31, a gain of Re0.01 against the greenback. On Monday , the local unit closed at 276.32 against the greenback. Globally, the US dollar edged up on ​Tuesday, remaining close to its 21-month high as …",
-   "image": "https://i.brecorder.com/large/2026/12/07160318923deec.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": true
   },
   {
@@ -128,6 +115,162 @@
    "domestic": true
   },
   {
+   "title": "Fed raises rates by quarter percentage point, sees multiple hikes next year",
+   "url": "https://www.brecorder.com/news/40452839/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-next-year",
+   "source": "Business Recorder",
+   "published": "2026-12-09T20:34:27+00:00",
+   "summary": "WASHINGTON: The Federal Reserve increased interest rates by a quarter of a percentage point on Wednesday and signaled borrowing costs will rise further in 2027, as US central bank policymakers ignored President Donald Trump’s call for a rate cut and pressed ahead with efforts to bring down persistently high inflation. …",
+   "image": "https://i.brecorder.com/large/2026/12/1001371718ac992.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Chery Master Pakistan launches new year special offer valid till 31st Dec'26",
+   "url": "https://www.brecorder.com/news/40452826/chery-master-pakistan-launches-new-year-special-offer-valid-till-31st-dec26",
+   "source": "Business Recorder",
+   "published": "2026-12-09T15:04:39+00:00",
+   "summary": "At Chery Master Pakistan, putting customers first has always guided our decisions. From prioritising service first before sales, to absorbing successive sales tax increases since July 2026, we have maintained Tiggo lineup current prices at the original 8.5% GST level, despite the rate increasing to 25% and subsequently…",
+   "image": "https://i.brecorder.com/large/2026/12/09195632f45f0fa.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "US Fed expected to raise rates despite extraordinary Trump pressure",
+   "url": "https://www.brecorder.com/news/40452825/us-fed-expected-to-raise-rates-despite-extraordinary-trump-pressure",
+   "source": "Business Recorder",
+   "published": "2026-12-09T14:55:49+00:00",
+   "summary": "WASHINGTON: US Federal Reserve policymakers were expected to raise interest rates Wednesday despite intense pressure from President Donald Trump, who publicly berated the board ahead of the decision, insisting there is “no inflation” and demanding they lower the rate. The central bank’s Federal Open Market Committee (F…",
+   "image": "https://i.brecorder.com/large/2025/10/141957504261ad2.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US stocks tread water ahead of Fed decision",
+   "url": "https://www.brecorder.com/news/40452824/us-stocks-tread-water-ahead-of-fed-decision",
+   "source": "Business Recorder",
+   "published": "2026-12-09T14:52:31+00:00",
+   "summary": "NEW YORK: Wall Street stocks were little changed early Wednesday as markets awaited a Federal Reserve decision expected to hint at the likelihood of future interest rate hikes to curb inflation. Futures markets have predicted with near certainty a quarter-point interest rate hike for December but there is debate on the…",
+   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Most Gulf markets fall after Houthis attack Riyadh landmark",
+   "url": "https://www.brecorder.com/news/40452819/most-gulf-markets-fall-after-houthis-attack-riyadh-landmark",
+   "source": "Business Recorder",
+   "published": "2026-12-09T13:23:42+00:00",
+   "summary": "Most Gulf stock markets ended lower on Wednesday with no diplomatic breakthrough on the US-Iran conflict in sight, maritime risks in the Gulf mounting and hostilities between the Saudi-led coalition and the Houthis escalating. US Treasury Secretary Scott Bessent said Iran’s economy was deteriorating faster under Americ…",
+   "image": "https://i.brecorder.com/large/2025/05/301945203636db6.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: KSE-100 gains nearly 300 points",
+   "url": "https://www.brecorder.com/news/40452775/psx-kse-100-gains-nearly-300-points",
+   "source": "Business Recorder",
+   "published": "2026-12-09T12:37:29+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a range-bound session on Wednesday, with the benchmark KSE-100 Index fluctuating both ways before closing with a gain of nearly 300 points. During the session, the benchmark remained volatile before recovering on the back of renewed buying interest. At close, the benchmark in…",
+   "image": "https://i.brecorder.com/large/2026/12/091002561810a33.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "83pc believe Pakistan heading in wrong direction, Ipsos survey finds",
+   "url": "https://tribune.com.pk/story/2644766/83pc-believe-pakistan-heading-in-wrong-direction-ipsos-survey-finds",
+   "source": "The Express Tribune",
+   "published": "2026-12-09T12:02:12+00:00",
+   "summary": "Pakistan's consumer confidence falls to 32.5 as inflation, unemployment and rising utility costs weigh on households",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "ADB projects Pakistan’s GDP growth steady at 3.7%",
+   "url": "https://tribune.com.pk/story/2644763/adb-projects-pakistans-gdp-growth-steady-at-37",
+   "source": "The Express Tribune",
+   "published": "2026-12-09T11:46:52+00:00",
+   "summary": "Maintains country's gross domestic product growth forecast at level projected in its September 2026 outlook",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee ends flat, forward premiums slip with focus turning to Fed decision",
+   "url": "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision",
+   "source": "Business Recorder",
+   "published": "2026-12-09T10:16:21+00:00",
+   "summary": "MUMBAI: The Indian rupee closed nearly flat on Wednesday, wedged between two-sided foreign portfolio flows and caution heading into the US Federal Reserve’s policy decision where a rate hike is widely anticipated. The Indian rupee closed at 92.53 per dollar, barely changed from 92.5350 in the previous session. While pe…",
+   "image": "https://i.brecorder.com/large/2026/11/04080610b68c2c9.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "New Zealand dollar firms as RBNZ flags more tightening after rate hike",
+   "url": "https://www.brecorder.com/news/40452795/new-zealand-dollar-firms-as-rbnz-flags-more-tightening-after-rate-hike",
+   "source": "Business Recorder",
+   "published": "2026-12-09T07:35:12+00:00",
+   "summary": "SYDNEY: The New Zealand dollar rose for a third day on Wednesday after the central bank delivered a widely expected rate hike and signalled further tightening ahead, pushing bond yields higher. The kiwi gained 0.4% to $0.5436, extending its recent winning streak and bouncing away from an 18-year low of $0.5362. It brok…",
+   "image": "https://i.brecorder.com/large/2026/07/231115114796996.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "South Korea shares decline ahead of FOMC; won gains",
+   "url": "https://www.brecorder.com/news/40452788/south-korea-shares-decline-ahead-of-fomc-won-gains",
+   "source": "Business Recorder",
+   "published": "2026-12-09T06:38:48+00:00",
+   "summary": "SEOUL: Round-up of South Korean financial markets: South Korean shares fell on Wednesday as investors remained cautious ahead of the Federal Reserve’s interest rate decision. The won strengthened, while the benchmark bond yield rose. The benchmark KOSPI was down 54.49 points, or 1.02%, at 5,273.92 as of 02:51 GMT. Chip…",
+   "image": "https://i.brecorder.com/large/2026/11/30080412a9b53e7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China's yuan slips as traders stay cautious ahead of Fed decision",
+   "url": "https://www.brecorder.com/news/40452787/chinas-yuan-slips-as-traders-stay-cautious-ahead-of-fed-decision",
+   "source": "Business Recorder",
+   "published": "2026-12-09T06:30:56+00:00",
+   "summary": "HONG KONG: The yuan extended losses against the dollar on Wednesday , as traders stayed on the sidelines ahead of the Federal Reserve’s interest rate decision, while data showed inflation cooling slightly in China. Spot yuan was 0.03% lower at 6.6749 to the dollar as of 0240 GMT, after trading in a range of 6.6726 to 6…",
+   "image": "https://i.brecorder.com/large/2026/01/151045427d1257b.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "Wheat stuck near 5-1/2-month lows as ample supply feeds bearish mood",
    "url": "https://www.brecorder.com/news/40452785/wheat-stuck-near-5-12-month-lows-as-ample-supply-feeds-bearish-mood",
    "source": "Business Recorder",
@@ -180,19 +323,6 @@
    "domestic": false
   },
   {
-   "title": "PSX: selling continues, KSE-100 down nearly 300 points",
-   "url": "https://www.brecorder.com/news/40452775/psx-selling-continues-kse-100-down-nearly-300-points",
-   "source": "Business Recorder",
-   "published": "2026-12-09T05:16:24+00:00",
-   "summary": "Selling continued at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding nearly 300 points in early trading as investors remained cautious on Wednesday. At 9:55am, the benchmark index hovered at 171,371.88, down 286.03 points (0.17%). Selling was observed in key sectors, including automobile as…",
-   "image": "https://i.brecorder.com/large/2026/12/091002561810a33.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "UBL buys out Khushhali Microfinance Bank, makes it subsidiary",
    "url": "https://www.brecorder.com/news/40452774/ubl-buys-out-khushhali-microfinance-bank-makes-it-subsidiary",
    "source": "Business Recorder",
@@ -207,79 +337,14 @@
    "domestic": false
   },
   {
-   "title": "Indian shares set for positive start ahead of Fed rate decision",
-   "url": "https://www.brecorder.com/news/40452766/indian-shares-set-for-positive-start-ahead-of-fed-rate-decision",
-   "source": "Business Recorder",
-   "published": "2026-12-09T02:46:34+00:00",
-   "summary": "Indian shares are expected to open higher on Wednesday , although caution ahead of the US Federal Reserve’s interest rate ​decision could cap gains as investors assess the global ‌inflation outlook. GIFT Nifty futures were at 26,083 points as of 7:45 a.m. IST, indicating a positive start for the benchmark Nifty 50 inde…",
-   "image": "https://i.brecorder.com/large/2026/12/09074509f48abd2.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee upward momentum faces test from rising US yields, potential outflow",
-   "url": "https://www.brecorder.com/news/40452765/indian-rupee-upward-momentum-faces-test-from-rising-us-yields-potential-outflow",
-   "source": "Business Recorder",
-   "published": "2026-12-09T02:44:33+00:00",
-   "summary": "MUMBAI: The Indian rupee’s recent upward momentum faces headwinds on Wednesday from rising US Treasury yields ahead of the Federal Reserve’s policy ​decision and dollar demand from a potential outflow. The Indian rupee is ‌expected to open marginally weaker, per traders, having settled at 92.5350 to the dollar on Tuesd…",
-   "image": "https://i.brecorder.com/large/2026/12/0907421919b5eac.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Asian shares dip on tech losses as Nvidia, Fed jitters weigh",
-   "url": "https://www.brecorder.com/news/40452764/asian-shares-dip-on-tech-losses-as-nvidia-fed-jitters-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-09T02:41:32+00:00",
-   "summary": "HONG KONG: Asian markets edged lower on Wednesday , as uncertainty around Nvidia and ​the AI spending boom overshadowed a modest Wall Street rebound ahead of a Federal Reserve decision on ‌interest rates. MSCI’s broadest index of Asia-Pacific shares outside Japan lost 0.7%, not far from the one-week low hit in the prev…",
-   "image": "https://i.brecorder.com/large/2026/12/090738113f1fd2d.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US stocks rise as some AI names advance",
-   "url": "https://www.brecorder.com/news/40452652/us-stocks-rise-as-some-ai-names-advance",
-   "source": "Business Recorder",
-   "published": "2026-12-08T16:10:50+00:00",
-   "summary": "NEW YORK: Wall Street stocks rose early Tuesday, bouncing after two straight down sessions ahead of a Federal Reserve meeting expected to produce another interest rate hike. Nvidia and Oracle were among the artificial intelligence-focused equities that moved higher in the early going, reversing recent weakness. “There’…",
-   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "KCCDZ shelved over land dispute",
-   "url": "https://tribune.com.pk/story/2644611/kccdz-shelved-over-land-dispute",
+   "title": "NEPRA approves Rs2.86 per unit power tariff hike for three months",
+   "url": "https://tribune.com.pk/story/2644705/nepra-approves-rs286-per-unit-power-tariff-hike-for-three-months",
    "source": "The Express Tribune",
-   "published": "2026-12-08T15:55:27+00:00",
-   "summary": "Ministry advises against $3b project at CPEC meeting; inquiry ordered into MoU",
+   "published": "2026-12-09T01:44:12+00:00",
+   "summary": "Increase approved under the forward-looking fuel charges adjustment",
    "image": null,
    "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan raises Rs130b via rupee bond",
-   "url": "https://tribune.com.pk/story/2644612/pakistan-raises-rs130b-via-rupee-bond",
-   "source": "The Express Tribune",
-   "published": "2026-12-08T15:55:27+00:00",
-   "summary": "Three-year paper carries 12.50% coupon, settles in dollars",
-   "image": null,
-   "topics": [
-    "Economy"
+    "Energy & power"
    ],
    "relevant": false,
    "domestic": false
@@ -304,84 +369,6 @@
    "published": "2026-12-08T15:55:27+00:00",
    "summary": "Gains Rs1,200/tola; US inflation data keeps traders cautious",
    "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold edges up as traders brace for Fed's final rate decision of the year",
-   "url": "https://www.brecorder.com/news/40452645/gold-edges-up-as-traders-brace-for-feds-final-rate-decision-of-the-year",
-   "source": "Business Recorder",
-   "published": "2026-12-08T14:59:02+00:00",
-   "summary": "Gold prices edged up on Tuesday and held near a three-week high touched in the previous session as investors awaited the Federal Reserve’s policy meeting and upcoming US inflation data. Spot gold rose 0.2% to $3,783.56 per ounce by 09:33 a.m. ET (1433 GMT) after hitting $3,822.83 in the previous session, its highest si…",
-   "image": "https://i.brecorder.com/large/2026/12/07073834ba5c7ae.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US trade deficit expands to highest level in 19 months",
-   "url": "https://www.brecorder.com/news/40452642/us-trade-deficit-expands-to-highest-level-in-19-months",
-   "source": "Business Recorder",
-   "published": "2026-12-08T14:11:51+00:00",
-   "summary": "WASHINGTON: The US trade deficit expanded to its highest level in 19 months in October, government data showed Wednesday, with imports of goods related to the AI boom driving the gap. The trade gap in the world’s largest economy increased by 15 percent percent to $120.3 billion, according to Commerce Department data fo…",
-   "image": "https://i.brecorder.com/large/2026/02/191917377cf423d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Copper claws back ground on China supply squeeze, rising imports",
-   "url": "https://www.brecorder.com/news/40452631/copper-claws-back-ground-on-china-supply-squeeze-rising-imports",
-   "source": "Business Recorder",
-   "published": "2026-12-08T11:16:29+00:00",
-   "summary": "Copper prices climbed on Tuesday, bouncing back from a dip in the previous session on tight availability and rising imports in top metals consumer China. Benchmark three-month copper on the London Metal Exchange was up 0.9% at $12,200.50 a metric ton as of 1030 GMT, after ending down more than 2% on Monday. The metal u…",
-   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee closes at one-week high on foreign inflows, exporter hedging",
-   "url": "https://www.brecorder.com/news/40452621/indian-rupee-closes-at-one-week-high-on-foreign-inflows-exporter-hedging",
-   "source": "Business Recorder",
-   "published": "2026-12-08T10:09:37+00:00",
-   "summary": "MUMBAI: The Indian rupee closed at its strongest level in a week on Tuesday, as dollar flows that traders linked to likely foreign buying of local stocks and exporter hedging added to support from lower oil prices. The Indian rupee closed at 92.5350 per dollar, up 0.2% from its previous closing level. During the sessio…",
-   "image": "https://i.brecorder.com/large/2026/11/04080610b68c2c9.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "South African rand treads water as focus turns to Fed decision",
-   "url": "https://www.brecorder.com/news/40452611/south-african-rand-treads-water-as-focus-turns-to-fed-decision",
-   "source": "Business Recorder",
-   "published": "2026-12-08T07:14:10+00:00",
-   "summary": "JOHANNESBURG: The South African rand held steady in early trade on Tuesday as investors ​awaited the US Federal Reserve’s policy ‌decision this week for clues on the future path of the global monetary policy cycle. The rand traded at ​17.3650 against the dollar at 0626 ​GMT, little changed from its previous close. Glob…",
-   "image": "https://i.brecorder.com/large/2026/12/041234193d01ae0.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Australia dollar hits one-year low as market brings forward rate cuts",
-   "url": "https://www.brecorder.com/news/40452610/australia-dollar-hits-one-year-low-as-market-brings-forward-rate-cuts",
-   "source": "Business Recorder",
-   "published": "2026-12-08T07:06:08+00:00",
-   "summary": "SYDNEY: The Australian dollar struck a one-year low on Tuesday after the country’s central bank held interest rates steady at 4.85%, as expected, and said policy would have to stay restrictive “for a time” to fight inflation. Wrapping up its December board meeting with a unanimous decision, the Reserve Bank of Australi…",
-   "image": "https://i.brecorder.com/large/2026/04/151031358695b2c.webp",
    "topics": [
     "Economy"
    ],
@@ -428,46 +415,6 @@
    "domestic": false
   },
   {
-   "title": "Why firms avoid stock market listing",
-   "url": "https://www.dawn.com/news/2049512/why-firms-avoid-stock-market-listing",
-   "source": "Dawn",
-   "published": "2026-12-07T00:19:52+00:00",
-   "summary": "Pakistan needs to nearly double the number of companies listed on its stock exchange to 1,000 by 2030, but high taxation, undocumented businesses and resistance among family-owned enterprises to sharing ownership are holding back the expansion of the capital market, says LSE Capital Limited Chief Executive Aftab Ahmed …",
-   "image": "https://i.dawn.com/large/2026/12/07031519b61a5f5.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "India, UK working to resolve Scotch whisky row: British envoy",
-   "url": "https://www.dawn.com/news/2049418/india-uk-working-to-resolve-scotch-whisky-row-british-envoy",
-   "source": "Dawn",
-   "published": "2026-12-06T07:39:15+00:00",
-   "summary": "Britain’s top diplomat in India on Sunday expressed confidence that both countries will soon resolve a row over Scotch whisky imports, saying a “good solution” would be found. The disagreement centres on whether bulk Scotch whisky shipped to India for blending should qualify for lower tariffs granted under the countrie…",
-   "image": "https://i.dawn.com/large/2026/12/06123238f216d31.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan's exports to Europe fall 2.64pc YoY in first four months of FY27",
-   "url": "https://www.dawn.com/news/2049394/pakistans-exports-to-europe-fall-264pc-yoy-in-first-four-months-of-fy27",
-   "source": "Dawn",
-   "published": "2026-12-06T02:48:17+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/09/10074342cd83c5e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Expo to showcase $450b gemstone potential",
    "url": "https://tribune.com.pk/story/2643972/expo-to-showcase-450b-gemstone-potential",
    "source": "The Express Tribune",
@@ -481,25 +428,38 @@
    "domestic": false
   },
   {
-   "title": "Aurangzeb meets IMF deputy MD over reforms",
-   "url": "https://tribune.com.pk/story/2643974/aurangzeb-meets-imf-deputy-md-over-reforms",
-   "source": "The Express Tribune",
-   "published": "2026-12-04T16:06:35+00:00",
-   "summary": "As chair of the G-24 for 2027, Aurangzeb also visited the G-24 Secretariat at the IMF headquarters",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Shrimp export target set at $107.5m",
    "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
    "source": "The Express Tribune",
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock closes higher as KSE-100 index gains over 200 points",
+   "url": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-index-gains-over-200-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock closes higher as KSE-100 index gains over 200 points",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Stock-market.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "ADB projects Pakistan’s GDP growth steady at 3.7pc",
+   "url": "https://arynews.tv/adb-projects-pakistans-gdp-growth-steady-at-3-7pc",
+   "source": "ARY News",
+   "published": null,
+   "summary": "ADB projects Pakistan’s GDP growth steady at 3.7pc",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/ADB.jpg",
    "topics": [
     "Economy"
    ],
@@ -539,32 +499,6 @@
    "published": null,
    "summary": "Pakistan reviews measures to boost Kinnow and potato exports",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Rana-Tanveer.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: Stock closes lower as KSE-100 index Sheds over 1,000 points",
-   "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-sheds-over-1000-points",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PSX: Stock closes lower as KSE-100 index Sheds over 1,000 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/PSX.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold prices decline in Pakistan as dollar firms",
-   "url": "https://arynews.tv/gold-prices-decline-in-pakistan-as-dollar-firms",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Gold prices decline in Pakistan as dollar firms",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/04/Today-Gold-prices-in-Pakistan.jpg.jpeg",
    "topics": [
     "Economy"
    ],
