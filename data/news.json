@@ -1,22 +1,101 @@
 {
- "generated": "2026-12-10T09:59:10+00:00",
- "count": 41,
- "relevant_count": 4,
- "domestic_count": 10,
+ "generated": "2026-12-11T03:04:30+00:00",
+ "count": 44,
+ "relevant_count": 8,
+ "domestic_count": 14,
  "sources": {
   "Dawn": "ok (9)",
-  "Business Recorder": "ok (17)",
+  "Business Recorder": "ok (19)",
   "The Express Tribune": "ok (9)",
-  "ARY News": "ok (4)"
+  "ARY News": "ok (3)"
  },
  "stories": [
   {
-   "title": "Bank Makramah shareholders to get 49% additional shares under scheme",
-   "url": "https://www.brecorder.com/news/40452990/bank-makramah-shareholders-to-get-49-additional-shares-under-scheme",
+   "title": "Equities lose 1,374 points on profit-taking",
+   "url": "https://www.dawn.com/news/2050455/equities-lose-1374-points-on-profit-taking",
+   "source": "Dawn",
+   "published": "2026-12-11T02:32:14+00:00",
+   "summary": "KARACHI: In an extension of overnight mild recovery, the Pakistan Stock Exchange (PSX) opened higher on Thursday but later came under strong selling pressure, led by the banking sector, dragging the benchmark lower. Topline Securities Ltd noted that the benchmark KSE-100 index fell 1,373.92 points, or 0.80 per cent, to…",
+   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Senate panel calls for uniform sales tax rates across provinces",
+   "url": "https://www.dawn.com/news/2050493/senate-panel-calls-for-uniform-sales-tax-rates-across-provinces",
+   "source": "Dawn",
+   "published": "2026-12-11T02:31:29+00:00",
+   "summary": "• Three-member subcommittee formed to examine FBR-related matters • Langrial says uniform sales taxreturn form being finalised • SBP, NCCIA brief panel on transactions linked to online betting, gambling ISLAMABAD: A parliamentary panel on Thursday called for the harmonisation of sales tax rates and procedures across pr…",
+   "image": "https://i.dawn.com/large/2026/12/11073046b3b9a11.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "JI calls for empowered LG system to resolve problems",
+   "url": "https://www.brecorder.com/news/40453132/ji-calls-for-empowered-lg-system-to-resolve-problems",
    "source": "Business Recorder",
-   "published": "2026-12-10T09:43:42+00:00",
-   "summary": "Eligible shareholders of Bank Makramah Limited (BML) will receive approximately 49 additional ordinary shares for every 100 shares held, following the Islamabad High Court’s approval of the bank’s reorganisation scheme. The listed bank disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Thursd…",
-   "image": "https://i.brecorder.com/large/2026/12/101442075e92088.webp",
+   "published": "2026-12-11T01:46:51+00:00",
+   "summary": "KARACHI: Jamaat-e-Islami (JI) Karachi chief Monem Zafar Khan has said an empowered local government system is the only solution to all problems in the metropolis, announcing a city-wide mobilizations campaign for a public rally at Bagh-e-Jinnah scheduled on December 20. He was speaking at a convention of party office-b…",
+   "image": "https://i.brecorder.com/large/2025/06/684a341781c22.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Audited financial statements in Pakistan: FTO’s Study Team holds first meeting",
+   "url": "https://www.brecorder.com/news/40453130/audited-financial-statements-in-pakistan-ftos-study-team-holds-first-meeting",
+   "source": "Business Recorder",
+   "published": "2026-12-11T01:45:55+00:00",
+   "summary": "ISLAMABAD: The Study Team constituted by the Federal Tax Ombudsman (FTO), Zafar Hijazi, to examine systemic issues affecting the reliability, authenticity and credibility of audited financial statements in Pakistan, held its first meeting Thursday at FTO Headquarters, Islamabad. The meeting was attended by representati…",
+   "image": "https://i.brecorder.com/large/2025/12/6930c9c5f12ab.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Punjab approves comprehensive water conservation plan",
+   "url": "https://www.brecorder.com/news/40453053/punjab-approves-comprehensive-water-conservation-plan",
+   "source": "Business Recorder",
+   "published": "2026-12-11T00:21:32+00:00",
+   "summary": "LAHORE: Chief Minister Punjab Maryam Nawaz Sharif has approved a comprehensive water conservation plan aimed at addressing the province’s declining groundwater levels, improving irrigation efficiency and expanding water storage capacity. The plan envisages the construction of 21 small dams, with a combined storage capa…",
+   "image": "https://i.brecorder.com/large/2025/04/1001551836f7093.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBP-held foreign exchange reserves rise $11mn to $21.62bn",
+   "url": "https://www.brecorder.com/news/40453012/sbp-held-foreign-exchange-reserves-rise-11mn-to-2162bn",
+   "source": "Business Recorder",
+   "published": "2026-12-10T15:00:01+00:00",
+   "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $11 million to $21.62 billion during the week ended December 4, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $26.74 billion as of December 4, 2026. According to the SBP’s latest data, net for…",
+   "image": "https://i.brecorder.com/large/2026/11/10075317e86e980.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Rupee registers gain against US dollar",
+   "url": "https://www.brecorder.com/news/40452994/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-10T13:47:52+00:00",
+   "summary": "The Pakistani rupee gained against the US dollar, appreciating 0.01% in the inter-bank market on Thursday. The local unit closed the day at 276.27, a gain of Re0.03 against the greenback. On Wednesday , the local unit closed at 276.30 against the dollar. Internationally, the US dollar firmed against major peers on Thur…",
+   "image": "https://i.brecorder.com/large/2026/03/10004027342cccf.webp",
    "topics": [
     "Economy"
    ],
@@ -27,9 +106,35 @@
    "title": "Pakistan records $3.7bn in remittances for November 2026",
    "url": "https://www.brecorder.com/news/40452790/pakistan-records-37bn-in-remittances-for-november-2026",
    "source": "Business Recorder",
-   "published": "2026-12-10T06:40:24+00:00",
+   "published": "2026-12-10T12:48:35+00:00",
    "summary": "Overseas workers’ remittances into Pakistan totalled $3.7 billion in November 2026, the State Bank of Pakistan (SBP) said on Wednesday. Remittances rose 16% year-on-year to $3.69 billion from $3.19 billion in November 2025. Meanwhile, it recorded a 5% decrease on a month-on-month basis from $3.9 billion in October 2026…",
    "image": "https://i.brecorder.com/large/2026/09/091148371b1c8d3.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Nepra notifies additional cost of Rs1.195 per unit to nationwide electricity consumers",
+   "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
+   "source": "Dawn",
+   "published": "2026-12-10T12:06:55+00:00",
+   "summary": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) has notified an additional cost of Rs1.195 per unit to nationwide electricity consumers under the quarterly tariff adjustment (QTA) mechanism, allowing power companies to bill another Rs21bn in the December to February period. This is in addition to Rs…",
+   "image": "https://i.dawn.com/large/2026/12/101653507c5f39c.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Remittances increase 15.6pc YoY in Nov 2026: SBP",
+   "url": "https://www.dawn.com/news/2050318/remittances-increase-156pc-yoy-in-nov-2026-sbp",
+   "source": "Dawn",
+   "published": "2026-12-10T10:39:38+00:00",
+   "summary": "Workers’ remittances increased by 15.6 per cent year-on-year in November, taking cumulative growth to 14.9pc during the first five months of FY27 compared with the corresponding period of FY26. According to the data released by the State Bank of Pakistan (SBP) on Thursday, the country received $3.7 billion from oversea…",
+   "image": "https://i.dawn.com/large/2026/05/12075044db6fae0.webp",
    "topics": [
     "Economy"
    ],
@@ -63,19 +168,6 @@
    "domestic": true
   },
   {
-   "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40452811/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-09T14:08:27+00:00",
-   "summary": "The Pakistani rupee gained against the US dollar in the inter-bank market on Wednesday. The local unit closed the day at 276.30, a gain of Re0.01 against the greenback. On Tuesday , the local unit closed at 276.31 against the dollar. Globally, the US dollar held near a 21-month high in early Asian trade on Wednesday as…",
-   "image": "https://i.brecorder.com/large/2026/12/07160318923deec.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "PSX ends marginally lower amid volatility",
    "url": "https://www.dawn.com/news/2049978/psx-ends-marginally-lower-amid-volatility",
    "source": "Dawn",
@@ -89,90 +181,130 @@
    "domestic": true
   },
   {
-   "title": "Cash-only eateries face FBR action",
-   "url": "https://www.dawn.com/news/2049982/cash-only-eateries-face-fbr-action",
-   "source": "Dawn",
-   "published": "2026-12-09T02:00:38+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) on Tuesday sealed another restaurant in the capital for violating mandatory point-of-sale (POS) invoicing requirements, stepping up enforcement to prevent sales tax evasion in the hospitality sector. The drive is part of the government’s efforts to ensure that sales tax on …",
-   "image": "https://i.dawn.com/large/2026/01/01075801c6f8204.webp",
+   "title": "Pakistani Rupee gains against US Dollar; SAR, AED soften",
+   "url": "https://arynews.tv/dollar-currency-rates-pakistan-dec-10-2026",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistani Rupee gains against US Dollar; SAR, AED soften",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/dollar-pkr.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "BOJ signals conviction of broadening wage gains next year",
+   "url": "https://www.brecorder.com/news/40453142/boj-signals-conviction-of-broadening-wage-gains-next-year",
+   "source": "Business Recorder",
+   "published": "2026-12-11T02:58:22+00:00",
+   "summary": "TOKYO: The Bank of Japan said on Friday many smaller ​firms plan to raise pay next fiscal year at roughly ‌the same pace as in 2026, signalling confidence that wage gains are broadening across the economy, a key condition for ​further interest-rate hikes. The findings came from a survey ​that the BOJ conducted on small…",
+   "image": "https://i.brecorder.com/large/2026/12/110756491b6151e.webp",
    "topics": [
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": true
+   "domestic": false
   },
   {
-   "title": "Govt raises $471m through inaugural rupee-linked bond",
-   "url": "https://www.dawn.com/news/2049851/govt-raises-471m-through-inaugural-rupee-linked-bond",
-   "source": "Dawn",
-   "published": "2026-12-08T08:41:40+00:00",
-   "summary": "ISLAMABAD: Pakistan has raised $471 million (Rs130 billion) through its inaugural rupee-denominated, US dollar-settled bond, Adviser to the Finance Minister Khurram Schehzad announced on Tuesday. “The Ministry of Finance had successfully priced its inaugural PKR-denominated, US dollar-settled international sovereign bo…",
-   "image": "https://i.dawn.com/large/2026/04/22072951eb7d30d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "High energy costs, expensive financing hit export growth",
-   "url": "https://www.dawn.com/news/2049789/high-energy-costs-expensive-financing-hit-export-growth",
-   "source": "Dawn",
-   "published": "2026-12-08T04:44:34+00:00",
-   "summary": "ISLAMABAD: The Ministry of Commerce has informed the National Assembly Standing Committee on Finance that high energy costs and expensive financing remain major impediments to export growth, prompting lawmakers to call for a coherent strategy to address the economy’s underlying structural weaknesses. While export perfo…",
-   "image": "https://i.dawn.com/large/2021/08/610f593c86e00.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Steps to boost agriculture competitiveness discussed",
-   "url": "https://www.dawn.com/news/2049785/steps-to-boost-agriculture-competitiveness-discussed",
-   "source": "Dawn",
-   "published": "2026-12-08T01:10:04+00:00",
-   "summary": "ISLAMABAD: Challenges confronting Pakistan’s agricultural exports, particularly transportation constraints, logistical and regulatory bottlenecks, limited market access and disruptions in traditional trade routes were discussed at a meeting on Monday. The meeting chaired by Minister for National Food Security and Resea…",
-   "image": "https://i.dawn.com/large/2026/04/15073915f62d8c3.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "ADB approves $500 million credit-enhancement support for India's infrastructure bonds",
-   "url": "https://www.brecorder.com/news/40452988/adb-approves-500-million-credit-enhancement-support-for-indias-infrastructure-bonds",
+   "title": "Stocks slide on AI financing worries; bonds and dollar gain",
+   "url": "https://www.brecorder.com/news/40453140/stocks-slide-on-ai-financing-worries-bonds-and-dollar-gain",
    "source": "Business Recorder",
-   "published": "2026-12-10T09:36:03+00:00",
-   "summary": "MUMBAI: The Asian Development Bank has approved a $500 million facility to support a partial credit-enhancement facility offered by India’s National Bank for Financing Infrastructure and Development (NaBFID), the multilateral agency said on Thursday. NaBFID’s partial credit-enhancement facility is a government-backed p…",
-   "image": "https://i.brecorder.com/large/2026/12/10143554c81cabe.jpg",
+   "published": "2026-12-11T02:52:02+00:00",
+   "summary": "SINGAPORE: Global stocks slumped on Friday as renewed financing concerns hit the AI sector, triggering a rout in technology shares ​and driving investors to the safety of bonds and the US dollar. South Korea’s tech-heavy KOSPI and Japan’s Nikkei slid 3%. Taiwan ‌stocks slumped nearly 4%, leaving MSCI’s broadest index o…",
+   "image": "https://i.brecorder.com/large/2026/12/11074850335ebf0.jpg",
    "topics": [
-    "Construction & projects"
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "King dollar reigns as AI trade turns sour",
+   "url": "https://www.brecorder.com/news/40453139/king-dollar-reigns-as-ai-trade-turns-sour",
+   "source": "Business Recorder",
+   "published": "2026-12-11T02:48:09+00:00",
+   "summary": "SINGAPORE: The US dollar flirted with ​a 21-month peak on Friday and was set for a seventh successive weekly gain, after ‌a rout in global equities drove investors to the safety of the greenback and US Treasuries. The dollar notched its largest daily percentage gain for the year overnight, climbing more than 1% against…",
+   "image": "https://i.brecorder.com/large/2026/12/1107452599ebeb2.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian shares set to open lower as US rate worries weigh; AI unwind drags Asia",
+   "url": "https://www.brecorder.com/news/40453138/indian-shares-set-to-open-lower-as-us-rate-worries-weigh-ai-unwind-drags-asia",
+   "source": "Business Recorder",
+   "published": "2026-12-11T02:43:12+00:00",
+   "summary": "Indian shares are set to open lower on Friday as hot US inflation and a hawkish Federal Reserve have raised concerns about higher-for-longer US rates, while other Asian markets tracked Wall Street’s ​selloff amid renewed worries about AI financing. GIFT Nifty futures traded at 25,667.50 points at 8:00 ‌a.m. IST, indica…",
+   "image": "https://i.brecorder.com/large/2026/12/07153750887421d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "War taking ‘heavy toll’ on Iran economy: IMF",
+   "url": "https://www.brecorder.com/news/40453104/war-taking-heavy-toll-on-iran-economy-imf",
+   "source": "Business Recorder",
+   "published": "2026-12-11T00:34:13+00:00",
+   "summary": "WASHINGTON: The International Monetary Fund said Thursday the US-Israeli war against Iran had taken a “heavy toll” on that country’s economy, with seaborne oil exports now nonexistent amid a US naval blockade. “Our assessment is that it is at zero, that it is effectively stopped,” IMF chief spokesperson Julie Kozack sa…",
+   "image": "https://i.brecorder.com/large/2026/11/03031035d5dcde6.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
    ],
    "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "S&P 500, Dow fall as rate-hike bets build; Broadcom-led chip gains cap losses",
+   "url": "https://www.brecorder.com/news/40453014/sampp-500-dow-fall-as-rate-hike-bets-build-broadcom-led-chip-gains-cap-losses",
+   "source": "Business Recorder",
+   "published": "2026-12-10T15:31:14+00:00",
+   "summary": "The S&P 500 and the Dow declined on Thursday, with gains in some technology and semiconductor stocks limiting weakness in the broader market, while investors fueled interest rate-hike bets after the latest inflation reading. Monthly US consumer prices fell in November as gasoline prices retreated, offering households s…",
+   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: selling at bourse, KSE-100 loses nearly 1,400 points",
+   "url": "https://www.brecorder.com/news/40452958/psx-selling-at-bourse-kse-100-loses-nearly-1400-points",
+   "source": "Business Recorder",
+   "published": "2026-12-10T13:29:30+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a bearish trading session on Thursday, as the benchmark KSE-100 index remained under pressure throughout the day, shedding nearly 1,400 points as selling intensified in the final hour of trading. The benchmark index initially gained ground, touching an intra-day high of 172,3…",
+   "image": "https://i.brecorder.com/large/2026/12/08095255186d384.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Copper pulls back on strong dollar, worries of higher rates",
+   "url": "https://www.brecorder.com/news/40452993/copper-pulls-back-on-strong-dollar-worries-of-higher-rates",
+   "source": "Business Recorder",
+   "published": "2026-12-10T10:48:51+00:00",
+   "summary": "LONDON: Copper prices eased on Thursday, weighed down by a stronger dollar and concerns that firmer US interest rates will curb economic growth and metals demand. Benchmark three-month copper on the London Metal Exchange fell 0.9% to $12,247 a metric ton by 1015 GMT, after rising 1.6% on Wednesday. “Weakness across bas…",
+   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
    "title": "Nvidia slashes CEO Huang's salary to $1 as chipmaker details mounting legal woes",
    "url": "https://www.dawn.com/news/2050290/nvidia-slashes-ceo-huangs-salary-to-1-as-chipmaker-details-mounting-legal-woes",
    "source": "Dawn",
-   "published": "2026-12-10T09:31:29+00:00",
+   "published": "2026-12-10T10:09:03+00:00",
    "summary": "Nvidia slashed CEO Jensen Huang’s salary to $1 a year and laid bare the ​myriad risks facing the chipmaker from government probes to shareholder lawsuits and potential export-control penalties, according to regulatory filings on Wednesday. Huang agreed to forfeit about $189 million ‌in unvested stock awards when he res…",
    "image": "https://i.dawn.com/large/2026/12/021413437578d48.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: volatility at bourse, KSE-100 down over 500 points",
-   "url": "https://www.brecorder.com/news/40452958/psx-volatility-at-bourse-kse-100-down-over-500-points",
-   "source": "Business Recorder",
-   "published": "2026-12-10T09:03:34+00:00",
-   "summary": "After trading commenced on a positive note, selling pressure returned at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding over 500 points during trading on Thursday. At 1:55pm, the benchmark index hovered at 171,421.14, down 513.55 points or 0.30%. “We expect the market to remain in a consol…",
-   "image": "https://i.brecorder.com/large/2026/12/08095255186d384.webp",
    "topics": [
     "Economy"
    ],
@@ -297,25 +429,12 @@
    "domestic": false
   },
   {
-   "title": "Oil little changed, growth in supply exerts downward pressure",
-   "url": "https://www.brecorder.com/news/40452961/oil-little-changed-growth-in-supply-exerts-downward-pressure",
-   "source": "Business Recorder",
-   "published": "2026-12-10T05:41:55+00:00",
-   "summary": "SINGAPORE: Oil prices held largely steady on Thursday amid persistent downward pressure from growing supply and a stronger dollar, though tensions in ​the Middle East provided a floor. Brent crude futures were up 7 cents, or 0.08%, at $89.77 ‌a barrel as of 0415 GMT, a day after closing at their lowest point in more th…",
-   "image": "https://i.brecorder.com/large/2026/12/10104141998dbbb.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Fed raises rates by quarter percentage point, sees multiple hikes next year",
-   "url": "https://www.brecorder.com/news/40452839/fed-raises-rates-by-quarter-percentage-point-sees-multiple-hikes-next-year",
-   "source": "Business Recorder",
-   "published": "2026-12-10T05:09:09+00:00",
-   "summary": "WASHINGTON: The Federal Reserve increased interest rates by a quarter of a percentage point on Wednesday and signaled borrowing costs will rise further in 2027, as US central bank policymakers ignored President Donald Trump’s call for a rate cut and pressed ahead with efforts to bring down persistently high inflation. …",
-   "image": "https://i.brecorder.com/large/2026/12/1001371718ac992.webp",
+   "title": "KSE-100 sheds 1,374 points as rising T-bill yields weigh",
+   "url": "https://tribune.com.pk/story/2644907/psx-slips-over-500-points-as-investors-remain-cautious",
+   "source": "The Express Tribune",
+   "published": "2026-12-10T04:29:26+00:00",
+   "summary": "The index rose early but bank selling drove it down, closing below 171,000",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -354,19 +473,6 @@
    "source": "The Express Tribune",
    "published": "2026-12-10T00:49:39+00:00",
    "summary": "Central bank unanimously raises interest rate to 4.00-4.25%, signalling borrowing costs will remain higher for longer",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "ADB sees growth stuck at 3.7%",
-   "url": "https://tribune.com.pk/story/2644790/adb-sees-growth-stuck-at-37",
-   "source": "The Express Tribune",
-   "published": "2026-12-09T15:40:33+00:00",
-   "summary": "Inflation projected at 9%, second highest in South Asia; $500m loan deal signed",
    "image": null,
    "topics": [
     "Economy"
@@ -414,51 +520,12 @@
    "domestic": false
   },
   {
-   "title": "US stocks tread water ahead of Fed decision",
-   "url": "https://www.brecorder.com/news/40452824/us-stocks-tread-water-ahead-of-fed-decision",
-   "source": "Business Recorder",
-   "published": "2026-12-09T14:52:31+00:00",
-   "summary": "NEW YORK: Wall Street stocks were little changed early Wednesday as markets awaited a Federal Reserve decision expected to hint at the likelihood of future interest rate hikes to curb inflation. Futures markets have predicted with near certainty a quarter-point interest rate hike for December but there is debate on the…",
-   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Most Gulf markets fall after Houthis attack Riyadh landmark",
-   "url": "https://www.brecorder.com/news/40452819/most-gulf-markets-fall-after-houthis-attack-riyadh-landmark",
-   "source": "Business Recorder",
-   "published": "2026-12-09T13:23:42+00:00",
-   "summary": "Most Gulf stock markets ended lower on Wednesday with no diplomatic breakthrough on the US-Iran conflict in sight, maritime risks in the Gulf mounting and hostilities between the Saudi-led coalition and the Houthis escalating. US Treasury Secretary Scott Bessent said Iran’s economy was deteriorating faster under Americ…",
-   "image": "https://i.brecorder.com/large/2025/05/301945203636db6.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "83pc believe Pakistan heading in wrong direction, Ipsos survey finds",
    "url": "https://tribune.com.pk/story/2644766/83pc-believe-pakistan-heading-in-wrong-direction-ipsos-survey-finds",
    "source": "The Express Tribune",
    "published": "2026-12-09T12:02:12+00:00",
    "summary": "Pakistan's consumer confidence falls to 32.5 as inflation, unemployment and rising utility costs weigh on households",
    "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee ends flat, forward premiums slip with focus turning to Fed decision",
-   "url": "https://www.brecorder.com/news/40452806/indian-rupee-ends-flat-forward-premiums-slip-with-focus-turning-to-fed-decision",
-   "source": "Business Recorder",
-   "published": "2026-12-09T10:16:21+00:00",
-   "summary": "MUMBAI: The Indian rupee closed nearly flat on Wednesday, wedged between two-sided foreign portfolio flows and caution heading into the US Federal Reserve’s policy decision where a rate hike is widely anticipated. The Indian rupee closed at 92.53 per dollar, barely changed from 92.5350 in the previous session. While pe…",
-   "image": "https://i.brecorder.com/large/2026/11/04080610b68c2c9.webp",
    "topics": [
     "Economy"
    ],
@@ -492,12 +559,12 @@
    "domestic": false
   },
   {
-   "title": "PSX: Stock closes higher as KSE-100 index gains over 200 points",
-   "url": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-index-gains-over-200-points",
+   "title": "PSX: Stock closes lower as KSE-100 index drops over 1,000 points",
+   "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-drops-over-1000-points",
    "source": "ARY News",
    "published": null,
-   "summary": "PSX: Stock closes higher as KSE-100 index gains over 200 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Stock-market.jpg",
+   "summary": "PSX: Stock closes lower as KSE-100 index drops over 1,000 points",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks.jpg",
    "topics": [
     "Economy"
    ],
@@ -505,38 +572,12 @@
    "domestic": false
   },
   {
-   "title": "ADB projects Pakistan’s GDP growth steady at 3.7pc",
-   "url": "https://arynews.tv/adb-projects-pakistans-gdp-growth-steady-at-3-7pc",
+   "title": "Finance minister launches StocksPK app to simplify stock market investment",
+   "url": "https://arynews.tv/finance-minister-launches-stockspk-app-to-simplify-stock-market-investment",
    "source": "ARY News",
    "published": null,
-   "summary": "ADB projects Pakistan’s GDP growth steady at 3.7pc",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/ADB.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: Stock ends lower as KSE 100 index looses over 100 points",
-   "url": "https://arynews.tv/psx-stock-ends-lower-as-kse-100-index-looses-over-100-points",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PSX: Stock ends lower as KSE 100 index looses over 100 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks-1.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan raises Rs130bn through first rupee-denominated intl sovereign bond",
-   "url": "https://arynews.tv/pakistan-raises-rs130bn-through-first-rupee-denominated-intl-sovereign-bond",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan raises Rs130bn through first rupee-denominated intl sovereign bond",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/US-dollar-Pakistani-rupee.jpg",
+   "summary": "Finance minister launches StocksPK app to simplify stock market investment",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/StocksPK-app.jpg",
    "topics": [
     "Economy"
    ],
