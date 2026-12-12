@@ -1,15 +1,81 @@
 {
- "generated": "2026-12-11T19:21:24+00:00",
- "count": 40,
- "relevant_count": 9,
- "domestic_count": 9,
+ "generated": "2026-12-12T10:18:31+00:00",
+ "count": 45,
+ "relevant_count": 15,
+ "domestic_count": 14,
  "sources": {
-  "Dawn": "ok (11)",
+  "Dawn": "ok (14)",
   "Business Recorder": "ok (14)",
   "The Express Tribune": "ok (8)",
-  "ARY News": "ok (4)"
+  "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Govt ramps up spending on MNAs’ uplift schemes",
+   "url": "https://www.dawn.com/news/2050676/govt-ramps-up-spending-on-mnas-uplift-schemes",
+   "source": "Dawn",
+   "published": "2026-12-12T02:52:33+00:00",
+   "summary": "ISLAMABAD: Amid a raging debate over the creation of more provinces and local government elections, the government has turbocharged the release and utilisation of public funds for parliamentarians’ schemes under the federal development programme. By the end of the first five months (July-Nove­mber) of the current fisca…",
+   "image": "https://i.dawn.com/large/2024/04/0207462446b8236.png",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Equity investors cautious ahead of IMF meeting",
+   "url": "https://www.dawn.com/news/2050652/equity-investors-cautious-ahead-of-imf-meeting",
+   "source": "Dawn",
+   "published": "2026-12-12T02:30:20+00:00",
+   "summary": "KARACHI: Amid a lack of positive triggers, the Pakistan Stock Exchange (PSX) on Friday extended its downturn for the second session in a row as investors stayed cautious ahead of the International Monetary Fund’s executive board meeting to review Pakistan’s Staff-Level Agreement for the relea-se of $1.2 billion under t…",
+   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Fede­ration of Pakistan Cham­bers of Commerce and Industry seeks payment system for travel agents",
+   "url": "https://www.dawn.com/news/2050655/federation-of-pakistan-chambers-of-commerce-and-industry-seeks-payment-system-for-travel-agents",
+   "source": "Dawn",
+   "published": "2026-12-12T02:26:53+00:00",
+   "summary": "KARACHI: The Fede­ration of Pakistan Cham­bers of Commerce and Industry (FPCCI) has urged the State Bank of Pakistan (SBP) governor to immediately establish a legal mechanism for travel agents to remit payments abroad for international hotel bookings and car rental services. “If no legal mechanism is available for maki…",
+   "image": "https://i.dawn.com/large/2026/05/17101512326388a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Customs values of imported load cells revised",
+   "url": "https://www.brecorder.com/news/40453273/customs-values-of-imported-load-cells-revised",
+   "source": "Business Recorder",
+   "published": "2026-12-12T01:09:21+00:00",
+   "summary": "ISLAMABAD: The Directorate General of Customs Valuation has revised Customs values of imported load cells originating from China, fixing new Customs values ranging from USD 1 to USD 40 per piece, depending on their type and load-bearing capacity. According to Valuation Ruling No. 2146/2026, the revised values have been…",
+   "image": "https://i.brecorder.com/large/2026/04/05012941ce0d9d0.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Technology investments: Textile millers demand tax credit",
+   "url": "https://www.brecorder.com/news/40453218/technology-investments-textile-millers-demand-tax-credit",
+   "source": "Business Recorder",
+   "published": "2026-12-11T23:44:32+00:00",
+   "summary": "LAHORE: Pakistan’s textile millers have called for a tax credit on technology investments, saying a heavy tax burden is stopping the industry from adopting artificial intelligence and other digital tools. The demand came from the All Pakistan Textile Mills Association (APTMA) at an executive workshop on AI adoption and…",
+   "image": "https://i.brecorder.com/large/2022/10/633e25977ce2c.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Short-term inflation clocks in at 9.78pc",
    "url": "https://www.dawn.com/news/2050579/short-term-inflation-clocks-in-at-978pc",
@@ -129,29 +195,122 @@
    "domestic": true
   },
   {
-   "title": "Pakistan, Huawei discuss cooperation in AI, cybersecurity, and digital infrastructure",
-   "url": "https://www.brecorder.com/news/40453196/pakistan-huawei-discuss-cooperation-in-ai-cybersecurity-and-digital-infrastructure",
+   "title": "IMF approves $1.2bn disbursement to Pakistan under EFF, RSF programmes",
+   "url": "https://www.brecorder.com/news/40453283/imf-approves-12bn-disbursement-to-pakistan-under-eff-rsf-programmes",
    "source": "Business Recorder",
-   "published": "2026-12-11T17:46:49+00:00",
-   "summary": "Pakistan’s IT minister Shaza Fatima Khawaja held talks with a high-level Huawei delegation, led by its Global President for Cyber Security and Privacy Protection, Jeff Wang, to explore collaboration in artificial intelligence, cybersecurity, digital infrastructure, connectivity, innovation, and skills development. Alon…",
-   "image": "https://i.brecorder.com/large/2026/12/11220819f83b58d.webp",
+   "published": "2026-12-12T07:40:19+00:00",
+   "summary": "The Executive Board of the International Monetary Fund (IMF) completed the Article IV Consultation for Pakistan and completed the fourth review of Pakistan’s 37-month Extended Arrangement under the Extended Fund Facility (EFF), approved on September 25, 2024, and the third review of Pakistan’s 28-month arrangement unde…",
+   "image": "https://i.brecorder.com/large/2026/12/120710093549670.webp",
    "topics": [
-    "Construction & projects"
+    "Budget & spending"
    ],
    "relevant": true,
    "domestic": false
   },
   {
-   "title": "IMF board to take up Pakistan's loan programmes",
-   "url": "https://www.dawn.com/news/2050589/imf-board-to-take-up-pakistans-loan-programmes",
+   "title": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
+   "url": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
    "source": "Dawn",
-   "published": "2026-12-11T17:34:28+00:00",
-   "summary": "WASHINGTON: The International Monetary Fund’s (IMF) Executive Board will review Pakistan’s loan programmes on Friday, following a staff-level agreement reached with the government in October in this regard. According to the IMF’s Executive Board calendar , Pakistan is third on the agenda for Dec 11. The board is schedu…",
-   "image": "https://i.dawn.com/large/2021/08/612458685b135.jpg",
+   "published": "2026-12-12T03:45:27+00:00",
+   "summary": "The International Monetary Fund (IMF) said on Saturday it has approved the disbursement of about $1.2 billion to Pakistan after completing reviews of two lending programmes, although warning that risks to the country’s economic outlook remained high. The IMF Executive Board was set to discuss the fourth review of Pakis…",
+   "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
    "topics": [
     "Budget & spending"
    ],
    "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Growing tax inequality",
+   "url": "https://www.brecorder.com/news/40453206/growing-tax-inequality",
+   "source": "Business Recorder",
+   "published": "2026-12-12T02:00:44+00:00",
+   "summary": "EDITORIAL: Pakistan’s salaried paid 235 billion-rupees income tax July-November 2026, more than double the 183 billion rupees paid by exporters, real estate tycoons, retailers, and wholesalers cumulatively. This should be extremely disturbing for those engaged in reforming the tax structure with the over-arching object…",
+   "image": "https://i.brecorder.com/large/2025/06/68477418d1a9d.jpg",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "IMF approves $1.2b tranche for Pakistan amid mounting economic risks",
+   "url": "https://tribune.com.pk/story/2645198/imf-board-approves-12-billion-debt-for-pakistan",
+   "source": "The Express Tribune",
+   "published": "2026-12-11T20:15:17+00:00",
+   "summary": "Pakistan secures IMF funding as lender warns of economic risks from energy prices and global uncertainty",
+   "image": null,
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Weekly inflation remains near double digits",
+   "url": "https://tribune.com.pk/story/2645133/weekly-inflation-remainsnear-double-digits",
+   "source": "The Express Tribune",
+   "published": "2026-12-11T16:47:06+00:00",
+   "summary": "Energy, wheat flour costs keep SPI elevated at 9.78% YoY",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Salt exporters face financial crisis over delay in refunds",
+   "url": "https://tribune.com.pk/story/2645136/salt-exporters-face-financial-crisis-over-delay-in-refunds",
+   "source": "The Express Tribune",
+   "published": "2026-12-11T16:47:06+00:00",
+   "summary": "Pending claims tie up capital; industry seeks FBR chief intervention",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Gold loses Rs11,500/tola despite global recovery",
+   "url": "https://tribune.com.pk/story/2645139/gold-loses-rs11500tola-despite-global-recovery",
+   "source": "The Express Tribune",
+   "published": "2026-12-11T16:47:06+00:00",
+   "summary": "Silver also drops as yellow metal extends weekly losses; rupee inches up",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX ends flat owing to banking stocks",
+   "url": "https://tribune.com.pk/story/2645137/psx-ends-flat-owing-to-banking-stocks",
+   "source": "The Express Tribune",
+   "published": "2026-12-11T16:47:06+00:00",
+   "summary": "KSE-100 slips 153 points as bank sector selling weighs on sentiment",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gender equality vital for growth: minister",
+   "url": "https://tribune.com.pk/story/2645140/gender-equality-vital-for-growth-minister",
+   "source": "The Express Tribune",
+   "published": "2026-12-11T16:47:06+00:00",
+   "summary": "NationalGrid, in partnership with ADB, AFD, launches first DEI policy; power entities told to follow guidelines",
+   "image": null,
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
@@ -161,19 +320,6 @@
    "published": "2026-12-11T14:20:57+00:00",
    "summary": "LONDON: Copper prices fell to a two-week low on Friday as concerns about AI-related demand and expectations of higher interest rates dampened risk appetite for growth-sensitive metals. Benchmark three-month copper on the London Metal Exchange was down 0.5% at $12,055 a metric ton in official open-outcry trading, having…",
    "image": "https://i.brecorder.com/large/2026/08/1318585723d949a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Adani Enterprises closes subscription for 3-5 year public bonds as issue gets oversubscribed",
-   "url": "https://www.brecorder.com/news/40453187/adani-enterprises-closes-subscription-for-3-5-year-public-bonds-as-issue-gets-oversubscribed",
-   "source": "Business Recorder",
-   "published": "2026-12-11T13:10:08+00:00",
-   "summary": "MUMBAI: India’s Adani Enterprises closed subscriptions for its fourth public bond issue on Friday within three days of opening, after receiving bids exceeding the offer size, two merchant bankers said. The Adani Group flagship offered three- and five-year bonds with a base size of 5 billion rupees and a greenshoe optio…",
-   "image": "https://i.brecorder.com/large/2026/07/240808582c3c673.webp",
    "topics": [
     "Economy"
    ],
@@ -192,19 +338,6 @@
     "Economy"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Reliance to pay $1.8 billion to settle gas dispute with India",
-   "url": "https://www.brecorder.com/news/40453186/reliance-to-pay-18-billion-to-settle-gas-dispute-with-india",
-   "source": "Business Recorder",
-   "published": "2026-12-11T13:07:31+00:00",
-   "summary": "NEW DELHI: India’s Reliance Industries will pay $1.8 billion to the government to settle a decade-long dispute over gas migration from fields operated by state-owned Oil and Natural Gas Corp, the company said on Friday. Reliance said in a stock exchange filing it would pay 163.71 billion rupees ($1.77 billion) in two e…",
-   "image": "https://i.brecorder.com/large/2026/06/111627262453411.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -240,19 +373,6 @@
    "published": "2026-12-11T10:11:48+00:00",
    "summary": "MUMBAI: The Indian rupee ended stronger on Friday and for the week as oil prices extended their fall below $90 per barrel and lingering worries over globally crowded AI trades drew foreign inflows into local equities. The Indian rupee closed at 92.42, up 0.4% from its previous closing level and 0.6% on the week. Brent …",
    "image": "https://i.brecorder.com/large/2026/12/0907421919b5eac.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX edges down by 153 points in cautious trading",
-   "url": "https://tribune.com.pk/story/2645088/psx-edges-down-by-153-points-in-cautious-trading",
-   "source": "The Express Tribune",
-   "published": "2026-12-11T07:38:34+00:00",
-   "summary": "Benchmark KSE-100 Index settles at 170,408 points",
-   "image": null,
    "topics": [
     "Economy"
    ],
@@ -322,19 +442,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "DPM Dar seeks easier tax process to bring small traders into tax net",
-   "url": "https://tribune.com.pk/story/2645073/dpm-dar-seeks-easier-tax-process-to-bring-small-traders-into-tax-net",
-   "source": "The Express Tribune",
-   "published": "2026-12-11T05:31:33+00:00",
-   "summary": "Govt plans phased, technology-based system to simplify tax registration, build confidence among small businesses",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -429,58 +536,6 @@
    "domestic": false
   },
   {
-   "title": "PSX navigates volatility, posts modest rise",
-   "url": "https://tribune.com.pk/story/2644799/psx-navigates-volatility-posts-modest-rise",
-   "source": "The Express Tribune",
-   "published": "2026-12-09T15:40:33+00:00",
-   "summary": "Investors cautious ahead of SBP's Dec 14 monetary policy decision",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Weaker dollar lifts global gold, but local prices fall",
-   "url": "https://tribune.com.pk/story/2644792/weaker-dollar-lifts-global-gold-but-local-prices-fall",
-   "source": "The Express Tribune",
-   "published": "2026-12-09T15:40:33+00:00",
-   "summary": "Bullion drops Rs2,100 amid focus on Fed decision; rupee inches up",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US delegation reviews economic outlook",
-   "url": "https://tribune.com.pk/story/2644794/us-delegation-reviews-economic-outlook",
-   "source": "The Express Tribune",
-   "published": "2026-12-09T15:40:33+00:00",
-   "summary": "Aurangzeb says government's priority was to translate economic stability into export-led growth that would create jobs",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "83pc believe Pakistan heading in wrong direction, Ipsos survey finds",
-   "url": "https://tribune.com.pk/story/2644766/83pc-believe-pakistan-heading-in-wrong-direction-ipsos-survey-finds",
-   "source": "The Express Tribune",
-   "published": "2026-12-09T12:02:12+00:00",
-   "summary": "Pakistan's consumer confidence falls to 32.5 as inflation, unemployment and rising utility costs weigh on households",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Shrimp export target set at $107.5m",
    "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
    "source": "The Express Tribune",
@@ -491,6 +546,19 @@
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "IMF board clears $1.2 billion disbursement to Pakistan",
+   "url": "https://arynews.tv/imf-board-clears-1-2-billion-disbursement-to-pakistan",
+   "source": "ARY News",
+   "published": null,
+   "summary": "IMF board clears $1.2 billion disbursement to Pakistan",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2025/12/Pakistan-receives-1.2-bln-from-IMF-under-EFF.jpg.jpeg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
