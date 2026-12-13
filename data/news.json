@@ -1,49 +1,22 @@
 {
- "generated": "2026-12-12T10:18:31+00:00",
- "count": 45,
- "relevant_count": 15,
- "domestic_count": 14,
+ "generated": "2026-12-13T02:14:19+00:00",
+ "count": 32,
+ "relevant_count": 6,
+ "domestic_count": 4,
  "sources": {
-  "Dawn": "ok (14)",
+  "Dawn": "error: RuntimeError",
   "Business Recorder": "ok (14)",
   "The Express Tribune": "ok (8)",
   "ARY News": "ok (5)"
  },
  "stories": [
   {
-   "title": "Govt ramps up spending on MNAs’ uplift schemes",
-   "url": "https://www.dawn.com/news/2050676/govt-ramps-up-spending-on-mnas-uplift-schemes",
-   "source": "Dawn",
-   "published": "2026-12-12T02:52:33+00:00",
-   "summary": "ISLAMABAD: Amid a raging debate over the creation of more provinces and local government elections, the government has turbocharged the release and utilisation of public funds for parliamentarians’ schemes under the federal development programme. By the end of the first five months (July-Nove­mber) of the current fisca…",
-   "image": "https://i.dawn.com/large/2024/04/0207462446b8236.png",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Equity investors cautious ahead of IMF meeting",
-   "url": "https://www.dawn.com/news/2050652/equity-investors-cautious-ahead-of-imf-meeting",
-   "source": "Dawn",
-   "published": "2026-12-12T02:30:20+00:00",
-   "summary": "KARACHI: Amid a lack of positive triggers, the Pakistan Stock Exchange (PSX) on Friday extended its downturn for the second session in a row as investors stayed cautious ahead of the International Monetary Fund’s executive board meeting to review Pakistan’s Staff-Level Agreement for the relea-se of $1.2 billion under t…",
-   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Fede­ration of Pakistan Cham­bers of Commerce and Industry seeks payment system for travel agents",
-   "url": "https://www.dawn.com/news/2050655/federation-of-pakistan-chambers-of-commerce-and-industry-seeks-payment-system-for-travel-agents",
-   "source": "Dawn",
-   "published": "2026-12-12T02:26:53+00:00",
-   "summary": "KARACHI: The Fede­ration of Pakistan Cham­bers of Commerce and Industry (FPCCI) has urged the State Bank of Pakistan (SBP) governor to immediately establish a legal mechanism for travel agents to remit payments abroad for international hotel bookings and car rental services. “If no legal mechanism is available for maki…",
-   "image": "https://i.dawn.com/large/2026/05/17101512326388a.webp",
+   "title": "Customs values of polyester yarn revised upward",
+   "url": "https://www.brecorder.com/news/40453322/customs-values-of-polyester-yarn-revised-upward",
+   "source": "Business Recorder",
+   "published": "2026-12-12T23:57:58+00:00",
+   "summary": "ISLAMABAD: The Directorate General of Customs Valuation has upwardly revised customs values of imported polyester filament yarn, citing an increase in international prices, higher freight costs and prevailing market trends. Under the revised ruling (Valuation Ruling No. 2143/2026), customs values have been determined s…",
+   "image": "https://i.brecorder.com/large/2026/07/28031241e4e057f.webp",
    "topics": [
     "Economy"
    ],
@@ -51,12 +24,12 @@
    "domestic": true
   },
   {
-   "title": "Customs values of imported load cells revised",
-   "url": "https://www.brecorder.com/news/40453273/customs-values-of-imported-load-cells-revised",
+   "title": "KPT assures rice exporters of full support",
+   "url": "https://www.brecorder.com/news/40453333/kpt-assures-rice-exporters-of-full-support",
    "source": "Business Recorder",
-   "published": "2026-12-12T01:09:21+00:00",
-   "summary": "ISLAMABAD: The Directorate General of Customs Valuation has revised Customs values of imported load cells originating from China, fixing new Customs values ranging from USD 1 to USD 40 per piece, depending on their type and load-bearing capacity. According to Valuation Ruling No. 2146/2026, the revised values have been…",
-   "image": "https://i.brecorder.com/large/2026/04/05012941ce0d9d0.webp",
+   "published": "2026-12-12T23:57:58+00:00",
+   "summary": "KARACHI: Karachi Port Trust (KPT) has assured rice exporters of its full support, saying newly provided Berths 17-A and 17-B are now operational. The assurance came during a meeting between KPT Chairman Rear Admiral Dr Shahid Ahmed (Retd) and Muhammad Raza, chairman of the Rice Exporters Association of Pakistan (REAP),…",
+   "image": "https://i.brecorder.com/large/2023/10/30062746e48cb27.jpg",
    "topics": [
     "Economy"
    ],
@@ -64,25 +37,12 @@
    "domestic": true
   },
   {
-   "title": "Technology investments: Textile millers demand tax credit",
-   "url": "https://www.brecorder.com/news/40453218/technology-investments-textile-millers-demand-tax-credit",
+   "title": "ICCI President highlights energy storage technologies",
+   "url": "https://www.brecorder.com/news/40453336/icci-president-highlights-energy-storage-technologies",
    "source": "Business Recorder",
-   "published": "2026-12-11T23:44:32+00:00",
-   "summary": "LAHORE: Pakistan’s textile millers have called for a tax credit on technology investments, saying a heavy tax burden is stopping the industry from adopting artificial intelligence and other digital tools. The demand came from the All Pakistan Textile Mills Association (APTMA) at an executive workshop on AI adoption and…",
-   "image": "https://i.brecorder.com/large/2022/10/633e25977ce2c.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Short-term inflation clocks in at 9.78pc",
-   "url": "https://www.dawn.com/news/2050579/short-term-inflation-clocks-in-at-978pc",
-   "source": "Dawn",
-   "published": "2026-12-11T14:32:32+00:00",
-   "summary": "ISLAMABAD: Short-term inflation was recorded at 9.78 per cent year-on-year in the week ending on Dec 10, owing to high prices of wheat flour and energy products, according to official data released by the Pakistan Bureau of Statistics (PBS) on Friday. The Sensitive Price Indicator (SPI), which is used to gauge inflatio…",
-   "image": "https://i.dawn.com/large/2026/12/11190337200b21b.webp",
+   "published": "2026-12-12T23:57:58+00:00",
+   "summary": "ISLAMABAD: President of the Islamabad Chamber of Commerce and Industry (ICCI), Muhammad Zikria Akbar Zia, has said that energy storage technologies are becoming increasingly important for Pakistan’s economic and industrial future, as the country moves towards cleaner and more sustainable energy sources. He said that ef…",
+   "image": "https://i.brecorder.com/large/2023/06/6490bb3d642b0.jpg",
    "topics": [
     "Economy"
    ],
@@ -103,135 +63,29 @@
    "domestic": true
   },
   {
-   "title": "Equities lose 1,374 points on profit-taking",
-   "url": "https://www.dawn.com/news/2050455/equities-lose-1374-points-on-profit-taking",
-   "source": "Dawn",
-   "published": "2026-12-11T02:32:14+00:00",
-   "summary": "KARACHI: In an extension of overnight mild recovery, the Pakistan Stock Exchange (PSX) opened higher on Thursday but later came under strong selling pressure, led by the banking sector, dragging the benchmark lower. Topline Securities Ltd noted that the benchmark KSE-100 index fell 1,373.92 points, or 0.80 per cent, to…",
-   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Senate panel calls for uniform sales tax rates across provinces",
-   "url": "https://www.dawn.com/news/2050493/senate-panel-calls-for-uniform-sales-tax-rates-across-provinces",
-   "source": "Dawn",
-   "published": "2026-12-11T02:31:29+00:00",
-   "summary": "• Three-member subcommittee formed to examine FBR-related matters • Langrial says uniform sales taxreturn form being finalised • SBP, NCCIA brief panel on transactions linked to online betting, gambling ISLAMABAD: A parliamentary panel on Thursday called for the harmonisation of sales tax rates and procedures across pr…",
-   "image": "https://i.dawn.com/large/2026/12/11073046b3b9a11.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Nepra notifies additional cost of Rs1.195 per unit to nationwide electricity consumers",
-   "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
-   "source": "Dawn",
-   "published": "2026-12-10T12:06:55+00:00",
-   "summary": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) has notified an additional cost of Rs1.195 per unit to nationwide electricity consumers under the quarterly tariff adjustment (QTA) mechanism, allowing power companies to bill another Rs21bn in the December to February period. This is in addition to Rs…",
-   "image": "https://i.dawn.com/large/2026/12/101653507c5f39c.webp",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Remittances increase 15.6pc YoY in Nov 2026: SBP",
-   "url": "https://www.dawn.com/news/2050318/remittances-increase-156pc-yoy-in-nov-2026-sbp",
-   "source": "Dawn",
-   "published": "2026-12-10T10:39:38+00:00",
-   "summary": "Workers’ remittances increased by 15.6 per cent year-on-year in November, taking cumulative growth to 14.9pc during the first five months of FY27 compared with the corresponding period of FY26. According to the data released by the State Bank of Pakistan (SBP) on Thursday, the country received $3.7 billion from oversea…",
-   "image": "https://i.dawn.com/large/2026/05/12075044db6fae0.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Khushhali Microfinance Bank Ltd becomes UBL subsidiary",
-   "url": "https://www.dawn.com/news/2050222/khushhali-microfinance-bank-ltd-becomes-ubl-subsidiary",
-   "source": "Dawn",
-   "published": "2026-12-10T02:39:49+00:00",
-   "summary": "KARACHI: Khushhali Microfinance Bank Ltd (KMBL) has completed a Rs20 billion rights issue, with United Bank Ltd (UBL) subscribing to the entire amount. As a result of the rights issue, UBL’s shareholding in KMBL increased from approximately 27.8 per cent to approximately 99 per cent, making KMBL a subsidiary of UBL. KM…",
-   "image": "https://i.dawn.com/large/2025/10/1607514147a1c36.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Stocks recover after political uncertainty eases",
-   "url": "https://www.dawn.com/news/2050221/stocks-recover-after-political-uncertainty-eases",
-   "source": "Dawn",
-   "published": "2026-12-10T02:33:23+00:00",
-   "summary": "KARACHI: The Pakistan Stock Exchange (PSX) ended its two-session downturn on Wednesday after a joint sitting of parliament extended governor’s rule in Khyber Pakhtunkhwa by another two months. The move eased fears of political uncertainty sparked by talks over a referendum on the creation of new provinces, although equ…",
-   "image": "https://i.dawn.com/large/2026/04/050846012869c0f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Pakistani Rupee gains against US Dollar; SAR, AED soften",
-   "url": "https://arynews.tv/dollar-currency-rates-pakistan-dec-10-2026",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistani Rupee gains against US Dollar; SAR, AED soften",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/dollar-pkr.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "IMF approves $1.2bn disbursement to Pakistan under EFF, RSF programmes",
-   "url": "https://www.brecorder.com/news/40453283/imf-approves-12bn-disbursement-to-pakistan-under-eff-rsf-programmes",
+   "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports",
+   "url": "https://www.brecorder.com/news/40453342/india-allows-refiners-to-use-chinese-ships-for-gulf-oil-gas-imports",
    "source": "Business Recorder",
-   "published": "2026-12-12T07:40:19+00:00",
-   "summary": "The Executive Board of the International Monetary Fund (IMF) completed the Article IV Consultation for Pakistan and completed the fourth review of Pakistan’s 37-month Extended Arrangement under the Extended Fund Facility (EFF), approved on September 25, 2024, and the third review of Pakistan’s 28-month arrangement unde…",
-   "image": "https://i.brecorder.com/large/2026/12/120710093549670.webp",
+   "published": "2026-12-12T23:57:58+00:00",
+   "summary": "NEW DELHI: India has allowed state refiners to charter China- and Hong Kong-flagged, owned, and operated vessels to import crude oil, liquefied petroleum gas, and liquefied natural gas for six months or until the end of the Middle East crisis, according to a government order. The move temporarily relaxes restrictions i…",
+   "image": "https://i.brecorder.com/large/2026/03/05012527c9c8c92.webp",
    "topics": [
-    "Budget & spending"
+    "Economy"
    ],
-   "relevant": true,
+   "relevant": false,
    "domestic": false
   },
   {
-   "title": "IMF approves $1.2bn disbursement for Pakistan, urges reform momentum amid high economic risks",
-   "url": "https://www.dawn.com/news/2050661/imf-approves-12bn-disbursement-for-pakistan-urges-reform-momentum-amid-high-economic-risks",
-   "source": "Dawn",
-   "published": "2026-12-12T03:45:27+00:00",
-   "summary": "The International Monetary Fund (IMF) said on Saturday it has approved the disbursement of about $1.2 billion to Pakistan after completing reviews of two lending programmes, although warning that risks to the country’s economic outlook remained high. The IMF Executive Board was set to discuss the fourth review of Pakis…",
-   "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Growing tax inequality",
-   "url": "https://www.brecorder.com/news/40453206/growing-tax-inequality",
+   "title": "Japan’s wholesale inflation accelerates",
+   "url": "https://www.brecorder.com/news/40453344/japans-wholesale-inflation-accelerates",
    "source": "Business Recorder",
-   "published": "2026-12-12T02:00:44+00:00",
-   "summary": "EDITORIAL: Pakistan’s salaried paid 235 billion-rupees income tax July-November 2026, more than double the 183 billion rupees paid by exporters, real estate tycoons, retailers, and wholesalers cumulatively. This should be extremely disturbing for those engaged in reforming the tax structure with the over-arching object…",
-   "image": "https://i.brecorder.com/large/2025/06/68477418d1a9d.jpg",
+   "published": "2026-12-12T23:57:58+00:00",
+   "summary": "TOKYO: Japan’s annual wholesale inflation accelerated for a second straight month in November, data showed on Thursday, highlighting broadening price pressures that cement the case for further interest rate hikes by the central bank. The data comes ahead of the Bank of Japan’s two-day policy meeting ending on December …",
+   "image": "https://i.brecorder.com/large/2025/05/16104431ecefab7.jpg",
    "topics": [
-    "Budget & spending",
     "Economy"
    ],
-   "relevant": true,
+   "relevant": false,
    "domestic": false
   },
   {
@@ -380,19 +234,6 @@
    "domestic": false
   },
   {
-   "title": "PM Shehbaz cancels LPG bidding over violation of directives on open auction",
-   "url": "https://www.dawn.com/news/2050534/pm-shehbaz-cancels-lpg-bidding-over-violation-of-directives-on-open-auction",
-   "source": "Dawn",
-   "published": "2026-12-11T07:07:42+00:00",
-   "summary": "Prime Minister Shehbaz Sharif on Friday ordered the cancellation of a scheduled bidding process for liquefied petroleum gas (LPG) after taking notice of a violation of his directives regarding the auction. According to a statement issued by the Prime Minister’s Office (PMO), the bidding process scheduled for Friday (to…",
-   "image": "https://i.dawn.com/large/2024/11/161650004033933.png",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Yuan dips to three-week low as dollar strength, weak fixing weigh",
    "url": "https://www.brecorder.com/news/40453156/yuan-dips-to-three-week-low-as-dollar-strength-weak-fixing-weigh",
    "source": "Business Recorder",
@@ -510,38 +351,25 @@
    "domestic": false
   },
   {
-   "title": "Nvidia slashes CEO Huang's salary to $1 as chipmaker details mounting legal woes",
-   "url": "https://www.dawn.com/news/2050290/nvidia-slashes-ceo-huangs-salary-to-1-as-chipmaker-details-mounting-legal-woes",
-   "source": "Dawn",
-   "published": "2026-12-10T10:09:03+00:00",
-   "summary": "Nvidia slashed CEO Jensen Huang’s salary to $1 a year and laid bare the ​myriad risks facing the chipmaker from government probes to shareholder lawsuits and potential export-control penalties, according to regulatory filings on Wednesday. Huang agreed to forfeit about $189 million ‌in unvested stock awards when he res…",
-   "image": "https://i.dawn.com/large/2026/12/021413437578d48.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US Fed raises interest rates despite Trump pressure",
-   "url": "https://www.dawn.com/news/2050230/us-fed-raises-interest-rates-despite-trump-pressure",
-   "source": "Dawn",
-   "published": "2026-12-10T03:00:53+00:00",
-   "summary": "WASHINGTON: US Federal Reserve policymakers raised interest rates on Wednesday to combat spiking prices, in defiance of intense pressure from President Donald Trump, and signalled at least two more rate hikes to come. The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range …",
-   "image": "https://i.dawn.com/large/2026/12/100744250f0acd6.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Shrimp export target set at $107.5m",
    "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
    "source": "The Express Tribune",
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold prices rise in Pakistan as dollar weakens",
+   "url": "https://arynews.tv/gold-prices-rise-in-pakistan-as-dollar-weakens",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Gold prices rise in Pakistan as dollar weakens",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/05/Gold-prices-fall-in-Pakistan-May-11.jpg.jpeg",
    "topics": [
     "Economy"
    ],
