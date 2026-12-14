@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:27:50+00:00",
+ "generated": "2026-12-14T06:42:12+00:00",
  "count": 1064,
  "with_value": 1010,
  "with_winner": 392,
@@ -20246,6 +20246,26 @@
  ],
  "evaluations": [
   {
+   "evaluation_no": "EVL00000006024",
+   "tender_no": "TS0000017292E",
+   "reference": "P-84/2026",
+   "title": "P-84/2026 PROCUREMENT OF MANAGED CYBER SECURITY OPERATIONS CENTER (CSOC/SOC) SERVICES Info and Comm Tech",
+   "organisation": "Ministry of Finance Pakistan Revenue Automation (Pvt) Limited (PRAL) Islamabad - Pakistan",
+   "bid_count": 2,
+   "lowest": [
+    "Commtel"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-14",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006024",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
    "evaluation_no": "EVL00000006023",
    "tender_no": "TS0000018166E",
    "reference": "FCS/MDK/TE/036/26",
@@ -20373,6 +20393,26 @@
    "city": "Islamabad",
    "province": "Islamabad",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006016",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006015",
+   "tender_no": "TS0000018423E",
+   "reference": "P150042",
+   "title": "Supply of Cleansing Material at SBP BSC Sialkot Consumable Items",
+   "organisation": "State Bank of Pakistan (SBP) State Bank of Pakistan (SBP) BSC Sialkot Sialkot - Pakistan",
+   "bid_count": 4,
+   "lowest": [
+    "HS TRADE LINKS State Bank of Pakistan (SBP)"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-11",
+   "city": "Sialkot",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006015",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -22251,6 +22291,26 @@
    "matched_terms": []
   },
   {
+   "evaluation_no": "EVL00000005905",
+   "tender_no": "TS0000014629E",
+   "reference": "12586",
+   "title": "REQUEST FOR PROPOSAL (RFP) SERVICE LEVEL AGREEMENT (SLA) FOR REPAIR & MAINTENANCE SERVICES OF CIVIL AND HORTICULTURE WORKS/ FACILITIES AT BACHA KHAN INTERNATIONAL AIRPORT (BKIAP) PESHAWAR Repair/Maintenance",
+   "organisation": "Pakistan Airports Authority (PAA) Pakistan Airports Authority (PAA) Karachi - Pakistan",
+   "bid_count": 2,
+   "lowest": [
+    "ISLAM KHAN & SONS PRIVATE LIMITED"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-08",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005905",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
    "evaluation_no": "EVL00000005904",
    "tender_no": "TS0000015853E",
    "reference": "OPF-1392",
@@ -24044,7 +24104,7 @@
    "tender_no": "TS0000018123E",
    "reference": "NASTP-HESDCAI-CONSULTANCY/RFP01/2026",
    "title": "HIRING OF CONSULTANCY SERVICES FOR THE PLANNING, DESIGN, AND ESTABLISHMENT OF ADVANCED SKILL DEVELOPMENT CENTRES AT NASTP LOCATIONS IN NUR KHAN, KHARIAN, LAHORE, AND KARACHI Research & Development",
-   "organisation": "Ministry of Defence High End Skill Development Centre in Aerospace Industry Rawalpindi - Pakistan",
+   "organisation": "Ministry of Defence NASTP High End Skill Development Centre in Aerospace Industry Rawalpindi - Pakistan",
    "bid_count": 2,
    "lowest": [
     "KIM CONSULTANCY SERVICES (SMC-PVT) LTD"
@@ -28512,7 +28572,7 @@
    "tender_no": "TS0000018123E",
    "reference": "NASTP-HESDCAI-CONSULTANCY/RFP01/2026",
    "title": "HIRING OF CONSULTANCY SERVICES FOR THE PLANNING, DESIGN, AND ESTABLISHMENT OF ADVANCED SKILL DEVELOPMENT CENTRES AT NASTP LOCATIONS IN NUR KHAN, KHARIAN, LAHORE, AND KARACHI Research & Development Ministry of Defence",
-   "organisation": "Ministry of Defence High End Skill Development Centre in Aerospace Industry Rawalpindi - Pakistan",
+   "organisation": "Ministry of Defence NASTP High End Skill Development Centre in Aerospace Industry Rawalpindi - Pakistan",
    "bid_count": 2,
    "lowest": [],
    "sector": null,
@@ -59266,66 +59326,6 @@
    "city": "Islamabad",
    "province": "Islamabad",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003918",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003917",
-   "tender_no": "TS0000009827E",
-   "reference": "04/2026-27",
-   "title": "TENDER FOR CONSTRUCTION OF 2X3 DUCT LINE WITH MANHOLES FROM ZIMRI HOSPITAL TO NTDC COLONY (PART-B) TO BE GOT EXECUTED UNDER THE JURISDICTION OF CONSTRUCTION DIVISION IESCO ISLAMABAD (04/2026-27) Civil Works",
-   "organisation": "Islamabad Electric Supply Company (IESCO) Islamabad Electric Supply Company (IESCO) Islamabad - Pakistan",
-   "bid_count": 4,
-   "lowest": [
-    "F. J. & S. Nowshera"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-02",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003917",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003916",
-   "tender_no": "TS0000009826E",
-   "reference": "03/2026-27",
-   "title": "TENDER FOR CONSTRUCTION OF 2X3 DUCT LINE WITH MANHOLES FROM KASHMIR HIGHWAY TO SARIA CHOWK (PART-A)TO BE GOT EXECUTED UNDER THE JURISDICTION OF CONSTRUCTION DIVISION IESCO ISLAMABAD (03/2026-27) Civil Works",
-   "organisation": "Islamabad Electric Supply Company (IESCO) Islamabad Electric Supply Company (IESCO) Islamabad - Pakistan",
-   "bid_count": 3,
-   "lowest": [
-    "Mian Hamid Hussain & Co. Islamabad"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-02",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003916",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000003915",
-   "tender_no": "TS0000009501E",
-   "reference": "02/2026-27",
-   "title": "TENDER FOR PROVISION OF 780 NO. MANHOLE COVERS UNDER DOP HEAD TO BE GOT EXECUTED ACCORDING TO WAPDA/IESCO SDI/SPECIFICATION UNDER THE JURISDICTION OF CONSTRUCTION DIVISION IESCO ISLAMBAD (02/2026-27) Civil Works",
-   "organisation": "Islamabad Electric Supply Company (IESCO) Islamabad Electric Supply Company (IESCO) Islamabad - Pakistan",
-   "bid_count": 4,
-   "lowest": [
-    "Saib Wali & Sons Rawalpindi"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-02",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000003915",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []

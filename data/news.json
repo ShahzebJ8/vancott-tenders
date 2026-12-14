@@ -1,25 +1,51 @@
 {
- "generated": "2026-12-13T16:27:56+00:00",
- "count": 41,
- "relevant_count": 14,
- "domestic_count": 14,
+ "generated": "2026-12-14T06:42:17+00:00",
+ "count": 43,
+ "relevant_count": 15,
+ "domestic_count": 13,
  "sources": {
-  "Dawn": "ok (15)",
-  "Business Recorder": "ok (11)",
-  "The Express Tribune": "ok (9)",
-  "ARY News": "ok (5)"
+  "Dawn": "ok (14)",
+  "Business Recorder": "ok (13)",
+  "The Express Tribune": "ok (8)",
+  "ARY News": "ok (6)"
  },
  "stories": [
   {
-   "title": "Islamabad airport outsourcing project pitched to international operators in Italy",
-   "url": "https://www.brecorder.com/news/40453414/islamabad-airport-outsourcing-project-pitched-to-international-operators-in-italy",
+   "title": "SBP to review interest rate in last MPC of 2026",
+   "url": "https://www.brecorder.com/news/40453290/sbp-to-review-interest-rate-in-last-mpc-of-2026",
    "source": "Business Recorder",
-   "published": "2026-12-13T13:07:53+00:00",
-   "summary": "Pakistan has approached international airport operators to encourage participation in the upcoming competitive tender for outsourcing the operations of Islamabad International Airport, the Privatisation Commission said on Sunday. Adviser to Prime Minister on Privatisation and Chairman of the Privatisation Commission Mu…",
-   "image": "https://i.brecorder.com/large/2026/12/1318035208e0c7d.webp",
+   "published": "2026-12-14T04:30:01+00:00",
+   "summary": "The Monetary Policy Committee (MPC) of the State Bank of Pakistan (SBP) is scheduled to meet today, i.e. Monday, in its final meeting of the calendar year, to review the key policy rate. Previous MPC At its previous meeting on October 26, the central bank’s MPC, in line with market expectations, decided to increase the…",
+   "image": "https://i.brecorder.com/large/2026/12/12121926b67a04c.webp",
    "topics": [
-    "Construction & projects",
-    "Procurement"
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Tax evasion, misdeclaration in Kenyan tea imports alleged",
+   "url": "https://www.brecorder.com/news/40453425/tax-evasion-misdeclaration-in-kenyan-tea-imports-alleged",
+   "source": "Business Recorder",
+   "published": "2026-12-14T00:13:31+00:00",
+   "summary": "ISLAMABAD: The national exchequer is allegedly suffering substantial revenue losses due to alleged widespread malpractices in the import and clearance of Kenyan tea, with expensive straight-line teas being misdeclared as cheaper blends to evade customs duties and taxes. According to a PPI report on Sunday, the malpract…",
+   "image": "https://i.brecorder.com/large/2026/12/0301024911b87e4.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Punjab's untapped fiscal muscle",
+   "url": "https://tribune.com.pk/story/2645426/punjabs-untapped-fiscal-muscle",
+   "source": "The Express Tribune",
+   "published": "2026-12-13T15:56:08+00:00",
+   "summary": "Province's tax gap near 75%; it relies mainly on transfers from federal divisible pool",
+   "image": null,
+   "topics": [
+    "Budget & spending"
    ],
    "relevant": true,
    "domestic": true
@@ -130,19 +156,6 @@
    "domestic": true
   },
   {
-   "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40453179/rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-11T13:50:08+00:00",
-   "summary": "The Pakistani rupee gained against the US dollar in the inter-bank market on Friday. The local unit closed the day at 276.26, a gain of Re0.01 against the greenback. On Thursday , the local unit closed at 276.27 against the dollar. Globally, the US dollar flirted with ​a 21-month peak on Friday and was set for a sevent…",
-   "image": "https://i.brecorder.com/large/2026/12/1107452599ebeb2.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Equities lose 1,374 points on profit-taking",
    "url": "https://www.dawn.com/news/2050455/equities-lose-1374-points-on-profit-taking",
    "source": "Dawn",
@@ -170,30 +183,173 @@
    "domestic": true
   },
   {
-   "title": "Nepra notifies additional cost of Rs1.195 per unit to nationwide electricity consumers",
-   "url": "https://www.dawn.com/news/2050328/nepra-notifies-additional-cost-of-rs1195-per-unit-to-nationwide-electricity-consumers",
-   "source": "Dawn",
-   "published": "2026-12-10T12:06:55+00:00",
-   "summary": "ISLAMABAD: The National Electric Power Regulatory Authority (Nepra) has notified an additional cost of Rs1.195 per unit to nationwide electricity consumers under the quarterly tariff adjustment (QTA) mechanism, allowing power companies to bill another Rs21bn in the December to February period. This is in addition to Rs…",
-   "image": "https://i.dawn.com/large/2026/12/101653507c5f39c.webp",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Remittances increase 15.6pc YoY in Nov 2026: SBP",
-   "url": "https://www.dawn.com/news/2050318/remittances-increase-156pc-yoy-in-nov-2026-sbp",
-   "source": "Dawn",
-   "published": "2026-12-10T10:39:38+00:00",
-   "summary": "Workers’ remittances increased by 15.6 per cent year-on-year in November, taking cumulative growth to 14.9pc during the first five months of FY27 compared with the corresponding period of FY26. According to the data released by the State Bank of Pakistan (SBP) on Thursday, the country received $3.7 billion from oversea…",
-   "image": "https://i.dawn.com/large/2026/05/12075044db6fae0.webp",
+   "title": "China's yuan hits lowest in three weeks as Xi-Trump meeting in focus",
+   "url": "https://www.brecorder.com/news/40453524/chinas-yuan-hits-lowest-in-three-weeks-as-xi-trump-meeting-in-focus",
+   "source": "Business Recorder",
+   "published": "2026-12-14T06:09:28+00:00",
+   "summary": "SHANGHAI: China’s yuan hit the weakest level in three weeks on Monday , as it loses momentum against the dollar amid a widening US-China yield gap and growing trade tensions that threaten to slow the Asian giant’s stellar export growth. All eyes are on the Group of 20 summit in Miami, where Chinese leader Xi Jinping is…",
+   "image": "https://i.brecorder.com/large/2026/03/050846573115d11.webp",
    "topics": [
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
+   "domestic": false
+  },
+  {
+   "title": "Wheat hovers around 10-month lows as ample supply spurs fund selling",
+   "url": "https://www.brecorder.com/news/40453523/wheat-hovers-around-10-month-lows-as-ample-supply-spurs-fund-selling",
+   "source": "Business Recorder",
+   "published": "2026-12-14T06:05:01+00:00",
+   "summary": "CANBERRA: Chicago wheat futures fell on Monday and hovered just above last week’s 10-month low as weak demand and ample global supply fed a bearish mood among speculative investors. Soybean and corn futures also slipped, with all three contracts under pressure from a US dollar that has strengthened to 21-month highs ag…",
+   "image": "https://i.brecorder.com/large/2025/11/691f94355933a.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India's IndiGo cancels over 230 flights, delays 870 due to Microsoft service outage",
+   "url": "https://www.brecorder.com/news/40453520/indias-indigo-cancels-over-230-flights-delays-870-due-to-microsoft-service-outage",
+   "source": "Business Recorder",
+   "published": "2026-12-14T05:46:40+00:00",
+   "summary": "NEW DELHI: IndiGo cancelled more than 230 flights and delayed about 870 more on Monday, according to FlightAware data, which India’s largest airline blamed on a global Microsoft service outage that affected its reservation system. The cancellations and delays stranded passengers at some of the country’s major airports.…",
+   "image": "https://i.brecorder.com/large/2026/10/291547295d76b5f.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Hyundai Motor India hikes vehicle prices by up to 30,000 rupees",
+   "url": "https://www.brecorder.com/news/40453518/hyundai-motor-india-hikes-vehicle-prices-by-up-to-30000-rupees",
+   "source": "Business Recorder",
+   "published": "2026-12-14T05:43:28+00:00",
+   "summary": "Hyundai Motor India on Monday hiked vehicle prices by up to 30,000 rupees, effective January 2027, marking its sixth price hike this year as automakers try to pass on rising costs and protect margins. Rising prices of key raw materials such as steel and aluminium are squeezing margins of Indian automakers, forcing comp…",
+   "image": "https://i.brecorder.com/large/2025/11/292356413cbb417.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India bonds tread water as market awaits CPI data",
+   "url": "https://www.brecorder.com/news/40453514/india-bonds-tread-water-as-market-awaits-cpi-data",
+   "source": "Business Recorder",
+   "published": "2026-12-14T05:30:43+00:00",
+   "summary": "MUMBAI: Indian government bonds lumbered in a thin band early Monday, as investors awaited November inflation data that could shape expectations for the Reserve Bank of India’s rate path and near-term yield direction. The benchmark 6.94% 2036 bond yield was at 7.2279% as of 10:45 a.m. IST, little changed from Friday’s …",
+   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: stocks remain robust, KSE-100 up nearly 800 points",
+   "url": "https://www.brecorder.com/news/40453513/psx-stocks-remain-robust-kse-100-up-nearly-800-points",
+   "source": "Business Recorder",
+   "published": "2026-12-14T05:10:09+00:00",
+   "summary": "Buying interest was observed at the Pakistan Stock Exchange (PSX) as investors awaited the Monetary Policy Committee (MPC) decision later today (Monday), with the benchmark KSE-100 Index gaining nearly 800 points during the opening minutes of trading. At 9:45am, the benchmark index hovered at 171,172.20, up 764.51 poin…",
+   "image": "https://i.brecorder.com/large/2026/12/1109541370e8757.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Oil to support Indian rupee underlying trend, dollar strength a headwind",
+   "url": "https://www.brecorder.com/news/40453512/oil-to-support-indian-rupee-underlying-trend-dollar-strength-a-headwind",
+   "source": "Business Recorder",
+   "published": "2026-12-14T03:27:17+00:00",
+   "summary": "MUMBAI: The Indian rupee is likely to draw support from softer oil prices and its underlying positive momentum on Monday, though a ​firmer dollar could temper the currency’s advance. The currency is expected to ‌open marginally higher-to-flat, per traders, having settled at 92.42 to the dollar on Friday, when it climbe…",
+   "image": "https://i.brecorder.com/large/2026/12/140825161ca9304.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian shares set for positive start; focus on crude oil prices, inflation data",
+   "url": "https://www.brecorder.com/news/40453511/indian-shares-set-for-positive-start-focus-on-crude-oil-prices-inflation-data",
+   "source": "Business Recorder",
+   "published": "2026-12-14T03:24:44+00:00",
+   "summary": "Indian shares are expected to open higher on Monday , extending the previous week’s gains, on easing crude oil prices, while ​investor focus will be on the domestic inflation data set ‌for release after market hours. GIFT Nifty futures traded at 26,088 points at 7:51 a.m. IST, indicating a positive start for the benchm…",
+   "image": "https://i.brecorder.com/large/2026/12/140823222c243a2.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold holds steady with inflation data in focus",
+   "url": "https://www.brecorder.com/news/40453509/gold-holds-steady-with-inflation-data-in-focus",
+   "source": "Business Recorder",
+   "published": "2026-12-14T03:18:26+00:00",
+   "summary": "Gold prices held steady on Monday after hitting a one-week ‌low in the previous session, as investors awaited US inflation data for further clues on the Federal Reserve’s interest-rate path. Spot gold was little changed at $3,725.79 per ounce, as of 0119 ​GMT, after hitting its lowest level since December 4 on Friday. …",
+   "image": "https://i.brecorder.com/large/2026/12/1408162397e3662.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Dollar firms as traders await slew of key central bank decisions",
+   "url": "https://www.brecorder.com/news/40453504/dollar-firms-as-traders-await-slew-of-key-central-bank-decisions",
+   "source": "Business Recorder",
+   "published": "2026-12-14T02:53:50+00:00",
+   "summary": "SINGAPORE: The dollar held near a 21-month high on Monday , keeping ​its peers on the back foot even as the spotlight shifted from the US Federal Reserve to ‌a slew of other central bank policy decisions this week. Currencies were largely rangebound in early Asian trading as investors looked ahead to key policy reviews…",
+   "image": "https://i.brecorder.com/large/2026/12/14075122ea86a6c.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Wapda eyes another $500m bond for strategic Diamer-Bhasha dam amid water shortage",
+   "url": "https://www.dawn.com/news/2051129/wapda-eyes-another-500m-bond-for-strategic-diamer-bhasha-dam-amid-water-shortage",
+   "source": "Dawn",
+   "published": "2026-12-14T02:52:11+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2021/11/618bbb3b36f2f.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "US Treasury yields fall as oil drop eases inflation worries",
+   "url": "https://www.brecorder.com/news/40453463/us-treasury-yields-fall-as-oil-drop-eases-inflation-worries",
+   "source": "Business Recorder",
+   "published": "2026-12-14T00:13:31+00:00",
+   "summary": "NEW YORK: US Treasury yields declined on Friday, as concerns about the durability of the AI trade continued to be gauged by equity markets, but sharp drop in crude prices helped tamp down inflation worries. After a sharp selloff on Thursday as renewed financing concerns surrounding AI-related stocks flared and weighed …",
+   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan must give Indonesia a reason to join CPEC",
+   "url": "https://tribune.com.pk/story/2645428/pakistan-must-give-indonesia-a-reason-to-join-cpec",
+   "source": "The Express Tribune",
+   "published": "2026-12-13T15:56:08+00:00",
+   "summary": "90% of trade comprises palm oil; SEZs need comparative analysis to attract investment",
+   "image": null,
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "India's Maruti Suzuki warns of output disruption after fire at a supplier's facility",
@@ -219,45 +375,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Tax fragmentation raises costs",
-   "url": "https://tribune.com.pk/story/2645265/tax-fragmentation-raises-costs",
-   "source": "The Express Tribune",
-   "published": "2026-12-12T16:06:52+00:00",
-   "summary": "Businesses encounter varying compliance requirements across provinces",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "E&P firm's subsidiaries owe Rs3.15b in taxes",
-   "url": "https://tribune.com.pk/story/2645270/ep-firms-subsidiaries-owe-rs315b-in-taxes",
-   "source": "The Express Tribune",
-   "published": "2026-12-12T16:06:52+00:00",
-   "summary": "Regulatory concession for share transfer without settling tax liabilities comes under scrutiny",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "IMF fails to fix structural flaws",
-   "url": "https://tribune.com.pk/story/2645269/imf-fails-to-fix-structural-flaws",
-   "source": "The Express Tribune",
-   "published": "2026-12-12T16:06:52+00:00",
-   "summary": "25 programmes since 1958; fiscal law breached while IMF targets met",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -339,59 +456,6 @@
    "domestic": false
   },
   {
-   "title": "PSX: KSE-100 settles lower as investors await IMF decision",
-   "url": "https://www.brecorder.com/news/40453144/psx-kse-100-settles-lower-as-investors-await-imf-decision",
-   "source": "Business Recorder",
-   "published": "2026-12-11T13:09:02+00:00",
-   "summary": "The Pakistan Stock Exchange’s (PSX) benchmark KSE-100 Index witnessed mixed trading on Friday, as investors remained cautious ahead of the IMF Executive Board meeting to review Pakistan’s economic performance under its ongoing loan programmes and consider the next tranche of financial assistance. The KSE-100 remained u…",
-   "image": "https://i.brecorder.com/large/2026/12/1109541370e8757.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Palm posts second weekly loss as stockpile fears weigh",
-   "url": "https://www.brecorder.com/news/40453177/palm-posts-second-weekly-loss-as-stockpile-fears-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-11T10:59:13+00:00",
-   "summary": "KUALA LUMPUR: Malaysian palm oil futures were flat on Friday and posted a second straight weekly loss, as concerns over high stockpiles and softer export demand outweighed expectations of lower output in early 2027. The benchmark palm oil contract for February delivery on the Bursa Malaysia Derivatives Exchange fell 0.…",
-   "image": "https://i.brecorder.com/large/2026/10/121632077261856.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian shares log weekly gains as lower crude offsets US rate woes",
-   "url": "https://www.brecorder.com/news/40453175/indian-shares-log-weekly-gains-as-lower-crude-offsets-us-rate-woes",
-   "source": "Business Recorder",
-   "published": "2026-12-11T10:47:55+00:00",
-   "summary": "Indian shares recovered from a muted start on Friday to extend their weekly gains, as a drop in oil prices helped offset concerns that US interest rates could remain higher for longer. The resilience contrasted with broader weakness across Asia, where markets slid on renewed worries over AI financing and the continuing…",
-   "image": "https://i.brecorder.com/large/2026/10/23073943b1eaca5.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee gains on week as oil prices drop, AI worries draw foreign flows",
-   "url": "https://www.brecorder.com/news/40453174/indian-rupee-gains-on-week-as-oil-prices-drop-ai-worries-draw-foreign-flows",
-   "source": "Business Recorder",
-   "published": "2026-12-11T10:11:48+00:00",
-   "summary": "MUMBAI: The Indian rupee ended stronger on Friday and for the week as oil prices extended their fall below $90 per barrel and lingering worries over globally crowded AI trades drew foreign inflows into local equities. The Indian rupee closed at 92.42, up 0.4% from its previous closing level and 0.6% on the week. Brent …",
-   "image": "https://i.brecorder.com/large/2026/12/0907421919b5eac.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PM Shehbaz cancels LPG bidding over violation of directives on open auction",
    "url": "https://www.dawn.com/news/2050534/pm-shehbaz-cancels-lpg-bidding-over-violation-of-directives-on-open-auction",
    "source": "Dawn",
@@ -402,58 +466,6 @@
     "Procurement"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Yuan dips to three-week low as dollar strength, weak fixing weigh",
-   "url": "https://www.brecorder.com/news/40453156/yuan-dips-to-three-week-low-as-dollar-strength-weak-fixing-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-11T07:02:45+00:00",
-   "summary": "HONG KONG: China’s yuan weakened to a three-week low against the US dollar on Friday and was on track for a second straight weekly loss, weighed down by the greenback’s strength and weaker guidance from the Chinese central bank. The yuan dropped to a low of 6.6835 against the dollar, its weakest since November 19. It h…",
-   "image": "https://i.brecorder.com/large/2026/01/151045427d1257b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee, stocks brave rough day for Asia on AI financing worries",
-   "url": "https://www.brecorder.com/news/40453149/indian-rupee-stocks-brave-rough-day-for-asia-on-ai-financing-worries",
-   "source": "Business Recorder",
-   "published": "2026-12-11T06:31:42+00:00",
-   "summary": "MUMBAI: The Indian rupee and stocks held steady on Friday despite a sharp selloff across regional markets amid renewed concerns over AI-sector financing, which also weighed on currencies of AI-heavy economies such as South Korea and Taiwan. The Indian rupee was at 92.6425, modestly stronger than its Thursday’s close of…",
-   "image": "https://i.brecorder.com/large/2026/11/04080610b68c2c9.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
-   "url": "https://www.brecorder.com/news/40453148/gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook",
-   "source": "Business Recorder",
-   "published": "2026-12-11T06:28:53+00:00",
-   "summary": "Gold prices fell for a second straight session on Friday and were headed for a weekly loss, pressured by a stronger dollar and expectations of further US Federal Reserve tightening. Spot gold was down 0.9% at $3,648.00 per ounce as of 0244 GMT, its lowest since December 4. Bullion has lost 3.7% so far this week. US gol…",
-   "image": "https://i.brecorder.com/large/2026/12/09073406dab546b.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Standard Chartered says Bank of England to raise interest rates next week",
-   "url": "https://www.brecorder.com/news/40453146/standard-chartered-says-bank-of-england-to-raise-interest-rates-next-week",
-   "source": "Business Recorder",
-   "published": "2026-12-11T06:24:01+00:00",
-   "summary": "Standard Chartered expects the Bank of England to raise interest rates next week, bringing forward its earlier forecast of a February 2027 hike, citing market expectations of an imminent hike and resilient domestic activity. Standard Chartered joins UBS Global Research in expecting a 25-basis-point hike on December 17.…",
-   "image": "https://i.brecorder.com/large/2026/12/07175528714060a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -480,6 +492,19 @@
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan’s new auto policy faces fresh hurdle as IMF rejects EV tax proposals",
+   "url": "https://arynews.tv/pakistans-new-auto-policy-faces-fresh-hurdle-as-imf-rejects-ev-tax-proposals",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan’s new auto policy faces fresh hurdle as IMF rejects EV tax proposals",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/ev-car.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
