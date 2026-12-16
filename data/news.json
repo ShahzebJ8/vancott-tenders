@@ -1,20 +1,59 @@
 {
- "generated": "2026-12-16T10:56:49+00:00",
+ "generated": "2026-12-16T20:12:38+00:00",
  "count": 55,
- "relevant_count": 19,
- "domestic_count": 11,
+ "relevant_count": 23,
+ "domestic_count": 12,
  "sources": {
-  "Dawn": "ok (16)",
-  "Business Recorder": "ok (16)",
-  "The Express Tribune": "ok (8)",
-  "ARY News": "ok (11)"
+  "Dawn": "ok (17)",
+  "Business Recorder": "ok (15)",
+  "The Express Tribune": "ok (9)",
+  "ARY News": "ok (10)"
  },
  "stories": [
+  {
+   "title": "IMF says Pakistan stable but warns of population pressures",
+   "url": "https://www.brecorder.com/news/40453936/imf-says-pakistan-stable-but-warns-of-population-pressures",
+   "source": "Business Recorder",
+   "published": "2026-12-16T16:56:43+00:00",
+   "summary": "ISLAMABAD: Pakistan’s economy has proved stable despite headwinds from the Middle East war, the International Monetary Fund (IMF) said Wednesday, but the global lender warned the country’s growth was failing to keep pace with an expanding population. “Since 2023, the authorities’ steadfast policy implementation has res…",
+   "image": "https://i.brecorder.com/large/2026/10/081241457d6cfc8.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Rupee records gain against US dollar",
+   "url": "https://www.brecorder.com/news/40453916/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-16T16:07:33+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Wednesday. At close, the local currency settled at 276.21, a gain of Re0.01 against the greenback. Interbank closing #ExchangeRate for today https://t.co/tcxpBJgaGO #sbpexchangerate pic.twitter.com/xxb6i4DA3Y — SBP (@State…",
+   "image": "https://i.brecorder.com/large/2026/12/16074805966eb0f.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Tribal industrialists seek impartial probe into tax evasion allegations",
+   "url": "https://www.dawn.com/news/2051675/tribal-industrialists-seek-impartial-probe-into-tax-evasion-allegations",
+   "source": "Dawn",
+   "published": "2026-12-16T15:36:21+00:00",
+   "summary": "ISLAMABAD: After more than two months of silence, tribal industrialists have sought an impartial probe into tax evasion allegations, describing the campaign against industrial units in the erstwhile Federally Administered Tribal Areas (Fata) as an attempt to mislead the government and undermine industrial activity in t…",
+   "image": "https://i.dawn.com/large/2021/07/60ee52997d8b4.png",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Pakistan receives $1.2bn from IMF after EFF, RSF reviews",
    "url": "https://www.brecorder.com/news/40453909/pakistan-receives-12bn-from-imf-after-eff-rsf-reviews",
    "source": "Business Recorder",
-   "published": "2026-12-16T09:24:25+00:00",
+   "published": "2026-12-16T13:33:41+00:00",
    "summary": "The State Bank of Pakistan (SBP) has received about $1.2 billion from the International Monetary Fund, after the IMF board completed the fourth review of its Extended Fund Facility and approved a third tranche under the Resilience and Sustainability Facility, the central bank said on Wednesday. The IMF Executive Board …",
    "image": "https://i.brecorder.com/large/2026/12/16141714f94c79c.webp",
    "topics": [
@@ -79,19 +118,6 @@
    "domestic": true
   },
   {
-   "title": "Rupee registers gain against US dollar",
-   "url": "https://www.brecorder.com/news/40453733/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-15T14:00:26+00:00",
-   "summary": "The Pakistani rupee strengthened against the US dollar, appreciating 0.01% in the inter-bank market on Tuesday. At close, the local currency settled at 276.22, a gain of Re0.03 against the greenback. Interbank closing #ExchangeRate for today https://t.co/zzw779em3M #sbpexchangerate pic.twitter.com/4UwUm5UqiU — SBP (@St…",
-   "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Senate body leans against fixed export dates for kinnow, mango",
    "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
    "source": "Dawn",
@@ -132,19 +158,6 @@
    "domestic": true
   },
   {
-   "title": "At Milan roadshow, Privatisation Commission seeks interest in outsourcing of Islamabad International Airport",
-   "url": "https://www.dawn.com/news/2050962/at-milan-roadshow-privatisation-commission-seeks-interest-in-outsourcing-of-islamabad-international-airport",
-   "source": "Dawn",
-   "published": "2026-12-13T10:58:53+00:00",
-   "summary": "ISLAMABAD: Adviser to the Prime Minister and Chairman of the Privatisation Commission, Muhammad Ali, met with international airport operators on Sunday to attract interest in the outsourcing of Islamabad International Airport. According to a statement issued by the Ministry of Privatisation, Ali led a high-level delega…",
-   "image": "https://i.dawn.com/large/2026/12/131551383b2b246.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "State Bank keeps policy rate unchanged at 12% amid inflation concerns",
    "url": "https://arynews.tv/state-bank-keeps-policy-rate-unchanged-at-12-amid-inflation-concerns",
    "source": "ARY News",
@@ -158,11 +171,89 @@
    "domestic": true
   },
   {
+   "title": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures",
+   "url": "https://www.dawn.com/news/2051682/imf-says-pakistan-stable-despite-middle-east-headwinds-but-warns-of-population-pressures",
+   "source": "Dawn",
+   "published": "2026-12-16T16:43:30+00:00",
+   "summary": "Pakistan’s economy has proved stable despite headwinds from the Middle East war, the International Monetary Fund (IMF) said on Wednesday, but the global lender warned the country’s growth was failing to keep pace with an expanding population. “Since 2023, the authorities’ steadfast policy implementation has restored ma…",
+   "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX: stocks end in red, KSE-100 loses over 350 points",
+   "url": "https://www.brecorder.com/news/40453881/psx-stocks-end-in-red-kse-100-loses-over-350-points",
+   "source": "Business Recorder",
+   "published": "2026-12-16T13:44:39+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Wednesday, with the benchmark KSE-100 Index closing in the red after surrendering its early gains amid selling pressure in the latter half of the session. The KSE-100 initially traded in positive territory, climbing to an intra-day high of 171,01…",
+   "image": "https://i.brecorder.com/large/2025/12/22094645abfa97a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Fed survey shows CFOs expect higher inflation in 2027",
+   "url": "https://www.brecorder.com/news/40453924/fed-survey-shows-cfos-expect-higher-inflation-in-2027",
+   "source": "Business Recorder",
+   "published": "2026-12-16T12:39:56+00:00",
+   "summary": "WASHINGTON: Company finance chiefs see higher inflation in 2027, a Federal Reserve survey showed on Wednesday, with accompanying research indicating firms may be poised to boost prices more frequently next year in response to ongoing cost pressures. The latest quarterly survey of around 450 chief financial officers rev…",
+   "image": "https://i.brecorder.com/large/2025/10/141957504261ad2.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India's rice, wheat stocks hit early December highs as purchases rise",
+   "url": "https://www.brecorder.com/news/40453923/indias-rice-wheat-stocks-hit-early-december-highs-as-purchases-rise",
+   "source": "Business Recorder",
+   "published": "2026-12-16T12:37:03+00:00",
+   "summary": "MUMBAI: Indian rice and wheat stocks surged to record highs for the start of December as government agencies stepped up purchases from farmers, official data showed on Wednesday. Rice inventories rose 15.1% from a year earlier, while wheat stocks jumped 45.4%, giving the government more room to boost rice exports and c…",
+   "image": "https://i.brecorder.com/large/2026/02/05014439a4c837e.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "OpenAI says it has solved another million-dollar math problem",
+   "url": "https://www.brecorder.com/news/40453922/openai-says-it-has-solved-another-million-dollar-math-problem",
+   "source": "Business Recorder",
+   "published": "2026-12-16T12:31:15+00:00",
+   "summary": "NEW YORK: OpenAI said Tuesday that one of its artificial intelligence (AI) models had proved the Beal conjecture, a major mathematical problem that comes with a $1 million prize, following two other such claims since September. The latest claim has not yet been verified by independent researchers, nor have the two othe…",
+   "image": "https://i.brecorder.com/large/2026/12/16173100adc861d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "IMF says Pakistan stable despite Middle East war but warns of population pressures",
+   "url": "https://tribune.com.pk/story/2645899/imf-says-pakistan-stable-despite-middle-east-war-but-warns-of-population-pressures",
+   "source": "The Express Tribune",
+   "published": "2026-12-16T12:17:58+00:00",
+   "summary": "IMF's mission chief for Pak notes growth is still 'too low' to raise living standards for a young, growing population",
+   "image": null,
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "SBP receives $1.2bn disbursement from IMF",
    "url": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
    "source": "Dawn",
-   "published": "2026-12-16T10:17:02+00:00",
-   "summary": "Pakistan has received special drawing rights (SDR) worth $1.2 billion from the International Monetary Fund (IMF) under the Extended Fund Facility (EFF) and the Resilience and Sustainability Facility (RSF) programmes, the central bank said on Wednesday. The SDR is an interest-bearing international reserve asset created …",
+   "published": "2026-12-16T10:59:32+00:00",
+   "summary": "Pakistan has received special drawing rights (SDR) worth $1.2 billion from the International Monetary Fund (IMF) under its Extended Fund Facility (EFF) and Resilience and Sustainability Facility (RSF) programmes, the central bank said on Wednesday. The SDR is an interest-bearing international reserve asset created by t…",
    "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
    "topics": [
     "Budget & spending",
@@ -199,12 +290,12 @@
    "domestic": false
   },
   {
-   "title": "Indian rupee set to hold near 92/$ on fading oil worries, edge over Asian peers",
-   "url": "https://www.brecorder.com/news/40453902/indian-rupee-set-to-hold-near-92-on-fading-oil-worries-edge-over-asian-peers",
-   "source": "Business Recorder",
-   "published": "2026-12-16T06:56:00+00:00",
-   "summary": "MUMBAI: The Indian rupee is poised to hold near 92 per dollar on Wednesday , with lower oil prices and a shift towards Indian assets amid the AI trade volatility spurring expectations that it will outperform its Asian peers. The Indian rupee is expected to open in 91.96 to 92.02 range, traders said, having settled at 9…",
-   "image": "https://i.brecorder.com/large/2026/12/0907421919b5eac.jpg",
+   "title": "PSX slips 352 points to close below 170,000 mark",
+   "url": "https://tribune.com.pk/story/2645883/psx-slips-352-points-to-close-below-170000-mark",
+   "source": "The Express Tribune",
+   "published": "2026-12-16T07:48:15+00:00",
+   "summary": "Lacklustre momentum drags KSE-100 Index down to 169,811 points",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -212,12 +303,12 @@
    "domestic": false
   },
   {
-   "title": "Pakistan’s Waves commences commercial production on new deep freezer line",
-   "url": "https://www.brecorder.com/news/40453901/pakistans-waves-commences-commercial-production-on-new-deep-freezer-line",
+   "title": "Indian rupee set to hold near 92/$ on fading oil worries, edge over Asian peers",
+   "url": "https://www.brecorder.com/news/40453902/indian-rupee-set-to-hold-near-92-on-fading-oil-worries-edge-over-asian-peers",
    "source": "Business Recorder",
-   "published": "2026-12-16T06:52:30+00:00",
-   "summary": "Waves Home Appliances Limited has commenced commercial production on a new automated deep freezer manufacturing line, a development the company expects to lower production costs, reduce material wastage and improve operating margins. The company disclosed the development in a notice to the Pakistan Stock Exchange (PSX)…",
-   "image": "https://i.brecorder.com/large/2026/06/15101627e9b2318.webp",
+   "published": "2026-12-16T06:56:00+00:00",
+   "summary": "MUMBAI: The Indian rupee is poised to hold near 92 per dollar on Wednesday , with lower oil prices and a shift towards Indian assets amid the AI trade volatility spurring expectations that it will outperform its Asian peers. The Indian rupee is expected to open in 91.96 to 92.02 range, traders said, having settled at 9…",
+   "image": "https://i.brecorder.com/large/2026/12/0907421919b5eac.jpg",
    "topics": [
     "Economy"
    ],
@@ -277,20 +368,6 @@
    "domestic": false
   },
   {
-   "title": "Pakistan sets fisheries export target at $650mn for FY27",
-   "url": "https://www.brecorder.com/news/40453890/pakistan-sets-fisheries-export-target-at-650mn-for-fy27",
-   "source": "Business Recorder",
-   "published": "2026-12-16T06:03:12+00:00",
-   "summary": "Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry said the marine fisheries export target for the current fiscal year (FY2026–27) had been set at $650 million. The minister was chairing a meeting to review measures for enhancing marine fisheries exports, attended by senior officials of the Ministry o…",
-   "image": "https://i.brecorder.com/large/2026/12/16110149f6237da.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Japan's November oil import price in yen hits record as Iran war drags on",
    "url": "https://www.brecorder.com/news/40453889/japans-november-oil-import-price-in-yen-hits-record-as-iran-war-drags-on",
    "source": "Business Recorder",
@@ -328,19 +405,6 @@
     "Economy"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "PSX: stocks trade in green, KSE-100 up 400 points",
-   "url": "https://www.brecorder.com/news/40453881/psx-stocks-trade-in-green-kse-100-up-400-points",
-   "source": "Business Recorder",
-   "published": "2026-12-16T04:57:29+00:00",
-   "summary": "Positive momentum was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 400 points during the opening minutes of trading on Wednesday. At 9:35am, the benchmark index hovered at 170,576.44, up 412.92 points or 0.24%. Buying interest was observed in key sectors, including automo…",
-   "image": "https://i.brecorder.com/large/2025/12/22094645abfa97a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -422,19 +486,6 @@
    "domestic": false
   },
   {
-   "title": "US stocks open mostly up, Oracle shares rise",
-   "url": "https://www.brecorder.com/news/40453744/us-stocks-open-mostly-up-oracle-shares-rise",
-   "source": "Business Recorder",
-   "published": "2026-12-15T15:45:57+00:00",
-   "summary": "NEW YORK: Wall Street stocks mostly rose in early trading Tuesday as markets digested the latest US inflation data while shares of Oracle jumped following its earnings report. Wholesale inflation, measured through the producer price index, slowed slightly in November, but still came in at 5.7 percent on an annual basis…",
-   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX holds 170k level in subdued session",
    "url": "https://tribune.com.pk/story/2645760/psx-holds-170k-level-in-subdued-session",
    "source": "The Express Tribune",
@@ -474,51 +525,12 @@
    "domestic": false
   },
   {
-   "title": "ACCA's non-profit status challenged",
-   "url": "https://tribune.com.pk/story/2645757/accas-non-profit-status-challenged",
-   "source": "The Express Tribune",
-   "published": "2026-12-15T15:35:40+00:00",
-   "summary": "NA notice seeks debate on non-profit status, commercial fees & remittances",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Finance minister stresses facilitation of financing for SMEs, supporting export-oriented enterprises",
    "url": "https://www.dawn.com/news/2051403/finance-minister-stresses-facilitation-of-financing-for-smes-supporting-export-oriented-enterprises",
    "source": "Dawn",
    "published": "2026-12-15T11:32:53+00:00",
    "summary": "Finance Minister Muhammad Aurangzeb on Tuesday stressed the need to leverage technology and data-driven credit assessment to facilitate financing opportunities for small and medium enterprises (SMEs) and support export-oriented enterprises. In a statement, the Ministry of Finance and Revenue said that the finance minis…",
    "image": "https://i.dawn.com/large/2026/12/15152739ed425b8.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold prices climb with US inflation data in focus",
-   "url": "https://www.brecorder.com/news/40453726/gold-prices-climb-with-us-inflation-data-in-focus",
-   "source": "Business Recorder",
-   "published": "2026-12-15T09:02:37+00:00",
-   "summary": "Gold prices drifted higher on Tuesday after falling nearly 2% in the previous session on expectations of further US interest rate hikes, while investors awaited an inflation report due later in the day for further direction. Spot gold was up 0.8% at $3,695.36 per ounce, as of 0627 GMT, after registering a session low o…",
-   "image": "https://i.brecorder.com/large/2026/12/1408162397e3662.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Australia, NZ dollars keep sliding, bonds outperform",
-   "url": "https://www.brecorder.com/news/40453713/australia-nz-dollars-keep-sliding-bonds-outperform",
-   "source": "Business Recorder",
-   "published": "2026-12-15T07:07:09+00:00",
-   "summary": "SYDNEY: The Australian and New Zealand dollars huddled at fresh lows on Tuesday as the latest round of jitters in AI stocks lifted the uber-liquid greenback, while also slugging prices for many commodities Australia exports. The Antipodeans’ highly rated bonds continue to benefit from the stress in equities, with Austr…",
-   "image": "https://i.brecorder.com/large/2026/07/231115114796996.webp",
    "topics": [
     "Economy"
    ],
@@ -604,6 +616,58 @@
    "domestic": false
   },
   {
+   "title": "IMF chief reveals Pakistan’s economic gains, flags challenges ahead",
+   "url": "https://arynews.tv/imf-chief-reveals-pakistans-economic-gains-flags-challenges-ahead",
+   "source": "ARY News",
+   "published": null,
+   "summary": "IMF chief reveals Pakistan’s economic gains, flags challenges ahead",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/05/IMF-seeks-higher-taxes-on-solar-panels.jpg.jpeg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan approves billions in TSGs for security, development and housing schemes",
+   "url": "https://arynews.tv/pakistan-approves-billions-in-tsgs-for-security-development-and-housing-schemes",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan approves billions in TSGs for security, development and housing schemes",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/ECC.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PKR holds near 276.21 against Dollar as UK Pound, Saudi Riyal and UAE Dirham Soften",
+   "url": "https://arynews.tv/dollar-sar-aed-and-other-currency-rates-today-in-pakistan",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PKR holds near 276.21 against Dollar as UK Pound, Saudi Riyal and UAE Dirham Soften",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/FotoJet-2026-10-24T174216.431.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan receives $1.2 billion from IMF",
+   "url": "https://arynews.tv/pakistan-receives-1-2-billion-from-imf",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan receives $1.2 billion from IMF",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-86.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Gold, silver lose value in Pakistan as US inflation concerns lift dollar in global market",
    "url": "https://arynews.tv/gold-silver-lose-value-in-pakistan-as-us-inflation-concerns-lift-dollar-in-global-market",
    "source": "ARY News",
@@ -662,71 +726,6 @@
    "published": null,
    "summary": "PSX: Stock ends lower as KSE-100 index slips over 39 points",
    "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan must boost exports to $100 billion to reduce debt, Says Ahsan Iqbal",
-   "url": "https://arynews.tv/pakistan-must-boost-exports-to-100-billion-to-reduce-debt-says-ahsan-iqbal",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan must boost exports to $100 billion to reduce debt, Says Ahsan Iqbal",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/Export.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: Stock closes lower as KSE-100 index declines over 200 points",
-   "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-declines-over-200-points",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PSX: Stock closes lower as KSE-100 index declines over 200 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold loses as international prices fall amid inflation fears",
-   "url": "https://arynews.tv/gold-loses-as-international-prices-fall-amid-inflation-fears",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Gold loses as international prices fall amid inflation fears",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/05/Gold-prices-fall-in-Pakistan-May-11.jpg.jpeg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan’s new auto policy faces fresh hurdle as IMF rejects EV tax proposals",
-   "url": "https://arynews.tv/pakistans-new-auto-policy-faces-fresh-hurdle-as-imf-rejects-ev-tax-proposals",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan’s new auto policy faces fresh hurdle as IMF rejects EV tax proposals",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/ev-car.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Gold prices rise in Pakistan as dollar weakens",
-   "url": "https://arynews.tv/gold-prices-rise-in-pakistan-as-dollar-weakens",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Gold prices rise in Pakistan as dollar weakens",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/05/Gold-prices-fall-in-Pakistan-May-11.jpg.jpeg",
    "topics": [
     "Economy"
    ],
