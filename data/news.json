@@ -1,22 +1,48 @@
 {
- "generated": "2026-12-17T07:47:21+00:00",
- "count": 58,
- "relevant_count": 25,
- "domestic_count": 17,
+ "generated": "2026-12-17T14:54:42+00:00",
+ "count": 51,
+ "relevant_count": 19,
+ "domestic_count": 13,
  "sources": {
-  "Dawn": "ok (18)",
+  "Dawn": "ok (16)",
   "Business Recorder": "ok (14)",
-  "The Express Tribune": "ok (8)",
-  "ARY News": "ok (10)"
+  "The Express Tribune": "ok (9)",
+  "ARY News": "ok (11)"
  },
  "stories": [
   {
-   "title": "Ningbo Green Light inks 5-year deal to run Pakistan Army's solar plants in Lahore",
-   "url": "https://www.brecorder.com/news/40454065/ningbo-green-light-inks-5-year-deal-to-run-pakistan-armys-solar-plants-in-lahore",
+   "title": "Rupee records gain against US dollar",
+   "url": "https://www.brecorder.com/news/40454089/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
-   "published": "2026-12-17T05:25:46+00:00",
-   "summary": "Ningbo Green Light Energy Limited (NGLEL) has signed a five-year contract with the Pakistan Army for the operation, maintenance and technical management of solar sites with an aggregate capacity of more than 5 MW at 12 locations in Lahore. The listed company, in a disclosure to the Pakistan Stock Exchange (PSX) on Thur…",
-   "image": "https://i.brecorder.com/large/2026/12/17102527130f53e.webp",
+   "published": "2026-12-17T12:54:44+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Thursday. At close, the local currency settled at 276.20, a gain of Re0.01 against the greenback. On Wednesday , the local unit closed at 276.21. Internationally, the US dollar hovered near a 21-month high on Thursday as i…",
+   "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "CMA CGM launches weekly Karachi-Europe shipping service",
+   "url": "https://www.brecorder.com/news/40454090/cma-cgm-launches-weekly-karachi-europe-shipping-service",
+   "source": "Business Recorder",
+   "published": "2026-12-17T11:50:27+00:00",
+   "summary": "French shipping giant CMA CGM will launch a new weekly service linking Karachi Port to major Northern European and Mediterranean markets, Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry said on Thursday, in a move expected to boost exports and cut transit times. In a statement, Chaudhry said the in…",
+   "image": "https://i.brecorder.com/large/2026/12/171649141a2612d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan's Pioneer Cement doubles down on solar with 30 MW addition",
+   "url": "https://www.brecorder.com/news/40454085/pakistans-pioneer-cement-doubles-down-on-solar-with-30-mw-addition",
+   "source": "Business Recorder",
+   "published": "2026-12-17T09:31:17+00:00",
+   "summary": "Pioneer Cement has signed a contract with Zero Carbon to install an additional 30 MW of solar capacity at its Chenki plant in Khushab, Punjab, raising total solar capacity there to 61 MW. The listed cement maker disclosed in a notice to the Pakistan Stock Exchange (PSX) on Thursday. “The 30 MW project represents a 20 M…",
+   "image": "https://i.brecorder.com/large/2026/12/17143051b1dd39a.webp",
    "topics": [
     "Energy & power",
     "Economy"
@@ -52,51 +78,12 @@
    "domestic": true
   },
   {
-   "title": "WASA, AFD discuss Babu Sabu wastewater plant project",
-   "url": "https://www.brecorder.com/news/40454051/wasa-afd-discuss-babu-sabu-wastewater-plant-project",
-   "source": "Business Recorder",
-   "published": "2026-12-17T02:02:51+00:00",
-   "summary": "LAHORE: The Water and Sanitation Agency (WASA) Lahore and the French Development Agency (AFD) met on Wednesday to streamline procurement stages, project scope, and inter-agency coordination for the timely execution of the Babu Sabu Wastewater Treatment Plant. A delegation of the AFD visited the WASA Lahore head office …",
-   "image": "https://i.brecorder.com/large/2026/01/14074949246619b.webp",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "FBR to expand digital monitoring",
    "url": "https://www.dawn.com/news/2051818/fbr-to-expand-digital-monitoring",
    "source": "Dawn",
    "published": "2026-12-17T01:56:53+00:00",
    "summary": "ISLAMABAD: Federal Board of Revenue (FBR) Chairman Rashid Mahmood Langrial said the government intends to extend the digital production monitoring system (DPMS) across all industries to eliminate tax officials’ discretionary powers, prevent manipulation of production figures, and ensure a level playing field for busine…",
    "image": "https://i.dawn.com/large/2025/06/12110733e3fbaea.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "PRA establishes Special Tax Recovery Cell",
-   "url": "https://www.brecorder.com/news/40454047/pra-establishes-special-tax-recovery-cell",
-   "source": "Business Recorder",
-   "published": "2026-12-17T01:56:30+00:00",
-   "summary": "LAHORE: The Punjab Revenue Authority (PRA) has established a Special Tax Recovery Cell to strengthen its tax collection system and take effective action against persistent defaulters. The decisions were taken at a departmental meeting chaired by PRA Chairman Moazzam Iqbal Sipra to review the authority’s affairs. The ne…",
-   "image": "https://i.brecorder.com/large/2026/04/14015549860b3ab.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "FBR brings 80pc beverage sector under monitoring system",
-   "url": "https://www.brecorder.com/news/40453947/fbr-brings-80pc-beverage-sector-under-monitoring-system",
-   "source": "Business Recorder",
-   "published": "2026-12-17T00:21:08+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has brought around 80 percent of the beverage sector’s production under its monitoring system and plans to cover the remaining 20 percent to curb production underreporting and tax evasion. FBR Chairman Rashid Mahmood Langrial revealed this at a press briefing, saying that t…",
-   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
    "topics": [
     "Budget & spending"
    ],
@@ -114,19 +101,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40453916/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-16T16:07:33+00:00",
-   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Wednesday. At close, the local currency settled at 276.21, a gain of Re0.01 against the greenback. Interbank closing #ExchangeRate for today https://t.co/tcxpBJgaGO #sbpexchangerate pic.twitter.com/xxb6i4DA3Y — SBP (@State…",
-   "image": "https://i.brecorder.com/large/2026/12/16074805966eb0f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": true
   },
   {
@@ -197,33 +171,6 @@
    "domestic": true
   },
   {
-   "title": "Senate body leans against fixed export dates for kinnow, mango",
-   "url": "https://www.dawn.com/news/2051347/senate-body-leans-against-fixed-export-dates-for-kinnow-mango",
-   "source": "Dawn",
-   "published": "2026-12-15T04:10:29+00:00",
-   "summary": "ISLAMABAD: The Sen­ate Standing Committee on Commerce has directed the Ministry of Commerce to review its policy of setting mandatory start dates for kinnow and mango exports, questioning why the restrictions should not be abolished in favour of an open, demand-driven regime. During a meeting at Parliament House chaire…",
-   "image": "https://i.dawn.com/large/2021/12/61ad90ee2ab79.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "IMF tranche fails to lift sentiments on PSX",
-   "url": "https://www.dawn.com/news/2051342/imf-tranche-fails-to-lift-sentiments-on-psx",
-   "source": "Dawn",
-   "published": "2026-12-15T02:19:00+00:00",
-   "summary": "KARACHI: The Paki­stan Stock Exchange (PSX) remained depre­ssed on Monday, extending its weekend losses. Approval of the $1.2 billion tranche by the IMF’s executive board failed to lift market sentiment, as investors stayed cautious ahead of the monetary policy statement, expecting the State Bank of Pakistan to keep ra…",
-   "image": "https://i.dawn.com/large/2026/12/150755313ab5eef.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "State Bank keeps policy rate unchanged at 12% amid inflation concerns",
    "url": "https://arynews.tv/state-bank-keeps-policy-rate-unchanged-at-12-amid-inflation-concerns",
    "source": "ARY News",
@@ -237,37 +184,11 @@
    "domestic": true
   },
   {
-   "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
-   "url": "https://www.brecorder.com/news/40454069/spacex-says-musk-can-gift-shares-to-children-after-lock-up-waiver",
+   "title": "PSX: selling continues at bourse, KSE-100 loses over 900 points",
+   "url": "https://www.brecorder.com/news/40454061/psx-selling-continues-at-bourse-kse-100-loses-over-900-points",
    "source": "Business Recorder",
-   "published": "2026-12-17T07:37:25+00:00",
-   "summary": "SpaceX said on Wednesday that CEO Elon Musk received a lockup waiver, allowing him to give one company share from his stake to each eligible child with a Trump Account, a new tax-advantaged investment account for children. Musk’s SpaceX shares are subject to a lockup until mid-2027, but underwriter Goldman Sachs has wa…",
-   "image": "https://i.brecorder.com/large/2026/12/10124423f9adcba.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Govt plans digital traceability system to boost Chaunsa mango exports",
-   "url": "https://www.brecorder.com/news/40454066/govt-plans-digital-traceability-system-to-boost-chaunsa-mango-exports",
-   "source": "Business Recorder",
-   "published": "2026-12-17T06:05:06+00:00",
-   "summary": "The government plans to introduce an Internet of Things (IoT)-based monitoring and QR-code verification system for Chaunsa mangoes, aiming to improve product traceability, strengthen international buyers’ confidence and expand access to premium export markets, the Ministry of Commerce said on Thursday. Coordinator to t…",
-   "image": "https://i.brecorder.com/large/2026/12/171104024ed94b7.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: selling at bourse, KSE-100 sheds over 1,300 points",
-   "url": "https://www.brecorder.com/news/40454061/psx-selling-at-bourse-kse-100-sheds-over-1300-points",
-   "source": "Business Recorder",
-   "published": "2026-12-17T05:55:29+00:00",
-   "summary": "Selling pressure was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding over 1,300 points during the trading session on Thursday. At 10:50am, the benchmark index hovered at 168,488.84, down 1,322.34 points or 0.78%. Selling was observed in key sectors, including automobile assemble…",
+   "published": "2026-12-17T13:41:41+00:00",
+   "summary": "Selling pressure continued at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index closing with a loss of over 900 points on Thursday. The index witnessed considerable volatility during the session, touching an intra-day high of 169,976.12 and a low of 167,656.83. Selling pressure weighed on the market d…",
    "image": "https://i.brecorder.com/large/2026/12/171012124fa842a.webp",
    "topics": [
     "Economy"
@@ -276,12 +197,64 @@
    "domestic": false
   },
   {
-   "title": "Drones attack three tankers near UAE's Fujairah port",
-   "url": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port",
+   "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+   "url": "https://www.dawn.com/news/2051882/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february",
+   "source": "Dawn",
+   "published": "2026-12-17T12:30:07+00:00",
+   "summary": "The Bank of England (BoE) on Thursday unexpectedly kept interest rates unchanged, wrong-footing many investors who had bet on a hike, but it said an increase might come at its next meeting in February if inflation pressures build. The Monetary Policy Committee voted 5-4 ​to maintain the Bank Rate at 4.0 per cent, with …",
+   "image": "https://i.dawn.com/large/2026/12/171726122a2bed5.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Most Gulf markets gain as investors weigh Fed signals, maritime risks",
+   "url": "https://www.brecorder.com/news/40454082/most-gulf-markets-gain-as-investors-weigh-fed-signals-maritime-risks",
    "source": "Business Recorder",
-   "published": "2026-12-17T05:08:21+00:00",
-   "summary": "SINGAPORE: Drones struck three tankers on Wednesday near Fujairah in the United Arab Emirates, one of two key ship-to-ship transfer sites for Gulf oil exports, according to reports from maritime intelligence firm Marisks. Drone attacks on oil tankers were also reported near Iraq’s Basra port on Wednesday, heightening r…",
-   "image": "https://i.brecorder.com/large/2026/08/21183416e874648.webp",
+   "published": "2026-12-17T09:05:09+00:00",
+   "summary": "Most major Gulf stock markets advanced in early trade on Thursday, as investors digested comments from Federal Reserve officials for signals on the outlook for US interest rates, while rising maritime risks and renewed Saudi-Houthi hostilities kept geopolitical concerns in focus. Saudi Arabia’s benchmark index advanced…",
+   "image": "https://i.brecorder.com/large/2026/02/17144808237803d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "European shares rebound on tech boost ahead of ECB decision",
+   "url": "https://www.brecorder.com/news/40454078/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision",
+   "source": "Business Recorder",
+   "published": "2026-12-17T08:19:19+00:00",
+   "summary": "European shares bounced back from three-week lows on Thursday, lifted by tech stocks following an overnight Wall Street rally, while investors awaited the European Central Bank’s policy announcement for interest rate outlook. The focus will be on the ECB’s messaging later in the day, following a softer euro zone busine…",
+   "image": "https://i.brecorder.com/large/2026/06/091242209036178.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee slips as corporate dollar bids rise alongside oil, dollar",
+   "url": "https://www.brecorder.com/news/40454075/indian-rupee-slips-as-corporate-dollar-bids-rise-alongside-oil-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-17T08:01:31+00:00",
+   "summary": "MUMBAI: The Indian rupee was modestly weaker on Thursday, pressured by a pickup in corporate dollar demand, a broadly stronger US dollar and higher oil prices, which dented the positive sentiment surrounding the South Asian unit. The dollar hovered near a 21-month high as investors wagered the Federal Reserve will keep…",
+   "image": "https://i.brecorder.com/large/2026/12/0907421919b5eac.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Asian stocks rally as AI trades roar back, central banks loom",
+   "url": "https://www.brecorder.com/news/40454073/asian-stocks-rally-as-ai-trades-roar-back-central-banks-loom",
+   "source": "Business Recorder",
+   "published": "2026-12-17T07:55:09+00:00",
+   "summary": "SINGAPORE: Stocks rose in Asian trade on Thursday as gains in technology shares lifted regional benchmarks for a second day, with traders looking past growth worries as they counted down to several expected interest rate increases from major central banks. MSCI’s broadest index of Asia-Pacific shares outside Japan was …",
+   "image": "https://i.brecorder.com/large/2024/12/26080929b8877c5.jpg",
    "topics": [
     "Economy"
    ],
@@ -315,12 +288,12 @@
    "domestic": false
   },
   {
-   "title": "FCCI seeks reduction in policy rate",
-   "url": "https://www.brecorder.com/news/40454044/fcci-seeks-reduction-in-policy-rate",
-   "source": "Business Recorder",
-   "published": "2026-12-17T01:50:08+00:00",
-   "summary": "FAISALABAD: Faisalabad Chamber of Commerce and Industry (FCCI) President Arif Ehsan Malik has termed the decision to maintain the monetary policy rate disappointing in view of the prevailing global, regional and domestic situation. He said that a significant reduction in the policy rate was imperative to boost industri…",
-   "image": "https://i.brecorder.com/large/2023/08/64d555be8c28e.jpg",
+   "title": "KSE-100 index drops over 1,400 points amid continued selling pressure",
+   "url": "https://tribune.com.pk/story/2646015/kse-100-index-drops-over-1400-points-amid-continued-selling-pressure",
+   "source": "The Express Tribune",
+   "published": "2026-12-17T03:44:47+00:00",
+   "summary": "No major positive triggers emerge by early afternoon to reverse the downward trend",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -474,71 +447,6 @@
    "domestic": false
   },
   {
-   "title": "South Korea shares edge up after losses on Fed tightening prospects",
-   "url": "https://www.brecorder.com/news/40453894/south-korea-shares-edge-up-after-losses-on-fed-tightening-prospects",
-   "source": "Business Recorder",
-   "published": "2026-12-16T06:23:05+00:00",
-   "summary": "SEOUL: Round-up of South Korean financial markets: South Korea’s KOSPI index shook off early pressure to gain 0.8% by midday on Wednesday, rebounding from a dip triggered by US rate-hike jitters and worries over the surging cost of building out AI infrastructure. The won weakened, while the benchmark bond yield fell. T…",
-   "image": "https://i.brecorder.com/large/2024/09/2410065632f72c3.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "China's yuan hits more than 2-month low as softer macro data weighs",
-   "url": "https://www.brecorder.com/news/40453893/chinas-yuan-hits-more-than-2-month-low-as-softer-macro-data-weighs",
-   "source": "Business Recorder",
-   "published": "2026-12-16T06:16:01+00:00",
-   "summary": "HONG KONG: China’s yuan extended its weakness on Wednesday, dipping to a more than two-month low against the US dollar, as disappointing November macro data clouds the currency’s near-term outlook. The yuan touched a low of 6.7110 per dollar in early trading, its weakest point since September 28, before changing hands …",
-   "image": "https://i.brecorder.com/large/2026/03/050846573115d11.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "India's Infosys tightens return-to-office mandate, raises minimum hours, memo shows",
-   "url": "https://www.brecorder.com/news/40453892/indias-infosys-tightens-return-to-office-mandate-raises-minimum-hours-memo-shows",
-   "source": "Business Recorder",
-   "published": "2026-12-16T06:13:38+00:00",
-   "summary": "Infosys, India’s second-largest software exporter by revenue, told employees they would need to spend a minimum of six hours a day in its offices to count towards attendance, up from 3.5 hours earlier, joining other companies tightening their return-to-office mandates. The new rule takes effect on January 1, 2027, and …",
-   "image": "https://i.brecorder.com/large/2026/04/23191045088c0c6.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Japan's November oil import price in yen hits record as Iran war drags on",
-   "url": "https://www.brecorder.com/news/40453889/japans-november-oil-import-price-in-yen-hits-record-as-iran-war-drags-on",
-   "source": "Business Recorder",
-   "published": "2026-12-16T05:59:45+00:00",
-   "summary": "TOKYO: Japan’s crude oil import price hit a record high in yen terms in November, Ministry of Finance data showed on Wednesday, as supply disruptions stemming from the war in the Middle East drove up energy prices, while a weaker yen added to import costs. The customs-cleared import price rose 82.1% from a year earlier…",
-   "image": "https://i.brecorder.com/large/2026/03/05012527c9c8c92.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Copper rallies as stock markets rebound",
-   "url": "https://www.brecorder.com/news/40453887/copper-rallies-as-stock-markets-rebound",
-   "source": "Business Recorder",
-   "published": "2026-12-16T05:53:05+00:00",
-   "summary": "SINGAPORE: Copper rallied on Wednesday , as a rebound in Asian stock markets propelled the industrial metals complex higher after a bleak start to the week. Benchmark three-month copper on the London Metal Exchange was up 1.18% at $11,738 a metric ton by 0346 GMT. The most-traded copper contract on the Shanghai Futures…",
-   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "FBR directs tyre manufacturers to install cameras at 3 points on production lines",
    "url": "https://www.dawn.com/news/2051599/fbr-directs-tyre-manufacturers-to-install-cameras-at-3-points-on-production-lines",
    "source": "Dawn",
@@ -617,19 +525,6 @@
    "domestic": false
   },
   {
-   "title": "Local businesses reject high interest rate, warn industry cannot survive high debt-servicing burden",
-   "url": "https://www.dawn.com/news/2051370/local-businesses-reject-high-interest-rate-warn-industry-cannot-survive-high-debt-servicing-burden",
-   "source": "Dawn",
-   "published": "2026-12-15T03:13:36+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/01/19164932056c4b5.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Coal terminal ‘failures’ threaten electricity generation: Jamshoro Power Company Ltd",
    "url": "https://www.dawn.com/news/2051368/coal-terminal-failures-threaten-electricity-generation-jamshoro-power-company-ltd",
    "source": "Dawn",
@@ -649,6 +544,19 @@
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock closes lower as KSE-100 index declines over 900 points",
+   "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-declines-over-900-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock closes lower as KSE-100 index declines over 900 points",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks.jpg",
    "topics": [
     "Economy"
    ],
