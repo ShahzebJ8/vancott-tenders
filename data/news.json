@@ -1,15 +1,95 @@
 {
- "generated": "2026-12-17T01:35:04+00:00",
- "count": 52,
- "relevant_count": 22,
- "domestic_count": 12,
+ "generated": "2026-12-17T07:47:21+00:00",
+ "count": 58,
+ "relevant_count": 25,
+ "domestic_count": 17,
  "sources": {
-  "Dawn": "ok (17)",
-  "Business Recorder": "ok (15)",
-  "The Express Tribune": "ok (9)",
+  "Dawn": "ok (18)",
+  "Business Recorder": "ok (14)",
+  "The Express Tribune": "ok (8)",
   "ARY News": "ok (10)"
  },
  "stories": [
+  {
+   "title": "Ningbo Green Light inks 5-year deal to run Pakistan Army's solar plants in Lahore",
+   "url": "https://www.brecorder.com/news/40454065/ningbo-green-light-inks-5-year-deal-to-run-pakistan-armys-solar-plants-in-lahore",
+   "source": "Business Recorder",
+   "published": "2026-12-17T05:25:46+00:00",
+   "summary": "Ningbo Green Light Energy Limited (NGLEL) has signed a five-year contract with the Pakistan Army for the operation, maintenance and technical management of solar sites with an aggregate capacity of more than 5 MW at 12 locations in Lahore. The listed company, in a disclosure to the Pakistan Stock Exchange (PSX) on Thur…",
+   "image": "https://i.brecorder.com/large/2026/12/17102527130f53e.webp",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Certification being made easy to boost exports: PM Shehbaz",
+   "url": "https://www.dawn.com/news/2051824/certification-being-made-easy-to-boost-exports-pm-shehbaz",
+   "source": "Dawn",
+   "published": "2026-12-17T02:50:02+00:00",
+   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Wednesday said the government was working to simplify certification procedures to facilitate access for Pakistani products to international markets and address difficulties faced by exporters. He directed the relevant government departments to remove obstacles faced by export…",
+   "image": "https://i.dawn.com/large/2026/12/1707475480b009d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "IMF says no talks with govt on new provinces",
+   "url": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces",
+   "source": "Dawn",
+   "published": "2026-12-17T02:42:48+00:00",
+   "summary": "• Fund’s mission chief says Pakistan’s automobile policy under discussion to avoid costly fiscal incentives • Tax reforms, energy subsidies and private-sector growth remain key priorities • IMF warns growth outlook remains weak despite programme progress • SBP receives $1.2bn tranche, taking reserves to $23bn ISLAMABAD…",
+   "image": "https://i.dawn.com/large/2026/02/20145948aca1e3d.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "WASA, AFD discuss Babu Sabu wastewater plant project",
+   "url": "https://www.brecorder.com/news/40454051/wasa-afd-discuss-babu-sabu-wastewater-plant-project",
+   "source": "Business Recorder",
+   "published": "2026-12-17T02:02:51+00:00",
+   "summary": "LAHORE: The Water and Sanitation Agency (WASA) Lahore and the French Development Agency (AFD) met on Wednesday to streamline procurement stages, project scope, and inter-agency coordination for the timely execution of the Babu Sabu Wastewater Treatment Plant. A delegation of the AFD visited the WASA Lahore head office …",
+   "image": "https://i.brecorder.com/large/2026/01/14074949246619b.webp",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "FBR to expand digital monitoring",
+   "url": "https://www.dawn.com/news/2051818/fbr-to-expand-digital-monitoring",
+   "source": "Dawn",
+   "published": "2026-12-17T01:56:53+00:00",
+   "summary": "ISLAMABAD: Federal Board of Revenue (FBR) Chairman Rashid Mahmood Langrial said the government intends to extend the digital production monitoring system (DPMS) across all industries to eliminate tax officials’ discretionary powers, prevent manipulation of production figures, and ensure a level playing field for busine…",
+   "image": "https://i.dawn.com/large/2025/06/12110733e3fbaea.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PRA establishes Special Tax Recovery Cell",
+   "url": "https://www.brecorder.com/news/40454047/pra-establishes-special-tax-recovery-cell",
+   "source": "Business Recorder",
+   "published": "2026-12-17T01:56:30+00:00",
+   "summary": "LAHORE: The Punjab Revenue Authority (PRA) has established a Special Tax Recovery Cell to strengthen its tax collection system and take effective action against persistent defaulters. The decisions were taken at a departmental meeting chaired by PRA Chairman Moazzam Iqbal Sipra to review the authority’s affairs. The ne…",
+   "image": "https://i.brecorder.com/large/2026/04/14015549860b3ab.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "FBR brings 80pc beverage sector under monitoring system",
    "url": "https://www.brecorder.com/news/40453947/fbr-brings-80pc-beverage-sector-under-monitoring-system",
@@ -144,19 +224,6 @@
    "domestic": true
   },
   {
-   "title": "State Bank of Pakistan keeps policy rate unchanged at 12pc",
-   "url": "https://www.dawn.com/news/2051174/state-bank-of-pakistan-keeps-policy-rate-unchanged-at-12pc",
-   "source": "Dawn",
-   "published": "2026-12-14T12:16:33+00:00",
-   "summary": "The State Bank of Pakistan (SBP) on Monday kept the policy rate unchanged at 12 per cent. In its last monetary policy announcement, the central bank raised the policy rate by 50 basis points to 12pc. In its statement, the committee noted that global oil prices had declined since its previous meeting but remained elevat…",
-   "image": "https://i.dawn.com/large/2024/04/301728308dcd508.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "State Bank keeps policy rate unchanged at 12% amid inflation concerns",
    "url": "https://arynews.tv/state-bank-keeps-policy-rate-unchanged-at-12-amid-inflation-concerns",
    "source": "ARY News",
@@ -168,6 +235,97 @@
    ],
    "relevant": false,
    "domestic": true
+  },
+  {
+   "title": "SpaceX says Musk can gift shares to children after lock-up waiver",
+   "url": "https://www.brecorder.com/news/40454069/spacex-says-musk-can-gift-shares-to-children-after-lock-up-waiver",
+   "source": "Business Recorder",
+   "published": "2026-12-17T07:37:25+00:00",
+   "summary": "SpaceX said on Wednesday that CEO Elon Musk received a lockup waiver, allowing him to give one company share from his stake to each eligible child with a Trump Account, a new tax-advantaged investment account for children. Musk’s SpaceX shares are subject to a lockup until mid-2027, but underwriter Goldman Sachs has wa…",
+   "image": "https://i.brecorder.com/large/2026/12/10124423f9adcba.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Govt plans digital traceability system to boost Chaunsa mango exports",
+   "url": "https://www.brecorder.com/news/40454066/govt-plans-digital-traceability-system-to-boost-chaunsa-mango-exports",
+   "source": "Business Recorder",
+   "published": "2026-12-17T06:05:06+00:00",
+   "summary": "The government plans to introduce an Internet of Things (IoT)-based monitoring and QR-code verification system for Chaunsa mangoes, aiming to improve product traceability, strengthen international buyers’ confidence and expand access to premium export markets, the Ministry of Commerce said on Thursday. Coordinator to t…",
+   "image": "https://i.brecorder.com/large/2026/12/171104024ed94b7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: selling at bourse, KSE-100 sheds over 1,300 points",
+   "url": "https://www.brecorder.com/news/40454061/psx-selling-at-bourse-kse-100-sheds-over-1300-points",
+   "source": "Business Recorder",
+   "published": "2026-12-17T05:55:29+00:00",
+   "summary": "Selling pressure was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding over 1,300 points during the trading session on Thursday. At 10:50am, the benchmark index hovered at 168,488.84, down 1,322.34 points or 0.78%. Selling was observed in key sectors, including automobile assemble…",
+   "image": "https://i.brecorder.com/large/2026/12/171012124fa842a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Drones attack three tankers near UAE's Fujairah port",
+   "url": "https://www.brecorder.com/news/40454060/drones-attack-three-tankers-near-uaes-fujairah-port",
+   "source": "Business Recorder",
+   "published": "2026-12-17T05:08:21+00:00",
+   "summary": "SINGAPORE: Drones struck three tankers on Wednesday near Fujairah in the United Arab Emirates, one of two key ship-to-ship transfer sites for Gulf oil exports, according to reports from maritime intelligence firm Marisks. Drone attacks on oil tankers were also reported near Iraq’s Basra port on Wednesday, heightening r…",
+   "image": "https://i.brecorder.com/large/2026/08/21183416e874648.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Copper hits 20-day high as equities rally",
+   "url": "https://www.brecorder.com/news/40454056/copper-hits-20-day-high-as-equities-rally",
+   "source": "Business Recorder",
+   "published": "2026-12-17T04:44:58+00:00",
+   "summary": "SINGAPORE: Copper rallied with the rest of the industrial metals complex on Thursday, hitting a three-week high as Asian stock markets bounced. Benchmark three-month copper on the London Metal Exchange rose 2.14% to $11,886.5 a metric ton by 0247 GMT, after earlier touching $11,912.5 a ton, its highest since November 2…",
+   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Dollar holds near 21-month high as focus turns to ECB, BoE meetings",
+   "url": "https://www.brecorder.com/news/40454054/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings",
+   "source": "Business Recorder",
+   "published": "2026-12-17T04:37:23+00:00",
+   "summary": "SHANGHAI/SINGAPORE: The dollar hovered near a 21-month high on Thursday as investors wagered the Federal Reserve will keep tightening policy into next year, while the euro and the pound languished near multi-month lows ahead of their central banks’ policy decisions. The yen tumbled to a nearly five-month low against th…",
+   "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "FCCI seeks reduction in policy rate",
+   "url": "https://www.brecorder.com/news/40454044/fcci-seeks-reduction-in-policy-rate",
+   "source": "Business Recorder",
+   "published": "2026-12-17T01:50:08+00:00",
+   "summary": "FAISALABAD: Faisalabad Chamber of Commerce and Industry (FCCI) President Arif Ehsan Malik has termed the decision to maintain the monetary policy rate disappointing in view of the prevailing global, regional and domestic situation. He said that a significant reduction in the policy rate was imperative to boost industri…",
+   "image": "https://i.brecorder.com/large/2023/08/64d555be8c28e.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures",
@@ -183,16 +341,70 @@
    "domestic": false
   },
   {
-   "title": "PSX: stocks end in red, KSE-100 loses over 350 points",
-   "url": "https://www.brecorder.com/news/40453881/psx-stocks-end-in-red-kse-100-loses-over-350-points",
-   "source": "Business Recorder",
-   "published": "2026-12-16T13:44:39+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Wednesday, with the benchmark KSE-100 Index closing in the red after surrendering its early gains amid selling pressure in the latter half of the session. The KSE-100 initially traded in positive territory, climbing to an intra-day high of 171,01…",
-   "image": "https://i.brecorder.com/large/2025/12/22094645abfa97a.webp",
+   "title": "ECC approves Rs93b extra grants",
+   "url": "https://tribune.com.pk/story/2645925/ecc-approves-rs93b-extra-grants",
+   "source": "The Express Tribune",
+   "published": "2026-12-16T16:00:20+00:00",
+   "summary": "Rs71b for PM's housing scheme; IMF condition on contingency pool undermined",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Rupee holds firm as $1.2b lands in SBP",
+   "url": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
+   "source": "The Express Tribune",
+   "published": "2026-12-16T16:00:20+00:00",
+   "summary": "Gold falls Rs2,500 per tola; 10-gram price down Rs2,143",
+   "image": null,
    "topics": [
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Textile exporters demand zero-rating restoration",
+   "url": "https://tribune.com.pk/story/2645923/textile-exporters-demand-zero-rating-restoration",
+   "source": "The Express Tribune",
+   "published": "2026-12-16T16:00:20+00:00",
+   "summary": "Lower duty drawback rates compound problems for industry",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX reverses course, slips below 170,000",
+   "url": "https://tribune.com.pk/story/2645928/psx-reverses-course-slips-below-170000",
+   "source": "The Express Tribune",
+   "published": "2026-12-16T16:00:20+00:00",
+   "summary": "KSE-100 sheds 352 points over profit-taking in tech, energy names",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "'Tax dispute threatens NEV localisation'",
+   "url": "https://tribune.com.pk/story/2645929/tax-dispute-threatens-nev-localisation",
+   "source": "The Express Tribune",
+   "published": "2026-12-16T16:00:20+00:00",
+   "summary": "PAAPAM warns easy EV import could undercut 300,000 direct jobs",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
@@ -206,19 +418,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "IMF says Pakistan stable despite Middle East war but warns of population pressures",
-   "url": "https://tribune.com.pk/story/2645899/imf-says-pakistan-stable-despite-middle-east-war-but-warns-of-population-pressures",
-   "source": "The Express Tribune",
-   "published": "2026-12-16T12:17:58+00:00",
-   "summary": "IMF's mission chief for Pak notes growth is still 'too low' to raise living standards for a young, growing population",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -242,19 +441,6 @@
    "published": "2026-12-16T09:32:05+00:00",
    "summary": "European shares opened lower on ‌Wednesday , weighed down by defence stocks ahead of key business activity data and the European Central Bank’s policy meeting, while ​chipmaker STMicroelectronics surged on striking a multibillion-dollar deal ​with Amazon. The ECB is widely expected to hike ⁠interest rates by 25 basis p…",
    "image": "https://i.brecorder.com/large/2026/12/161430240b27d75.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX slips 352 points to close below 170,000 mark",
-   "url": "https://tribune.com.pk/story/2645883/psx-slips-352-points-to-close-below-170000-mark",
-   "source": "The Express Tribune",
-   "published": "2026-12-16T07:48:15+00:00",
-   "summary": "Lacklustre momentum drags KSE-100 Index down to 169,811 points",
-   "image": null,
    "topics": [
     "Economy"
    ],
@@ -353,20 +539,6 @@
    "domestic": false
   },
   {
-   "title": "SBP receives $1.2 billion from IMF under EFF, RSF programmes",
-   "url": "https://tribune.com.pk/story/2645861/sbp-receives-12-billion-from-imf-under-eff-rsf-programmes",
-   "source": "The Express Tribune",
-   "published": "2026-12-16T05:29:49+00:00",
-   "summary": "Board also approved the disbursement of the third tranche of SDR 153.8 million under the RSF",
-   "image": null,
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "FBR directs tyre manufacturers to install cameras at 3 points on production lines",
    "url": "https://www.dawn.com/news/2051599/fbr-directs-tyre-manufacturers-to-install-cameras-at-3-points-on-production-lines",
    "source": "Dawn",
@@ -390,45 +562,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Asian stocks fall sharply as worries over AI trade, US rate hikes swirl",
-   "url": "https://www.brecorder.com/news/40453875/asian-stocks-fall-sharply-as-worries-over-ai-trade-us-rate-hikes-swirl",
-   "source": "Business Recorder",
-   "published": "2026-12-16T02:53:10+00:00",
-   "summary": "SINGAPORE: Asian stocks slid sharply on Wednesday , while the US dollar marched higher as worries about the durability of the AI trade mounted and US data suggested interest rates are likely to stay higher for longer. MSCI’s broadest index of Asia-Pacific shares fell 1.9% to its lowest since ​April. Japan’s Nikkei and …",
-   "image": "https://i.brecorder.com/large/2024/12/26080929b8877c5.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Dollar holds ground as traders brace for more rate rises",
-   "url": "https://www.brecorder.com/news/40453874/dollar-holds-ground-as-traders-brace-for-more-rate-rises",
-   "source": "Business Recorder",
-   "published": "2026-12-16T02:50:26+00:00",
-   "summary": "SINGAPORE: The dollar held ​steady at a 21-month high in early Asian trade on Wednesday , as softer producer prices failed to ‌dent expectations of a Federal Reserve rate increase next month, while traders awaited expected policy tightening by other major central banks later this week. The dollar index , which measures…",
-   "image": "https://i.brecorder.com/large/2026/12/16074805966eb0f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold slips on Fed rate-hike bets",
-   "url": "https://www.brecorder.com/news/40453872/gold-slips-on-fed-rate-hike-bets",
-   "source": "Business Recorder",
-   "published": "2026-12-16T02:43:06+00:00",
-   "summary": "Gold ​prices slipped on Wednesday as expectations of further interest rate hikes ‌by the US Federal Reserve weighed on the appeal of non-yielding bullion. Spot gold fell 0.5% to $3,686.46 per ounce by 0130 GMT. US gold futures slipped 0.8% to $3,708.20. The dollar held steady near a ​21-month high, making greenback-pri…",
-   "image": "https://i.brecorder.com/large/2026/12/16074154ca5ce0a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -463,19 +596,6 @@
    "source": "The Express Tribune",
    "published": "2026-12-15T15:35:41+00:00",
    "summary": "Reaches Rs392,736/tola ahead of holiday lull; rupee inches up",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "India pledges $500b for lower US tariffs",
-   "url": "https://tribune.com.pk/story/2645761/india-pledges-500b-for-lower-us-tariffs",
-   "source": "The Express Tribune",
-   "published": "2026-12-15T15:35:41+00:00",
-   "summary": "Interim deal offers preferential access for textiles, other exports",
    "image": null,
    "topics": [
     "Economy"
@@ -520,45 +640,6 @@
     "Energy & power"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold falls Rs4,600/tola as dollar strengthens",
-   "url": "https://tribune.com.pk/story/2645593/gold-falls-rs4600tola-as-dollar-strengthens",
-   "source": "The Express Tribune",
-   "published": "2026-12-14T15:40:25+00:00",
-   "summary": "Internationally, greenback hits 21-month high; rupee improves",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Despite positive cues, PSX sheds 205 points",
-   "url": "https://tribune.com.pk/story/2645594/despite-positive-cues-psx-sheds-205-points",
-   "source": "The Express Tribune",
-   "published": "2026-12-14T15:40:25+00:00",
-   "summary": "Rate hold, IMF tranche, softer oil prices fail to revive buying interest",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Wapda eyes another $500m bond for strategic Diamer-Bhasha dam amid water shortage",
-   "url": "https://www.dawn.com/news/2051129/wapda-eyes-another-500m-bond-for-strategic-diamer-bhasha-dam-amid-water-shortage",
-   "source": "Dawn",
-   "published": "2026-12-14T02:52:11+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2021/11/618bbb3b36f2f.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
