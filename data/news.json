@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-16T20:12:38+00:00",
- "count": 55,
- "relevant_count": 23,
+ "generated": "2026-12-17T01:35:04+00:00",
+ "count": 52,
+ "relevant_count": 22,
  "domestic_count": 12,
  "sources": {
   "Dawn": "ok (17)",
@@ -10,6 +10,19 @@
   "ARY News": "ok (10)"
  },
  "stories": [
+  {
+   "title": "FBR brings 80pc beverage sector under monitoring system",
+   "url": "https://www.brecorder.com/news/40453947/fbr-brings-80pc-beverage-sector-under-monitoring-system",
+   "source": "Business Recorder",
+   "published": "2026-12-17T00:21:08+00:00",
+   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has brought around 80 percent of the beverage sector’s production under its monitoring system and plans to cover the remaining 20 percent to curb production underreporting and tax evasion. FBR Chairman Rashid Mahmood Langrial revealed this at a press briefing, saying that t…",
+   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "IMF says Pakistan stable but warns of population pressures",
    "url": "https://www.brecorder.com/news/40453936/imf-says-pakistan-stable-but-warns-of-population-pressures",
@@ -45,20 +58,6 @@
    "image": "https://i.dawn.com/large/2021/07/60ee52997d8b4.png",
    "topics": [
     "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan receives $1.2bn from IMF after EFF, RSF reviews",
-   "url": "https://www.brecorder.com/news/40453909/pakistan-receives-12bn-from-imf-after-eff-rsf-reviews",
-   "source": "Business Recorder",
-   "published": "2026-12-16T13:33:41+00:00",
-   "summary": "The State Bank of Pakistan (SBP) has received about $1.2 billion from the International Monetary Fund, after the IMF board completed the fourth review of its Extended Fund Facility and approved a third tranche under the Resilience and Sustainability Facility, the central bank said on Wednesday. The IMF Executive Board …",
-   "image": "https://i.brecorder.com/large/2026/12/16141714f94c79c.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
    ],
    "relevant": true,
    "domestic": true
@@ -197,38 +196,12 @@
    "domestic": false
   },
   {
-   "title": "Fed survey shows CFOs expect higher inflation in 2027",
-   "url": "https://www.brecorder.com/news/40453924/fed-survey-shows-cfos-expect-higher-inflation-in-2027",
-   "source": "Business Recorder",
-   "published": "2026-12-16T12:39:56+00:00",
-   "summary": "WASHINGTON: Company finance chiefs see higher inflation in 2027, a Federal Reserve survey showed on Wednesday, with accompanying research indicating firms may be poised to boost prices more frequently next year in response to ongoing cost pressures. The latest quarterly survey of around 450 chief financial officers rev…",
-   "image": "https://i.brecorder.com/large/2025/10/141957504261ad2.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "India's rice, wheat stocks hit early December highs as purchases rise",
    "url": "https://www.brecorder.com/news/40453923/indias-rice-wheat-stocks-hit-early-december-highs-as-purchases-rise",
    "source": "Business Recorder",
    "published": "2026-12-16T12:37:03+00:00",
    "summary": "MUMBAI: Indian rice and wheat stocks surged to record highs for the start of December as government agencies stepped up purchases from farmers, official data showed on Wednesday. Rice inventories rose 15.1% from a year earlier, while wheat stocks jumped 45.4%, giving the government more room to boost rice exports and c…",
    "image": "https://i.brecorder.com/large/2026/02/05014439a4c837e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "OpenAI says it has solved another million-dollar math problem",
-   "url": "https://www.brecorder.com/news/40453922/openai-says-it-has-solved-another-million-dollar-math-problem",
-   "source": "Business Recorder",
-   "published": "2026-12-16T12:31:15+00:00",
-   "summary": "NEW YORK: OpenAI said Tuesday that one of its artificial intelligence (AI) models had proved the Beal conjecture, a major mathematical problem that comes with a $1 million prize, following two other such claims since September. The latest claim has not yet been verified by independent researchers, nor have the two othe…",
-   "image": "https://i.brecorder.com/large/2026/12/16173100adc861d.webp",
    "topics": [
     "Economy"
    ],
@@ -273,20 +246,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "ECC approves Rs10bn additional funding for law and order",
-   "url": "https://www.brecorder.com/news/40453908/ecc-approves-rs10bn-additional-funding-for-law-and-order",
-   "source": "Business Recorder",
-   "published": "2026-12-16T09:30:22+00:00",
-   "summary": "The Economic Coordination Committee (ECC) on Wednesday approved Rs10 billion in supplementary funding for law and order maintenance, alongside billions of rupees in additional allocations for security, development projects and other expenditure requirements during the ongoing fiscal year. The ECC of the Cabinet met tod…",
-   "image": "https://i.brecorder.com/large/2026/12/1614074754d59b8.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
