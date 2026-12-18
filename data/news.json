@@ -1,22 +1,49 @@
 {
- "generated": "2026-12-18T08:40:38+00:00",
+ "generated": "2026-12-18T15:38:19+00:00",
  "count": 46,
- "relevant_count": 14,
- "domestic_count": 10,
+ "relevant_count": 11,
+ "domestic_count": 9,
  "sources": {
-  "Dawn": "ok (13)",
+  "Dawn": "ok (12)",
   "Business Recorder": "ok (13)",
-  "The Express Tribune": "ok (8)",
-  "ARY News": "ok (10)"
+  "The Express Tribune": "ok (9)",
+  "ARY News": "ok (7)"
  },
  "stories": [
   {
-   "title": "Pakistan IT, telecom services exports rise over 18% to $2.13bn in 5MFY27",
-   "url": "https://www.brecorder.com/news/40454233/pakistan-it-telecom-services-exports-rise-over-18-to-213bn-in-5mfy27",
+   "title": "Rupee records gain against US dollar",
+   "url": "https://www.brecorder.com/news/40454264/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
-   "published": "2026-12-18T05:20:25+00:00",
-   "summary": "ISLAMABAD: Pakistan’s exports of telecommunications, computer, and information services rose 18.1% to $2.127 billion in the first five months (July-November) of FY2026-27, up from $1.801 billion in the same period last year, official data shows. According to the latest data released by the State Bank of Pakistan (SBP) …",
-   "image": "https://i.brecorder.com/large/2026/12/1810191954605dc.webp",
+   "published": "2026-12-18T15:05:37+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar, appreciating 0.01% in the inter-bank market on Friday. At close, the local currency settled at 276.17, a gain of Re0.03 against the greenback. Interbank closing #ExchangeRate for today https://t.co/qTNxy9OYe7 #sbpexchangerate pic.twitter.com/KHiKZBl…",
+   "image": "https://i.brecorder.com/large/2026/12/181602213cb5188.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
+   "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+   "source": "Dawn",
+   "published": "2026-12-18T10:31:38+00:00",
+   "summary": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), rose by 8.78 per cent year-on-year in the week ending Dec 17, driven largely by higher prices of wheat flour, liquefied petroleum gas, electricity and meat, official data showed on Friday. The annual SPI inflation rate, however, eased from 9.…",
+   "image": "https://i.dawn.com/large/2026/05/1107185645b1afd.webp",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "SBP flags sustainable FX inflows as key challenge for Pakistan",
+   "url": "https://www.brecorder.com/news/40454260/sbp-flags-sustainable-fx-inflows-as-key-challenge-for-pakistan",
+   "source": "Business Recorder",
+   "published": "2026-12-18T10:23:35+00:00",
+   "summary": "State Bank of Pakistan (SBP) Deputy Governor Saleem Ullah on Friday identified the generation of sustainable foreign exchange inflows through exports, workers’ remittances and foreign investment as a key challenge for the country’s economy, stressing the need for reforms to strengthen the external sector. SBP on Friday…",
+   "image": "https://i.brecorder.com/large/2026/12/181522469cbc33f.webp",
    "topics": [
     "Economy"
    ],
@@ -43,19 +70,6 @@
    "published": "2026-12-17T15:58:05+00:00",
    "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $231 million to $21.84 billion during the week ended December 11, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $26.93 billion as of December 11, 2026. According to the SBP’s latest data, net …",
    "image": "https://i.brecorder.com/large/2026/11/05205432b2a83aa.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40454089/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-17T15:35:30+00:00",
-   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Thursday. At close, the local currency settled at 276.20, a gain of Re0.01 against the greenback. Interbank closing #ExchangeRate for today https://t.co/we4nzggFHK #sbpexchangerate pic.twitter.com/XJaH9VWkCz — SBP (@StateB…",
-   "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
    "topics": [
     "Economy"
    ],
@@ -116,39 +130,90 @@
    "domestic": true
   },
   {
-   "title": "State Bank chief eyes $1.2bn from IMF this week",
-   "url": "https://www.dawn.com/news/2051533/state-bank-chief-eyes-12bn-from-imf-this-week",
-   "source": "Dawn",
-   "published": "2026-12-16T02:56:48+00:00",
-   "summary": "KARACHI: State Bank Governor Jameel Ahmad said the country expects a $1.2 billion disbursement this week after the IMF’s executive board approved reviews under both the EFF and RSF programmes. This was one of the key takeaways from the SBP governor’s briefing to analysts after announcing the status quo on its policy ra…",
-   "image": "https://i.dawn.com/large/2024/08/27160840c8beff2.jpg",
+   "title": "R4 foreign ministers reaffirm commitment to regional peace, de-escalation",
+   "url": "https://www.brecorder.com/news/40454281/r4-foreign-ministers-reaffirm-commitment-to-regional-peace-de-escalation",
+   "source": "Business Recorder",
+   "published": "2026-12-18T15:28:54+00:00",
+   "summary": "The foreign ministers of the R4 countries on Friday reaffirmed their commitment to regional peace, security and stability, emphasising the importance of sustained dialogue and coordination to address common challenges. The foreign ministers met in Berlin to review recent regional developments and discuss ongoing challe…",
+   "image": "https://i.brecorder.com/large/2026/12/1820281967398d6.webp",
    "topics": [
-    "Budget & spending",
     "Economy"
    ],
-   "relevant": true,
-   "domestic": true
+   "relevant": false,
+   "domestic": false
   },
   {
-   "title": "FBR moves to bring crypto assets into tax net",
-   "url": "https://www.dawn.com/news/2051585/fbr-moves-to-bring-crypto-assets-into-tax-net",
-   "source": "Dawn",
-   "published": "2026-12-16T02:22:21+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has proposed bringing crypto assets, electronic money products and central bank digital currencies within the scope of its tax reporting framework. The FBR issued SRO 2375 of 2026 on Tuesday, notifying draft amendments to the Income Tax Rules, 2002, aimed at tightening disc…",
-   "image": "https://i.dawn.com/large/2025/11/170808089f4434b.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Zuma Resources inks MoU to acquire WorldCall fibre business",
-   "url": "https://www.brecorder.com/news/40454249/zuma-resources-inks-mou-to-acquire-worldcall-fibre-business",
+   "title": "US current account widens sharply in third quarter as AI spending boosts imports",
+   "url": "https://www.brecorder.com/news/40454280/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports",
    "source": "Business Recorder",
-   "published": "2026-12-18T07:28:15+00:00",
-   "summary": "Zuma Resources Limited said it has entered into a Memorandum of Understanding with WorldCall Telecom Limited for the proposed acquisition of a defined segment of WorldCall’s fibre optic business. The listed company disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Friday. The proposed transa…",
-   "image": "https://i.brecorder.com/large/2024/03/65e638295aa03.jpg",
+   "published": "2026-12-18T14:42:46+00:00",
+   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high. The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, s…",
+   "image": "https://i.brecorder.com/large/2023/07/19081134f922383.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Govt to work with FPCCI on investment-friendly business environment: Naqvi",
+   "url": "https://www.brecorder.com/news/40454278/govt-to-work-with-fpcci-on-investment-friendly-business-environment-naqvi",
+   "source": "Business Recorder",
+   "published": "2026-12-18T13:53:28+00:00",
+   "summary": "Interior Minister Mohsin Naqvi said on Friday the government would work closely with the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) to promote a secure and conducive environment for investment and support the growth of trade, industry, and exports across the country. Naqvi said this during his vis…",
+   "image": "https://i.brecorder.com/large/2026/12/181852524fad8e9.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: KSE-100 Index gains nearly 200 points amid range-bound trading",
+   "url": "https://www.brecorder.com/news/40454231/psx-kse-100-index-gains-nearly-200-points-amid-range-bound-trading",
+   "source": "Business Recorder",
+   "published": "2026-12-18T13:17:24+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) maintained a positive trajectory on Friday, with the benchmark KSE-100 Index ending the week’s last session with a gain of nearly 200 points. The market witnessed range-bound trading during the session, fluctuating between an intra-day high of 169,403.98 and a low of 168,550.62. The be…",
+   "image": "https://i.brecorder.com/large/2023/01/05185425a0023dd.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
+   "url": "https://www.brecorder.com/news/40454272/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike",
+   "source": "Business Recorder",
+   "published": "2026-12-18T12:28:12+00:00",
+   "summary": "MOSCOW: Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic. The multi-billion-dollar 19-kilometre (12 mile) long bridge is seen as a symbol of President Vladimir Putin’s rule over the …",
+   "image": "https://i.brecorder.com/large/2026/12/18172756ff78ea2.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Iran warns over high gas consumption, extends online classes amid shortages",
+   "url": "https://www.brecorder.com/news/40454267/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages",
+   "source": "Business Recorder",
+   "published": "2026-12-18T12:04:58+00:00",
+   "summary": "TEHRAN: Iran’s national gas company on Friday warned that high household consumption could threaten fuel supplies to power plants and industry, as high demand puts pressure on the country’s energy network. In a statement, the company said “increased consumption by non-productive sectors negatively affects fuel supplies…",
+   "image": "https://i.brecorder.com/large/2026/12/1817044161c992d.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX loses 1,322 points over week despite Friday rebound",
+   "url": "https://tribune.com.pk/story/2646233/psx-loses-1322-points-over-week-despite-friday-rebound",
+   "source": "The Express Tribune",
+   "published": "2026-12-18T09:18:54+00:00",
+   "summary": "KSE-100 closes at 169,086 as geopolitical uncertainty and oil price concerns weigh on sentiment",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -214,19 +279,6 @@
    "published": "2026-12-18T05:29:10+00:00",
    "summary": "HONG KONG: The yen strengthened from a four-month low on Friday after the Bank of Japan delivered an expected hike, while the dollar was on track for the longest winning streak in more than three years. The yen was 0.2% stronger at 161.15 per dollar to lift off its weakest point since July, but was still on track for a…",
    "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: volatility at bourse, KSE-100 trades flat",
-   "url": "https://www.brecorder.com/news/40454231/psx-volatility-at-bourse-kse-100-trades-flat",
-   "source": "Business Recorder",
-   "published": "2026-12-18T05:06:30+00:00",
-   "summary": "A volatile trading session was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index trading on a flat note during the opening minutes of trading on Friday. At 9:55am, the benchmark index hovered at 168,919.83, up 20.39 points or 0.01%. “We expect a range-bound session today, with the market l…",
-   "image": "https://i.brecorder.com/large/2023/01/05185425a0023dd.jpg",
    "topics": [
     "Economy"
    ],
@@ -305,19 +357,6 @@
    "published": "2026-12-17T16:05:46+00:00",
    "summary": "KSE-100 drops 912 points as selling pressure persists",
    "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: selling continues at bourse, KSE-100 loses over 900 points",
-   "url": "https://www.brecorder.com/news/40454061/psx-selling-continues-at-bourse-kse-100-loses-over-900-points",
-   "source": "Business Recorder",
-   "published": "2026-12-17T13:41:41+00:00",
-   "summary": "Selling pressure continued at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index closing with a loss of over 900 points on Thursday. The index witnessed considerable volatility during the session, touching an intra-day high of 169,976.12 and a low of 167,656.83. Selling pressure weighed on the market d…",
-   "image": "https://i.brecorder.com/large/2026/12/171012124fa842a.webp",
    "topics": [
     "Economy"
    ],
@@ -571,45 +610,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan’s petrol subsidy scheme benefited millions, says PM",
-   "url": "https://arynews.tv/pakistans-petrol-subsidy-scheme-benefited-millions-says-pm",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan’s petrol subsidy scheme benefited millions, says PM",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/PSO.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan, Qatar finalize revised LNG deal with new Brent-linked pricing",
-   "url": "https://arynews.tv/pakistan-qatar-finalize-revised-lng-deal-with-new-brent-linked-pricing",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan, Qatar finalize revised LNG deal with new Brent-linked pricing",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/11/Qatar-Pakistan-flag.jpg",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: Stock ends lower as KSE-100 index slips over 39 points",
-   "url": "https://arynews.tv/psx-stock-ends-lower-as-kse-100-index-slips-over-39-points",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PSX: Stock ends lower as KSE-100 index slips over 39 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   }
  ]
