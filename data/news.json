@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-19T09:54:47+00:00",
- "count": 38,
- "relevant_count": 10,
- "domestic_count": 12,
+ "generated": "2026-12-19T15:24:35+00:00",
+ "count": 36,
+ "relevant_count": 9,
+ "domestic_count": 11,
  "sources": {
-  "Dawn": "ok (14)",
+  "Dawn": "ok (13)",
   "Business Recorder": "ok (11)",
   "The Express Tribune": "ok (8)",
   "ARY News": "ok (5)"
@@ -60,19 +60,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "PRA to strengthen, activate ADIW",
-   "url": "https://www.brecorder.com/news/40454321/pra-to-strengthen-activate-adiw",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "LAHORE: The Punjab Revenue Authority (PRA) has decided to further strengthen and activate its Automation and Digital Initiatives Wing on the directions of the Chief Minister of Punjab. The wing will focus on database development, expanding the tax net and implementing digital tax reforms. Modern dashboards will also be…",
-   "image": "https://i.brecorder.com/large/2026/04/14015549860b3ab.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -167,6 +154,19 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "Pakistan govt to end fuel subsidy scheme on Dec 20",
+   "url": "https://www.brecorder.com/news/40454399/pakistan-govt-to-end-fuel-subsidy-scheme-on-dec-20",
+   "source": "Business Recorder",
+   "published": "2026-12-19T15:16:17+00:00",
+   "summary": "Pakistan government will conclude its fuel subsidy scheme on December 20, 2026, after providing approximately Rs80 billion in financial assistance to around 20 million families, the Ministry of Information Technology and Telecommunication said on Saturday. In a statement, an IT ministry spokesperson said the scheme was…",
+   "image": "https://i.brecorder.com/large/2026/10/10035434de17146.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "PM panel to review cane price",
@@ -375,32 +375,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "European shares rebound on tech boost ahead of ECB decision",
-   "url": "https://www.brecorder.com/news/40454078/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision",
-   "source": "Business Recorder",
-   "published": "2026-12-17T08:19:19+00:00",
-   "summary": "European shares bounced back from three-week lows on Thursday, lifted by tech stocks following an overnight Wall Street rally, while investors awaited the European Central Bank’s policy announcement for interest rate outlook. The focus will be on the ECB’s messaging later in the day, following a softer euro zone busine…",
-   "image": "https://i.brecorder.com/large/2026/06/091242209036178.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "IMF says Pakistan stable despite Middle East headwinds, but warns of population pressures",
-   "url": "https://www.dawn.com/news/2051682/imf-says-pakistan-stable-despite-middle-east-headwinds-but-warns-of-population-pressures",
-   "source": "Dawn",
-   "published": "2026-12-16T16:43:30+00:00",
-   "summary": "Pakistan’s economy has proved stable despite headwinds from the Middle East war, the International Monetary Fund (IMF) said on Wednesday, but the global lender warned the country’s growth was failing to keep pace with an expanding population. “Since 2023, the authorities’ steadfast policy implementation has restored ma…",
-   "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
