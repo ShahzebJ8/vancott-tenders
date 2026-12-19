@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-19T19:17:25+00:00",
- "count": 35,
- "relevant_count": 8,
- "domestic_count": 11,
+ "generated": "2026-12-19T22:30:24+00:00",
+ "count": 45,
+ "relevant_count": 10,
+ "domestic_count": 13,
  "sources": {
   "Dawn": "ok (13)",
   "Business Recorder": "ok (11)",
@@ -10,6 +10,32 @@
   "ARY News": "ok (4)"
  },
  "stories": [
+  {
+   "title": "SBP promotes financial literacy, digital inclusion",
+   "url": "https://www.brecorder.com/news/40454421/sbp-promotes-financial-literacy-digital-inclusion",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "KARACHI: The State Bank of Pakistan (SBP), through SBP BSC Karachi, participated in the Karachi World Book Fair 2026, held from 17 to 21 December 2026 at the Expo Centre. The five-day exhibition featured over 325 stalls, with participation from around 140 local publishers and booksellers and 40 international exhibitors…",
+   "image": "https://i.brecorder.com/large/2025/08/689d1b60279b7.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Sale of NCP goods: FBR fails to implement FTO’s recommendations",
+   "url": "https://www.brecorder.com/news/40454424/sale-of-ncp-goods-fbr-fails-to-implement-ftos-recommendations",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has failed to implement the binding recommendations of the Federal Tax Ombudsman (FTO) directing a detailed investigation into an alleged nationwide racket in the sale of non-customs paid goods. It has been accused that some Customs and Inland Revenue officials were also in…",
+   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Pakistan agrees to five new IMF benchmarks",
    "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
@@ -154,6 +180,110 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "Inflation to rise further",
+   "url": "https://www.brecorder.com/news/40454404/inflation-to-rise-further",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "EDITORIAL: Asian Development Bank (ADB) retained Pakistan’s growth rate at 3.7 percent and raised the inflation forecast to 9 percent from the earlier projection of 8.3 percent. The growth forecast remains in synch with the projection by the World Bank; however, it is 0.2 percentage points higher than the forecast by t…",
+   "image": "https://i.brecorder.com/large/2026/05/04012950ee8c5a2.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Mercedes limits India price cuts to rebuild margins as tariffs fall",
+   "url": "https://www.brecorder.com/news/40454409/mercedes-limits-india-price-cuts-to-rebuild-margins-as-tariffs-fall",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "NEW DELHI: Mercedes-Benz is cutting prices of some imported cars in India, but by less than the tariff reductions agreed in an EU-India trade deal as it seeks to rebuild margins squeezed by years of absorbing import duties, its India chief said on Friday. The German luxury automaker is cutting prices of nine imported m…",
+   "image": "https://i.brecorder.com/large/2024/10/671ebeb675cd4.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Bundesbank sees sharply higher German inflation",
+   "url": "https://www.brecorder.com/news/40454410/bundesbank-sees-sharply-higher-german-inflation",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "FRANKFURT: German inflation could be far higher next year than previously expected and may not return to the European Central Bank’s 2 percent goal in the coming years, the Bundesbank’s new economic projections showed on Friday. Inflation surged across the euro zone this year on sharply higher energy prices, forcing th…",
+   "image": "https://i.brecorder.com/large/2022/03/151251163c551a8.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US current account widens sharply",
+   "url": "https://www.brecorder.com/news/40454411/us-current-account-widens-sharply",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high. The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, s…",
+   "image": "https://i.brecorder.com/large/2023/07/19081134f922383.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Australia unemployment dips in Nov",
+   "url": "https://www.brecorder.com/news/40454412/australia-unemployment-dips-in-nov",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "SYDNEY: Australian employment rose modestly in November after two months of decline, data showed on Thursday, nudging the unemployment rate off a five-year high and marginally lessening the case for early cuts in interest rates. The Australian dollar was stuck near 17-month lows after the report as investors continued …",
+   "image": "https://i.brecorder.com/large/2026/12/2000361473be0a7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Japan passes two-year food tax cut in win for PM Takaichi",
+   "url": "https://www.brecorder.com/news/40454414/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "TOKYO: Japan’s parliament on Monday passed legislation for a two-year cut in the consumption tax on food, delivering a political victory for Prime Minister Sanae Takaichi that will cushion households from rising living costs but further strain public finances. Takaichi has made the temporary tax cut a key part of her a…",
+   "image": "https://i.brecorder.com/large/2026/06/301816517761930.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "UK consumer sentiment stays soft in run-up to Christmas",
+   "url": "https://www.brecorder.com/news/40454415/uk-consumer-sentiment-stays-soft-in-run-up-to-christmas",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "LONDON: British consumer sentiment remained subdued in the run-up to Christmas, a survey showed on Friday, as shoppers grew less willing to make big purchases and dug into their savings against a backdrop of higher inflation and interest rates. The GfK consumer confidence index, Britain’s longest-running survey of its …",
+   "image": "https://i.brecorder.com/large/2022/06/2516535063792e5.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Trump says Bessent, Lutnick ‘straightened out’ China chip export dispute",
+   "url": "https://www.brecorder.com/news/40454416/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute",
+   "source": "Business Recorder",
+   "published": "2026-12-19T21:19:18+00:00",
+   "summary": "WEST PALM BEACH, (Florida): US President Donald Trump said on Friday that Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent had met and “straightened out” their differences over restrictions on exports of high-tech Nvidia chips to China. Trump’s comments, made to reporters at his Mar-a-Lago estate …",
+   "image": "https://i.brecorder.com/large/2024/08/66b6c1db171f4.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "Pakistan govt to end fuel subsidy scheme on Dec 20",
