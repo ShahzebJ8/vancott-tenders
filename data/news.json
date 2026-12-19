@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-19T03:44:02+00:00",
- "count": 43,
- "relevant_count": 11,
- "domestic_count": 14,
+ "generated": "2026-12-19T09:54:47+00:00",
+ "count": 38,
+ "relevant_count": 10,
+ "domestic_count": 12,
  "sources": {
   "Dawn": "ok (14)",
   "Business Recorder": "ok (11)",
-  "The Express Tribune": "ok (9)",
+  "The Express Tribune": "ok (8)",
   "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Pakistan agrees to five new IMF benchmarks",
+   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+   "source": "Dawn",
+   "published": "2026-12-19T03:52:06+00:00",
+   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Pow…",
+   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Flour prices stay elevated despite wheat imports",
    "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
@@ -21,19 +34,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan agrees to five new IMF benchmarks",
-   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
-   "source": "Dawn",
-   "published": "2026-12-19T02:18:44+00:00",
-   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Pow…",
-   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -69,32 +69,6 @@
    "published": "2026-12-18T22:55:42+00:00",
    "summary": "LAHORE: The Punjab Revenue Authority (PRA) has decided to further strengthen and activate its Automation and Digital Initiatives Wing on the directions of the Chief Minister of Punjab. The wing will focus on database development, expanding the tax net and implementing digital tax reforms. Modern dashboards will also be…",
    "image": "https://i.brecorder.com/large/2026/04/14015549860b3ab.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "ME challenges: R4 FMs push for de-escalation and mediation",
-   "url": "https://www.brecorder.com/news/40454335/me-challenges-r4-fms-push-for-de-escalation-and-mediation",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: Foreign Ministers of Pakistan, Saudi Arabia, Türkiye and Egypt on Friday reaffirmed their commitment to sustained dialogue, diplomatic coordination and a common regional approach to addressing escalating challenges in the Middle East, emphasising the importance of de-escalation, mediation and respect for the…",
-   "image": "https://i.brecorder.com/large/2026/12/1820281967398d6.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Extended Fund Facility: IMF slaps four new structural benchmarks",
-   "url": "https://www.brecorder.com/news/40454340/extended-fund-facility-imf-slaps-four-new-structural-benchmarks",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "Islamabad: The International Monetary Fund (IMF) has slapped four new structural benchmarks for Pakistan, including assessment of 97 stalled development projects, stricter restrictions on tax exemptions and fresh measures to bring state-owned enterprises (SOEs) under the SOE Act, while several earlier commitments remai…",
-   "image": "https://i.brecorder.com/large/2025/12/693b3617e5187.jpg",
    "topics": [
     "Budget & spending"
    ],
@@ -195,12 +169,12 @@
    "domestic": true
   },
   {
-   "title": "US current account widens sharply in third quarter",
-   "url": "https://www.brecorder.com/news/40454339/us-current-account-widens-sharply-in-third-quarter",
-   "source": "Business Recorder",
-   "published": "2026-12-19T01:03:22+00:00",
-   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high . The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, …",
-   "image": "https://i.brecorder.com/large/2026/02/191917377cf423d.webp",
+   "title": "PM panel to review cane price",
+   "url": "https://tribune.com.pk/story/2646272/pm-panel-to-review-cane-price",
+   "source": "The Express Tribune",
+   "published": "2026-12-18T16:17:54+00:00",
+   "summary": "Farmers get Rs300-375 per 40kg despite 924,000 tonnes export approval",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -208,12 +182,39 @@
    "domestic": false
   },
   {
-   "title": "UPI and Allied Bank strengthen strategic partnership",
-   "url": "https://www.brecorder.com/news/40454329/upi-and-allied-bank-strengthen-strategic-partnership",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "SHANGHAI: UnionPay International (UPI) and Allied Bank (ABL), one of Pakistan’s leading commercial bank, marked a significant milestone in their strategic partnership at a signing and launch ceremony held at UPI’s headquarters in Shanghai, China. The event marked important chapter in the collaboration between the two o…",
-   "image": "https://i.brecorder.com/large/2026/09/28002407850ed99.webp",
+   "title": "LPG, flour drive 8.8% annual rise in SPI",
+   "url": "https://tribune.com.pk/story/2646275/lpg-flour-drive-88-annual-rise-in-spi",
+   "source": "The Express Tribune",
+   "published": "2026-12-18T16:17:54+00:00",
+   "summary": "Short-term inflation stays high despite weekly decline of 0.67%",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "SBP sees higher rates for longer",
+   "url": "https://tribune.com.pk/story/2646277/sbp-sees-higher-rates-for-longer",
+   "source": "The Express Tribune",
+   "published": "2026-12-18T16:17:54+00:00",
+   "summary": "Rogoff warns debt, deficits and AI investment surge limit fiscal space",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX modestly higher amid cautious trading",
+   "url": "https://tribune.com.pk/story/2646280/psx-modestly-higher-amid-cautious-trading",
+   "source": "The Express Tribune",
+   "published": "2026-12-18T16:17:54+00:00",
+   "summary": "KSE-100 index recovers only 186 points amid external concerns",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -227,19 +228,6 @@
    "published": "2026-12-18T13:17:24+00:00",
    "summary": "The Pakistan Stock Exchange (PSX) maintained a positive trajectory on Friday, with the benchmark KSE-100 Index ending the week’s last session with a gain of nearly 200 points. The market witnessed range-bound trading during the session, fluctuating between an intra-day high of 169,403.98 and a low of 168,550.62. The be…",
    "image": "https://i.brecorder.com/large/2023/01/05185425a0023dd.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX loses 1,322 points over week despite Friday rebound",
-   "url": "https://tribune.com.pk/story/2646233/psx-loses-1322-points-over-week-despite-friday-rebound",
-   "source": "The Express Tribune",
-   "published": "2026-12-18T09:18:54+00:00",
-   "summary": "KSE-100 closes at 169,086 as geopolitical uncertainty and oil price concerns weigh on sentiment",
-   "image": null,
    "topics": [
     "Economy"
    ],
@@ -351,32 +339,6 @@
    "domestic": false
   },
   {
-   "title": "Sugar exports raised to 924,000T",
-   "url": "https://tribune.com.pk/story/2646097/sugar-exports-raised-to-924000t",
-   "source": "The Express Tribune",
-   "published": "2026-12-17T16:05:46+00:00",
-   "summary": "ECC lets TCP buy 200,000 tonnes with bank loans; millers to get Rs23.5b",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "C/A records $982m deficit despite remittances",
-   "url": "https://tribune.com.pk/story/2646100/ca-records-982m-deficit-despite-remittances",
-   "source": "The Express Tribune",
-   "published": "2026-12-17T16:05:46+00:00",
-   "summary": "Import surge pushes current account back into negative zone",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Profit-taking drags PSX below 169,000",
    "url": "https://tribune.com.pk/story/2646105/profit-taking-drags-psx-below-169000",
    "source": "The Express Tribune",
@@ -468,11 +430,11 @@
    "domestic": false
   },
   {
-   "title": "PSX reverses course, slips below 170,000",
-   "url": "https://tribune.com.pk/story/2645928/psx-reverses-course-slips-below-170000",
+   "title": "Shrimp export target set at $107.5m",
+   "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
    "source": "The Express Tribune",
-   "published": "2026-12-16T16:00:20+00:00",
-   "summary": "KSE-100 sheds 352 points over profit-taking in tech, energy names",
+   "published": "2026-11-30T16:43:19+00:00",
+   "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
    "topics": [
     "Economy"
@@ -481,26 +443,25 @@
    "domestic": false
   },
   {
-   "title": "'Tax dispute threatens NEV localisation'",
-   "url": "https://tribune.com.pk/story/2645929/tax-dispute-threatens-nev-localisation",
-   "source": "The Express Tribune",
-   "published": "2026-12-16T16:00:20+00:00",
-   "summary": "PAAPAM warns easy EV import could undercut 300,000 direct jobs",
-   "image": null,
+   "title": "Pakistan assures IMF no new tax amnesty and special concessions",
+   "url": "https://arynews.tv/pakistan-assures-imf-no-new-tax-amnesty-and-special-concessions",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan assures IMF no new tax amnesty and special concessions",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/05/IMF-seeks-higher-taxes-on-solar-panels.jpg.jpeg",
    "topics": [
-    "Budget & spending",
-    "Economy"
+    "Budget & spending"
    ],
    "relevant": true,
    "domestic": false
   },
   {
-   "title": "Shrimp export target set at $107.5m",
-   "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
-   "source": "The Express Tribune",
-   "published": "2026-11-30T16:43:19+00:00",
-   "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
-   "image": null,
+   "title": "Pakistan moves to export another 200,000 tons of sugar",
+   "url": "https://arynews.tv/pakistan-moves-to-export-another-200000-tons-of-sugar",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan moves to export another 200,000 tons of sugar",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/01/Sugar-Sector-de-regulation-on-IMF-demand.jpg.jpeg",
    "topics": [
     "Economy"
    ],
@@ -544,32 +505,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan approves billions in TSGs for security, development and housing schemes",
-   "url": "https://arynews.tv/pakistan-approves-billions-in-tsgs-for-security-development-and-housing-schemes",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan approves billions in TSGs for security, development and housing schemes",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/ECC.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "PKR holds near 276.21 against Dollar as UK Pound, Saudi Riyal and UAE Dirham Soften",
-   "url": "https://arynews.tv/dollar-sar-aed-and-other-currency-rates-today-in-pakistan",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PKR holds near 276.21 against Dollar as UK Pound, Saudi Riyal and UAE Dirham Soften",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/FotoJet-2026-10-24T174216.431.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   }
  ]
