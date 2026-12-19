@@ -1,26 +1,78 @@
 {
- "generated": "2026-12-18T23:52:56+00:00",
- "count": 49,
- "relevant_count": 17,
- "domestic_count": 19,
+ "generated": "2026-12-19T03:44:02+00:00",
+ "count": 43,
+ "relevant_count": 11,
+ "domestic_count": 14,
  "sources": {
-  "Dawn": "ok (12)",
+  "Dawn": "ok (14)",
   "Business Recorder": "ok (11)",
   "The Express Tribune": "ok (9)",
   "ARY News": "ok (5)"
  },
  "stories": [
   {
-   "title": "Weekly SPI inflation down 0.67pc",
-   "url": "https://www.brecorder.com/news/40454341/weekly-spi-inflation-down-067pc",
-   "source": "Business Recorder",
-   "published": "2026-12-18T23:04:56+00:00",
-   "summary": "ISLAMABAD: The Sensitive Price Index-based inflation recorded a reduction of 0.67 percent during the week ended December 17, mainly due to a declining trend in the prices of tomatoes by 10.26percent, chicken by 6.57percent, eggs by 6.55percent, and onions by 6.34percent. The SPI data released on Friday by the Pakistan …",
-   "image": "https://i.brecorder.com/large/2025/10/1902204590c61e1.webp",
+   "title": "Flour prices stay elevated despite wheat imports",
+   "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
+   "source": "Dawn",
+   "published": "2026-12-19T02:36:44+00:00",
+   "summary": "KARACHI: The import of 387,299 tonnes of wheat worth $136 million in the October-November period has failed to provide any relief to the masses, as prices of various flour varieties have remained unchanged. According to data from the Pakistan Bureau of Sta­t­istics (PBS), the country imported 51,000 tonnes ($18m) in Oc…",
+   "image": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp",
    "topics": [
     "Economy"
    ],
    "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan agrees to five new IMF benchmarks",
+   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+   "source": "Dawn",
+   "published": "2026-12-19T02:18:44+00:00",
+   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Pow…",
+   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Two energy firms reject tax liability",
+   "url": "https://www.dawn.com/news/2052304/two-energy-firms-reject-tax-liability",
+   "source": "Dawn",
+   "published": "2026-12-19T01:51:56+00:00",
+   "summary": "ISLAMABAD: Frontier Holdings Ltd (FHL) and Spud Energy Ltd (SEL) said that they have no outstanding tax demands against them and the reported Rs3.15bn tax liability figure was due to routine assessment orders raised in the ordinary course of tax proceedings against SEL. A joint statement by both FHL and SEL said the ta…",
+   "image": "https://i.dawn.com/large/2026/12/19074351ac88b75.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBP launches Economic Data Matrix",
+   "url": "https://www.dawn.com/news/2052309/sbp-launches-economic-data-matrix",
+   "source": "Dawn",
+   "published": "2026-12-19T01:51:56+00:00",
+   "summary": "KARACHI: The State Bank launched the Pakistan Economic Data Matrix on Friday. This data matrix is a single searchable platform that provides access to a wide range of economic and socioeconomic datasets for Pakistan from national and international sources. The initiative is part of SBP’s efforts to modernise official s…",
+   "image": "https://i.dawn.com/large/2024/04/301728308dcd508.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PRA to strengthen, activate ADIW",
+   "url": "https://www.brecorder.com/news/40454321/pra-to-strengthen-activate-adiw",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "LAHORE: The Punjab Revenue Authority (PRA) has decided to further strengthen and activate its Automation and Digital Initiatives Wing on the directions of the Chief Minister of Punjab. The wing will focus on database development, expanding the tax net and implementing digital tax reforms. Modern dashboards will also be…",
+   "image": "https://i.brecorder.com/large/2026/04/14015549860b3ab.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": true
   },
   {
@@ -45,114 +97,6 @@
    "image": "https://i.brecorder.com/large/2025/12/693b3617e5187.jpg",
    "topics": [
     "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "IMF waiver sought as June tax target missed",
-   "url": "https://www.brecorder.com/news/40454342/imf-waiver-sought-as-june-tax-target-missed",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: Pakistan has sought the International Monetary Fund (IMF) waiver for missing the June 2026 tax return target and requested modification of six quantitative performance criteria for December 2026, alongside new targets for June 2027, under its ongoing Extended Fund Facility (EFF) and Resilience and Sustainabi…",
-   "image": "https://i.brecorder.com/large/2026/10/081241457d6cfc8.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "IMF warns of downside risks from ME war",
-   "url": "https://www.brecorder.com/news/40454343/imf-warns-of-downside-risks-from-me-war",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: The International Monetary Fund (IMF) has warned that Pakistan’s economic recovery faces significant downside risks from geopolitical tensions, renewed energy price shocks, high external financing requirements, weak foreign exchange buffers and possible slippages in reform implementation, cautioning that the…",
-   "image": "https://i.brecorder.com/large/2025/12/6935e3e1c4aee.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "IMF projects 3.5pc growth",
-   "url": "https://www.brecorder.com/news/40454344/imf-projects-35pc-growth",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: The International Monetary Fund (IMF) has projected Pakistan’s economic growth at 3.5 percent for 2026-27 against a backdrop of elevated geopolitical risks, persistent structural weaknesses, high energy costs and subdued investment, warning that sustained reforms are essential to convert macroeconomic stabil…",
-   "image": "https://i.brecorder.com/large/2026/05/131347573eda2e3.gif",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Solar panels, fertilisers: Tax reforms propose phasing out reduced ST rates",
-   "url": "https://www.brecorder.com/news/40454345/solar-panels-fertilisers-tax-reforms-propose-phasing-out-reduced-st-rates",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: International Monetary Fund (IMF) has proposed tax reform priorities to gradually phase out reduced sales tax rates on solar panels and fertilizers, restrict sales tax exemptions to a small subset of goods (basic foods and medicines), sales tax zero-rating only for goods exports, reduce withholding taxes, hi…",
-   "image": "https://i.brecorder.com/large/2023/04/642e338d4ca4d.jpg",
-   "topics": [
-    "Budget & spending",
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Reform areas identified to boost GDP growth",
-   "url": "https://www.brecorder.com/news/40454346/reform-areas-identified-to-boost-gdp-growth",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: Pakistan could increase its GDP by 3-5 percent over the medium term, boost investment by 7-11 percent and raise exports by 5-6 percent through comprehensive structural reforms targeting governance weaknesses, trade barriers and cumbersome business regulations, the International Monetary Fund (IMF) has estima…",
-   "image": "https://i.brecorder.com/large/2024/11/01090650575e582.jpg",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "IMF sees huge programme financing gaps",
-   "url": "https://www.brecorder.com/news/40454347/imf-sees-huge-programme-financing-gaps",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: Pakistan is projected to face a programme financing gap of USD2.96 billion during fiscal year 2026-27 and another USD1.044 billion in fiscal year 2027-28, while gross external financing requirements are projected at around USD16.1 billion in 2026-27, with the amount rising to approximately USD25.1 billion in…",
-   "image": "https://i.brecorder.com/large/2025/09/20131400abd3a0e.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan Economic Data Matrix launched",
-   "url": "https://www.brecorder.com/news/40454348/pakistan-economic-data-matrix-launched",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "KARACHI: The State Bank of Pakistan (SBP) has launched the “Pakistan Economic Data Matrix” on Friday at its National Conference on Pakistan’s Economy 2026. This Data Matrix is a single searchable platform providing access to a wide range of economic and socioeconomic datasets of Pakistan from national and international…",
-   "image": "https://i.brecorder.com/large/2023/06/0820272045834ae.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Power sector: Structural reforms pay off, claims PD",
-   "url": "https://www.brecorder.com/news/40454349/power-sector-structural-reforms-pay-off-claims-pd",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "ISLAMABAD: The government has claimed cumulative savings of Rs4.5 trillion through renegotiation of power purchase agreements with Independent Power Producers (IPPs), termination of expensive generation contracts, revision of fuel procurement arrangements and restructuring of the electricity generation mix, while circu…",
-   "image": "https://i.brecorder.com/large/2025/05/682fb3cb12d47.jpg",
-   "topics": [
-    "Energy & power",
-    "Procurement"
    ],
    "relevant": true,
    "domestic": true
@@ -251,17 +195,17 @@
    "domestic": true
   },
   {
-   "title": "Tribal industrialists seek impartial probe into tax evasion allegations",
-   "url": "https://www.dawn.com/news/2051675/tribal-industrialists-seek-impartial-probe-into-tax-evasion-allegations",
-   "source": "Dawn",
-   "published": "2026-12-16T15:36:21+00:00",
-   "summary": "ISLAMABAD: After more than two months of silence, tribal industrialists have sought an impartial probe into tax evasion allegations, describing the campaign against industrial units in the erstwhile Federally Administered Tribal Areas (Fata) as an attempt to mislead the government and undermine industrial activity in t…",
-   "image": "https://i.dawn.com/large/2021/07/60ee52997d8b4.png",
+   "title": "US current account widens sharply in third quarter",
+   "url": "https://www.brecorder.com/news/40454339/us-current-account-widens-sharply-in-third-quarter",
+   "source": "Business Recorder",
+   "published": "2026-12-19T01:03:22+00:00",
+   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high . The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, …",
+   "image": "https://i.brecorder.com/large/2026/02/191917377cf423d.webp",
    "topics": [
-    "Budget & spending"
+    "Economy"
    ],
-   "relevant": true,
-   "domestic": true
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "UPI and Allied Bank strengthen strategic partnership",
@@ -270,19 +214,6 @@
    "published": "2026-12-18T22:55:42+00:00",
    "summary": "SHANGHAI: UnionPay International (UPI) and Allied Bank (ABL), one of Pakistan’s leading commercial bank, marked a significant milestone in their strategic partnership at a signing and launch ceremony held at UPI’s headquarters in Shanghai, China. The event marked important chapter in the collaboration between the two o…",
    "image": "https://i.brecorder.com/large/2026/09/28002407850ed99.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US current account widens sharply in third quarter",
-   "url": "https://www.brecorder.com/news/40454339/us-current-account-widens-sharply-in-third-quarter",
-   "source": "Business Recorder",
-   "published": "2026-12-18T22:55:42+00:00",
-   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high . The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, …",
-   "image": "https://i.brecorder.com/large/2023/07/19081134f922383.jpg",
    "topics": [
     "Economy"
    ],
@@ -556,20 +487,6 @@
    "published": "2026-12-16T16:00:20+00:00",
    "summary": "PAAPAM warns easy EV import could undercut 300,000 direct jobs",
    "image": null,
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "SBP receives $1.2bn disbursement from IMF",
-   "url": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf",
-   "source": "Dawn",
-   "published": "2026-12-16T10:59:32+00:00",
-   "summary": "Pakistan has received special drawing rights (SDR) worth $1.2 billion from the International Monetary Fund (IMF) under its Extended Fund Facility (EFF) and Resilience and Sustainability Facility (RSF) programmes, the central bank said on Wednesday. The SDR is an interest-bearing international reserve asset created by t…",
-   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
    "topics": [
     "Budget & spending",
     "Economy"
