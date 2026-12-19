@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19T15:24:35+00:00",
- "count": 36,
- "relevant_count": 9,
+ "generated": "2026-12-19T19:17:25+00:00",
+ "count": 35,
+ "relevant_count": 8,
  "domestic_count": 11,
  "sources": {
   "Dawn": "ok (13)",
   "Business Recorder": "ok (11)",
   "The Express Tribune": "ok (8)",
-  "ARY News": "ok (5)"
+  "ARY News": "ok (4)"
  },
  "stories": [
   {
@@ -159,9 +159,22 @@
    "title": "Pakistan govt to end fuel subsidy scheme on Dec 20",
    "url": "https://www.brecorder.com/news/40454399/pakistan-govt-to-end-fuel-subsidy-scheme-on-dec-20",
    "source": "Business Recorder",
-   "published": "2026-12-19T15:16:17+00:00",
+   "published": "2026-12-19T15:26:49+00:00",
    "summary": "Pakistan government will conclude its fuel subsidy scheme on December 20, 2026, after providing approximately Rs80 billion in financial assistance to around 20 million families, the Ministry of Information Technology and Telecommunication said on Saturday. In a statement, an IT ministry spokesperson said the scheme was…",
    "image": "https://i.brecorder.com/large/2026/10/10035434de17146.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PM’s fuel subsidy scheme to wrap up on Dec 20, Rs80b disbursed in relief: IT ministry",
+   "url": "https://tribune.com.pk/story/2646398/pms-fuel-scheme-to-wrap-up-on-dec-20-rs80b-disbursed-in-relief-it-ministry",
+   "source": "The Express Tribune",
+   "published": "2026-12-19T10:32:05+00:00",
+   "summary": "Says the subsidy benefited 20 million families, comprising around 100 million people",
+   "image": null,
    "topics": [
     "Budget & spending"
    ],
@@ -192,20 +205,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP sees higher rates for longer",
-   "url": "https://tribune.com.pk/story/2646277/sbp-sees-higher-rates-for-longer",
-   "source": "The Express Tribune",
-   "published": "2026-12-18T16:17:54+00:00",
-   "summary": "Rogoff warns debt, deficits and AI investment surge limit fiscal space",
-   "image": null,
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -466,19 +465,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "IMF chief reveals Pakistan’s economic gains, flags challenges ahead",
-   "url": "https://arynews.tv/imf-chief-reveals-pakistans-economic-gains-flags-challenges-ahead",
-   "source": "ARY News",
-   "published": null,
-   "summary": "IMF chief reveals Pakistan’s economic gains, flags challenges ahead",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/05/IMF-seeks-higher-taxes-on-solar-panels.jpg.jpeg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   }
  ]
