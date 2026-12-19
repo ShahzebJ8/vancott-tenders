@@ -1,15 +1,162 @@
 {
- "generated": "2026-12-18T20:26:46+00:00",
- "count": 42,
- "relevant_count": 10,
- "domestic_count": 8,
+ "generated": "2026-12-18T23:52:56+00:00",
+ "count": 49,
+ "relevant_count": 17,
+ "domestic_count": 19,
  "sources": {
   "Dawn": "ok (12)",
   "Business Recorder": "ok (11)",
   "The Express Tribune": "ok (9)",
-  "ARY News": "ok (6)"
+  "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Weekly SPI inflation down 0.67pc",
+   "url": "https://www.brecorder.com/news/40454341/weekly-spi-inflation-down-067pc",
+   "source": "Business Recorder",
+   "published": "2026-12-18T23:04:56+00:00",
+   "summary": "ISLAMABAD: The Sensitive Price Index-based inflation recorded a reduction of 0.67 percent during the week ended December 17, mainly due to a declining trend in the prices of tomatoes by 10.26percent, chicken by 6.57percent, eggs by 6.55percent, and onions by 6.34percent. The SPI data released on Friday by the Pakistan …",
+   "image": "https://i.brecorder.com/large/2025/10/1902204590c61e1.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "ME challenges: R4 FMs push for de-escalation and mediation",
+   "url": "https://www.brecorder.com/news/40454335/me-challenges-r4-fms-push-for-de-escalation-and-mediation",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: Foreign Ministers of Pakistan, Saudi Arabia, Türkiye and Egypt on Friday reaffirmed their commitment to sustained dialogue, diplomatic coordination and a common regional approach to addressing escalating challenges in the Middle East, emphasising the importance of de-escalation, mediation and respect for the…",
+   "image": "https://i.brecorder.com/large/2026/12/1820281967398d6.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Extended Fund Facility: IMF slaps four new structural benchmarks",
+   "url": "https://www.brecorder.com/news/40454340/extended-fund-facility-imf-slaps-four-new-structural-benchmarks",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "Islamabad: The International Monetary Fund (IMF) has slapped four new structural benchmarks for Pakistan, including assessment of 97 stalled development projects, stricter restrictions on tax exemptions and fresh measures to bring state-owned enterprises (SOEs) under the SOE Act, while several earlier commitments remai…",
+   "image": "https://i.brecorder.com/large/2025/12/693b3617e5187.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "IMF waiver sought as June tax target missed",
+   "url": "https://www.brecorder.com/news/40454342/imf-waiver-sought-as-june-tax-target-missed",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: Pakistan has sought the International Monetary Fund (IMF) waiver for missing the June 2026 tax return target and requested modification of six quantitative performance criteria for December 2026, alongside new targets for June 2027, under its ongoing Extended Fund Facility (EFF) and Resilience and Sustainabi…",
+   "image": "https://i.brecorder.com/large/2026/10/081241457d6cfc8.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "IMF warns of downside risks from ME war",
+   "url": "https://www.brecorder.com/news/40454343/imf-warns-of-downside-risks-from-me-war",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: The International Monetary Fund (IMF) has warned that Pakistan’s economic recovery faces significant downside risks from geopolitical tensions, renewed energy price shocks, high external financing requirements, weak foreign exchange buffers and possible slippages in reform implementation, cautioning that the…",
+   "image": "https://i.brecorder.com/large/2025/12/6935e3e1c4aee.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "IMF projects 3.5pc growth",
+   "url": "https://www.brecorder.com/news/40454344/imf-projects-35pc-growth",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: The International Monetary Fund (IMF) has projected Pakistan’s economic growth at 3.5 percent for 2026-27 against a backdrop of elevated geopolitical risks, persistent structural weaknesses, high energy costs and subdued investment, warning that sustained reforms are essential to convert macroeconomic stabil…",
+   "image": "https://i.brecorder.com/large/2026/05/131347573eda2e3.gif",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Solar panels, fertilisers: Tax reforms propose phasing out reduced ST rates",
+   "url": "https://www.brecorder.com/news/40454345/solar-panels-fertilisers-tax-reforms-propose-phasing-out-reduced-st-rates",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: International Monetary Fund (IMF) has proposed tax reform priorities to gradually phase out reduced sales tax rates on solar panels and fertilizers, restrict sales tax exemptions to a small subset of goods (basic foods and medicines), sales tax zero-rating only for goods exports, reduce withholding taxes, hi…",
+   "image": "https://i.brecorder.com/large/2023/04/642e338d4ca4d.jpg",
+   "topics": [
+    "Budget & spending",
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Reform areas identified to boost GDP growth",
+   "url": "https://www.brecorder.com/news/40454346/reform-areas-identified-to-boost-gdp-growth",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: Pakistan could increase its GDP by 3-5 percent over the medium term, boost investment by 7-11 percent and raise exports by 5-6 percent through comprehensive structural reforms targeting governance weaknesses, trade barriers and cumbersome business regulations, the International Monetary Fund (IMF) has estima…",
+   "image": "https://i.brecorder.com/large/2024/11/01090650575e582.jpg",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "IMF sees huge programme financing gaps",
+   "url": "https://www.brecorder.com/news/40454347/imf-sees-huge-programme-financing-gaps",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: Pakistan is projected to face a programme financing gap of USD2.96 billion during fiscal year 2026-27 and another USD1.044 billion in fiscal year 2027-28, while gross external financing requirements are projected at around USD16.1 billion in 2026-27, with the amount rising to approximately USD25.1 billion in…",
+   "image": "https://i.brecorder.com/large/2025/09/20131400abd3a0e.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan Economic Data Matrix launched",
+   "url": "https://www.brecorder.com/news/40454348/pakistan-economic-data-matrix-launched",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "KARACHI: The State Bank of Pakistan (SBP) has launched the “Pakistan Economic Data Matrix” on Friday at its National Conference on Pakistan’s Economy 2026. This Data Matrix is a single searchable platform providing access to a wide range of economic and socioeconomic datasets of Pakistan from national and international…",
+   "image": "https://i.brecorder.com/large/2023/06/0820272045834ae.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Power sector: Structural reforms pay off, claims PD",
+   "url": "https://www.brecorder.com/news/40454349/power-sector-structural-reforms-pay-off-claims-pd",
+   "source": "Business Recorder",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "ISLAMABAD: The government has claimed cumulative savings of Rs4.5 trillion through renegotiation of power purchase agreements with Independent Power Producers (IPPs), termination of expensive generation contracts, revision of fuel procurement arrangements and restructuring of the electricity generation mix, while circu…",
+   "image": "https://i.brecorder.com/large/2025/05/682fb3cb12d47.jpg",
+   "topics": [
+    "Energy & power",
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Rupee records gain against US dollar",
    "url": "https://www.brecorder.com/news/40454264/intra-day-update-rupee-records-gain-against-us-dollar",
@@ -117,12 +264,12 @@
    "domestic": true
   },
   {
-   "title": "Govt to work with FPCCI on investment-friendly business environment: Naqvi",
-   "url": "https://www.brecorder.com/news/40454278/govt-to-work-with-fpcci-on-investment-friendly-business-environment-naqvi",
+   "title": "UPI and Allied Bank strengthen strategic partnership",
+   "url": "https://www.brecorder.com/news/40454329/upi-and-allied-bank-strengthen-strategic-partnership",
    "source": "Business Recorder",
-   "published": "2026-12-18T19:58:40+00:00",
-   "summary": "Interior Minister Mohsin Naqvi said on Friday the government would work closely with the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) to promote a secure and conducive environment for investment and support the growth of trade, industry, and exports across the country. Naqvi said this during his vis…",
-   "image": "https://i.brecorder.com/large/2026/12/181852524fad8e9.webp",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "SHANGHAI: UnionPay International (UPI) and Allied Bank (ABL), one of Pakistan’s leading commercial bank, marked a significant milestone in their strategic partnership at a signing and launch ceremony held at UPI’s headquarters in Shanghai, China. The event marked important chapter in the collaboration between the two o…",
+   "image": "https://i.brecorder.com/large/2026/09/28002407850ed99.webp",
    "topics": [
     "Economy"
    ],
@@ -130,24 +277,11 @@
    "domestic": false
   },
   {
-   "title": "Pakistan, Turkiye, Egypt, and Saudi Arabia reaffirm commitment to regional peace, de-escalation",
-   "url": "https://www.brecorder.com/news/40454281/pakistan-turkiye-egypt-and-saudi-arabia-reaffirm-commitment-to-regional-peace-de-escalation",
+   "title": "US current account widens sharply in third quarter",
+   "url": "https://www.brecorder.com/news/40454339/us-current-account-widens-sharply-in-third-quarter",
    "source": "Business Recorder",
-   "published": "2026-12-18T15:53:58+00:00",
-   "summary": "The foreign ministers of the R4 countries, Pakistan, Turkiye, Egypt, and Saudi Arabia, reaffirmed on Friday their commitment to regional peace, security and stability, emphasising the importance of sustained dialogue and coordination to address common challenges. The foreign ministers met in Berlin to review recent reg…",
-   "image": "https://i.brecorder.com/large/2026/12/1820281967398d6.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US current account widens sharply in third quarter as AI spending boosts imports",
-   "url": "https://www.brecorder.com/news/40454280/us-current-account-widens-sharply-in-third-quarter-as-ai-spending-boosts-imports",
-   "source": "Business Recorder",
-   "published": "2026-12-18T14:42:46+00:00",
-   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high. The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, s…",
+   "published": "2026-12-18T22:55:42+00:00",
+   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high . The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, …",
    "image": "https://i.brecorder.com/large/2023/07/19081134f922383.jpg",
    "topics": [
     "Economy"
@@ -164,32 +298,6 @@
    "image": "https://i.brecorder.com/large/2023/01/05185425a0023dd.jpg",
    "topics": [
     "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Ukraine hits Crimea bridge to Russia with fresh strike",
-   "url": "https://www.brecorder.com/news/40454272/ukraine-hits-crimea-bridge-to-russia-with-fresh-strike",
-   "source": "Business Recorder",
-   "published": "2026-12-18T12:28:12+00:00",
-   "summary": "MOSCOW: Ukrainian drones on Friday attacked the bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month caused severe damage and halted road traffic. The multi-billion-dollar 19-kilometre (12 mile) long bridge is seen as a symbol of President Vladimir Putin’s rule over the …",
-   "image": "https://i.brecorder.com/large/2026/12/18172756ff78ea2.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Iran warns over high gas consumption, extends online classes amid shortages",
-   "url": "https://www.brecorder.com/news/40454267/iran-warns-over-high-gas-consumption-extends-online-classes-amid-shortages",
-   "source": "Business Recorder",
-   "published": "2026-12-18T12:04:58+00:00",
-   "summary": "TEHRAN: Iran’s national gas company on Friday warned that high household consumption could threaten fuel supplies to power plants and industry, as high demand puts pressure on the country’s energy network. In a statement, the company said “increased consumption by non-productive sectors negatively affects fuel supplies…",
-   "image": "https://i.brecorder.com/large/2026/12/1817044161c992d.webp",
-   "topics": [
-    "Energy & power"
    ],
    "relevant": false,
    "domestic": false
@@ -545,19 +653,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan receives $1.2 billion from IMF",
-   "url": "https://arynews.tv/pakistan-receives-1-2-billion-from-imf",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan receives $1.2 billion from IMF",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-86.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   }
  ]
