@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-20T13:05:05+00:00",
- "count": 46,
- "relevant_count": 10,
- "domestic_count": 12,
+ "generated": "2026-12-20T17:45:37+00:00",
+ "count": 27,
+ "relevant_count": 5,
+ "domestic_count": 3,
  "sources": {
-  "Dawn": "ok (14)",
+  "Dawn": "error: RuntimeError",
   "Business Recorder": "ok (13)",
   "The Express Tribune": "ok (5)",
-  "ARY News": "ok (4)"
+  "ARY News": "ok (5)"
  },
  "stories": [
   {
@@ -24,130 +24,12 @@
    "domestic": true
   },
   {
-   "title": "Islamic Development Bank approves $92.7m grid loan",
-   "url": "https://www.dawn.com/news/2052510/islamic-development-bank-approves-927m-grid-loan",
-   "source": "Dawn",
-   "published": "2026-12-20T02:35:15+00:00",
-   "summary": "ISLAMABAD: The Islamic Development Bank (IsDB) has approved $92.7 million in financing for the grid stability enhancement project, which would strengthen Pakistan’s energy security by improving transmission reliability and efficiency, helping the grid meet growing demand and integrate more renewable energy. The project…",
-   "image": "https://i.dawn.com/large/2023/06/04083210db45a79.jpg",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Competition Commission of Pakistan proposes aviation reform roadmap",
-   "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap",
-   "source": "Dawn",
-   "published": "2026-12-20T02:12:16+00:00",
-   "summary": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation. The draft study, “Competition in the Skies: Pakistan’s Civil Avi…",
-   "image": "https://i.dawn.com/large/2024/04/02144922dd7e4cf.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "PSX extends weekly losses amid geopolitical concerns",
-   "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns",
-   "source": "Dawn",
-   "published": "2026-12-19T23:51:39+00:00",
-   "summary": "KARACHI: For yet another week, the Pakistan Stock Exchange (PSX) remained under pressure as escalating geopolitical tensions in the Middle East and rising international oil prices dampened investor sentiment amid a lack of positive triggers. The benchmark KSE-100 index lost around 1,322 points, or 0.78 per cent, week o…",
-   "image": "https://i.dawn.com/large/2026/04/26084800a3e84a7.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan agrees to five new IMF benchmarks",
-   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
-   "source": "Dawn",
-   "published": "2026-12-19T03:52:06+00:00",
-   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Pow…",
-   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Flour prices stay elevated despite wheat imports",
-   "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
-   "source": "Dawn",
-   "published": "2026-12-19T02:36:44+00:00",
-   "summary": "KARACHI: The import of 387,299 tonnes of wheat worth $136 million in the October-November period has failed to provide any relief to the masses, as prices of various flour varieties have remained unchanged. According to data from the Pakistan Bureau of Sta­t­istics (PBS), the country imported 51,000 tonnes ($18m) in Oc…",
-   "image": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Two energy firms reject tax liability",
-   "url": "https://www.dawn.com/news/2052304/two-energy-firms-reject-tax-liability",
-   "source": "Dawn",
-   "published": "2026-12-19T01:51:56+00:00",
-   "summary": "ISLAMABAD: Frontier Holdings Ltd (FHL) and Spud Energy Ltd (SEL) said that they have no outstanding tax demands against them and the reported Rs3.15bn tax liability figure was due to routine assessment orders raised in the ordinary course of tax proceedings against SEL. A joint statement by both FHL and SEL said the ta…",
-   "image": "https://i.dawn.com/large/2026/12/19074351ac88b75.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "SBP launches Economic Data Matrix",
-   "url": "https://www.dawn.com/news/2052309/sbp-launches-economic-data-matrix",
-   "source": "Dawn",
-   "published": "2026-12-19T01:51:56+00:00",
-   "summary": "KARACHI: The State Bank launched the Pakistan Economic Data Matrix on Friday. This data matrix is a single searchable platform that provides access to a wide range of economic and socioeconomic datasets for Pakistan from national and international sources. The initiative is part of SBP’s efforts to modernise official s…",
-   "image": "https://i.dawn.com/large/2024/04/301728308dcd508.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Rupee records gain against US dollar",
    "url": "https://www.brecorder.com/news/40454264/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
    "published": "2026-12-18T15:05:37+00:00",
    "summary": "The Pakistani rupee continued its marginal gain against the US dollar, appreciating 0.01% in the inter-bank market on Friday. At close, the local currency settled at 276.17, a gain of Re0.03 against the greenback. Interbank closing #ExchangeRate for today https://t.co/qTNxy9OYe7 #sbpexchangerate pic.twitter.com/KHiKZBl…",
    "image": "https://i.brecorder.com/large/2026/12/181602213cb5188.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
-   "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
-   "source": "Dawn",
-   "published": "2026-12-18T10:31:38+00:00",
-   "summary": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), rose by 8.78 per cent year-on-year in the week ending Dec 17, driven largely by higher prices of wheat flour, liquefied petroleum gas, electricity and meat, official data showed on Friday. The annual SPI inflation rate, however, eased from 9.…",
-   "image": "https://i.dawn.com/large/2026/05/1107185645b1afd.webp",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Equities lose another 912 points on uncertainty",
-   "url": "https://www.dawn.com/news/2052015/equities-lose-another-912-points-on-uncertainty",
-   "source": "Dawn",
-   "published": "2026-12-18T03:23:28+00:00",
-   "summary": "KARACHI: Bears further tightened their grip on the Pakistan Stock Exchange (PSX) on Thursday amid intensified selling pressure and a lack of positive triggers, dragging the benchmark KSE-100 index below the 168,000 level intraday and extending losses for the fourth straight session. Topline Securities Ltd said the PSX …",
-   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
    "topics": [
     "Economy"
    ],
@@ -166,6 +48,33 @@
    ],
    "relevant": false,
    "domestic": true
+  },
+  {
+   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
+   "url": "https://www.brecorder.com/news/40454507/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+   "source": "Business Recorder",
+   "published": "2026-12-20T16:45:02+00:00",
+   "summary": "WASHINGTON: US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two powers. The legislation has also raised concerns among Washington’s allies, some of which would be af…",
+   "image": "https://i.brecorder.com/large/2023/08/64ebd1698bfcc.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan’s stock market has potential to hit $200bn valuation: Gohar Ejaz",
+   "url": "https://www.brecorder.com/news/40454501/pakistans-stock-market-has-potential-to-hit-200bn-valuation-gohar-ejaz",
+   "source": "Business Recorder",
+   "published": "2026-12-20T14:00:56+00:00",
+   "summary": "Pakistan’s stock market has the potential to expand its market capitalisation from the current $65 billion to $200 billion through macroeconomic stability, industrialisation, investment promotion and regionally competitive fiscal and monetary policies, former caretaker commerce minister Dr Gohar Ejaz has said. In a pos…",
+   "image": "https://i.brecorder.com/large/2026/12/2018575746f2e4a.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "China taps more copper concentrate from Russia even as total imports fall",
@@ -233,130 +142,12 @@
    "domestic": false
   },
   {
-   "title": "IMF pressure not behind end of fuel relief scheme, funds held for future shocks: official",
-   "url": "https://www.dawn.com/news/2052524/imf-pressure-not-behind-end-of-fuel-relief-scheme-funds-held-for-future-shocks-official",
-   "source": "Dawn",
-   "published": "2026-12-20T03:08:16+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/12/20041053b7b550e.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Food exports surge 23.96pc YoY in first five months of the fiscal year",
-   "url": "https://www.dawn.com/news/2052518/food-exports-surge-2396pc-yoy-in-first-five-months-of-the-fiscal-year",
-   "source": "Dawn",
-   "published": "2026-12-20T02:22:42+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/12/200318254ecd725.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Inflation to rise further",
    "url": "https://www.brecorder.com/news/40454404/inflation-to-rise-further",
    "source": "Business Recorder",
    "published": "2026-12-19T21:19:18+00:00",
    "summary": "EDITORIAL: Asian Development Bank (ADB) retained Pakistan’s growth rate at 3.7 percent and raised the inflation forecast to 9 percent from the earlier projection of 8.3 percent. The growth forecast remains in synch with the projection by the World Bank; however, it is 0.2 percentage points higher than the forecast by t…",
    "image": "https://i.brecorder.com/large/2026/05/04012950ee8c5a2.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Mercedes limits India price cuts to rebuild margins as tariffs fall",
-   "url": "https://www.brecorder.com/news/40454409/mercedes-limits-india-price-cuts-to-rebuild-margins-as-tariffs-fall",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "NEW DELHI: Mercedes-Benz is cutting prices of some imported cars in India, but by less than the tariff reductions agreed in an EU-India trade deal as it seeks to rebuild margins squeezed by years of absorbing import duties, its India chief said on Friday. The German luxury automaker is cutting prices of nine imported m…",
-   "image": "https://i.brecorder.com/large/2024/10/671ebeb675cd4.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Bundesbank sees sharply higher German inflation",
-   "url": "https://www.brecorder.com/news/40454410/bundesbank-sees-sharply-higher-german-inflation",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "FRANKFURT: German inflation could be far higher next year than previously expected and may not return to the European Central Bank’s 2 percent goal in the coming years, the Bundesbank’s new economic projections showed on Friday. Inflation surged across the euro zone this year on sharply higher energy prices, forcing th…",
-   "image": "https://i.brecorder.com/large/2022/03/151251163c551a8.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US current account widens sharply",
-   "url": "https://www.brecorder.com/news/40454411/us-current-account-widens-sharply",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "WASHINGTON: The US current account deficit widened sharply in the third quarter as aggressive spending on artificial intelligence by businesses boosted imports of goods to a record high. The Commerce Department’s Bureau of Economic Analysis said on Friday the current account deficit, which measures the flow of goods, s…",
-   "image": "https://i.brecorder.com/large/2023/07/19081134f922383.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Australia unemployment dips in Nov",
-   "url": "https://www.brecorder.com/news/40454412/australia-unemployment-dips-in-nov",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "SYDNEY: Australian employment rose modestly in November after two months of decline, data showed on Thursday, nudging the unemployment rate off a five-year high and marginally lessening the case for early cuts in interest rates. The Australian dollar was stuck near 17-month lows after the report as investors continued …",
-   "image": "https://i.brecorder.com/large/2026/12/2000361473be0a7.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Japan passes two-year food tax cut in win for PM Takaichi",
-   "url": "https://www.brecorder.com/news/40454414/japan-passes-two-year-food-tax-cut-in-win-for-pm-takaichi",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "TOKYO: Japan’s parliament on Monday passed legislation for a two-year cut in the consumption tax on food, delivering a political victory for Prime Minister Sanae Takaichi that will cushion households from rising living costs but further strain public finances. Takaichi has made the temporary tax cut a key part of her a…",
-   "image": "https://i.brecorder.com/large/2026/06/301816517761930.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "UK consumer sentiment stays soft in run-up to Christmas",
-   "url": "https://www.brecorder.com/news/40454415/uk-consumer-sentiment-stays-soft-in-run-up-to-christmas",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "LONDON: British consumer sentiment remained subdued in the run-up to Christmas, a survey showed on Friday, as shoppers grew less willing to make big purchases and dug into their savings against a backdrop of higher inflation and interest rates. The GfK consumer confidence index, Britain’s longest-running survey of its …",
-   "image": "https://i.brecorder.com/large/2022/06/2516535063792e5.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Trump says Bessent, Lutnick ‘straightened out’ China chip export dispute",
-   "url": "https://www.brecorder.com/news/40454416/trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "WEST PALM BEACH, (Florida): US President Donald Trump said on Friday that Commerce Secretary Howard Lutnick and Treasury Secretary Scott Bessent had met and “straightened out” their differences over restrictions on exports of high-tech Nvidia chips to China. Trump’s comments, made to reporters at his Mar-a-Lago estate …",
-   "image": "https://i.brecorder.com/large/2024/08/66b6c1db171f4.jpg",
    "topics": [
     "Economy"
    ],
@@ -494,58 +285,6 @@
    "domestic": false
   },
   {
-   "title": "FBR says mandatory for companies to submit financial statements in electronically readable format",
-   "url": "https://www.dawn.com/news/2052095/fbr-says-mandatory-for-companies-to-submit-financial-statements-in-electronically-readable-format",
-   "source": "Dawn",
-   "published": "2026-12-18T03:22:09+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/01/01075801c6f8204.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Textile exports rise 7.21pc YoY in first five months of FY27",
-   "url": "https://www.dawn.com/news/2052093/textile-exports-rise-721pc-yoy-in-first-five-months-of-fy27",
-   "source": "Dawn",
-   "published": "2026-12-18T03:15:24+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2023/06/14084502c3bf0ba.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Planning minister eyes $100bn export target",
-   "url": "https://www.dawn.com/news/2052087/planning-minister-eyes-100bn-export-target",
-   "source": "Dawn",
-   "published": "2026-12-18T02:48:24+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2025/11/0313260367ba131.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Most Gulf markets gain as investors weigh Fed signals, maritime risks",
-   "url": "https://www.brecorder.com/news/40454082/most-gulf-markets-gain-as-investors-weigh-fed-signals-maritime-risks",
-   "source": "Business Recorder",
-   "published": "2026-12-17T09:05:09+00:00",
-   "summary": "Most major Gulf stock markets advanced in early trade on Thursday, as investors digested comments from Federal Reserve officials for signals on the outlook for US interest rates, while rising maritime risks and renewed Saudi-Houthi hostilities kept geopolitical concerns in focus. Saudi Arabia’s benchmark index advanced…",
-   "image": "https://i.brecorder.com/large/2026/02/17144808237803d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Shrimp export target set at $107.5m",
    "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
    "source": "The Express Tribune",
@@ -556,6 +295,19 @@
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan’s energy sector circular debt reaches Rs5,306bn, says IMF",
+   "url": "https://arynews.tv/pakistans-energy-sector-circular-debt-reaches-rs5306bn-says-imf",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan’s energy sector circular debt reaches Rs5,306bn, says IMF",
+   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/09/IMF-1.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
