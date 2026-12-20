@@ -1,15 +1,54 @@
 {
- "generated": "2026-12-20T01:21:07+00:00",
- "count": 45,
- "relevant_count": 10,
+ "generated": "2026-12-20T06:54:30+00:00",
+ "count": 43,
+ "relevant_count": 9,
  "domestic_count": 13,
  "sources": {
-  "Dawn": "ok (13)",
+  "Dawn": "ok (14)",
   "Business Recorder": "ok (11)",
-  "The Express Tribune": "ok (8)",
+  "The Express Tribune": "ok (5)",
   "ARY News": "ok (4)"
  },
  "stories": [
+  {
+   "title": "Islamic Development Bank approves $92.7m grid loan",
+   "url": "https://www.dawn.com/news/2052510/islamic-development-bank-approves-927m-grid-loan",
+   "source": "Dawn",
+   "published": "2026-12-20T02:35:15+00:00",
+   "summary": "ISLAMABAD: The Islamic Development Bank (IsDB) has approved $92.7 million in financing for the grid stability enhancement project, which would strengthen Pakistan’s energy security by improving transmission reliability and efficiency, helping the grid meet growing demand and integrate more renewable energy. The project…",
+   "image": "https://i.dawn.com/large/2023/06/04083210db45a79.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Competition Commission of Pakistan proposes aviation reform roadmap",
+   "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap",
+   "source": "Dawn",
+   "published": "2026-12-20T02:12:16+00:00",
+   "summary": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation. The draft study, “Competition in the Skies: Pakistan’s Civil Avi…",
+   "image": "https://i.dawn.com/large/2024/04/02144922dd7e4cf.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PSX extends weekly losses amid geopolitical concerns",
+   "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns",
+   "source": "Dawn",
+   "published": "2026-12-19T23:51:39+00:00",
+   "summary": "KARACHI: For yet another week, the Pakistan Stock Exchange (PSX) remained under pressure as escalating geopolitical tensions in the Middle East and rising international oil prices dampened investor sentiment amid a lack of positive triggers. The benchmark KSE-100 index lost around 1,322 points, or 0.78 per cent, week o…",
+   "image": "https://i.dawn.com/large/2026/04/26084800a3e84a7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "SBP promotes financial literacy, digital inclusion",
    "url": "https://www.brecorder.com/news/40454421/sbp-promotes-financial-literacy-digital-inclusion",
@@ -142,44 +181,31 @@
    "domestic": true
   },
   {
-   "title": "Certification being made easy to boost exports: PM Shehbaz",
-   "url": "https://www.dawn.com/news/2051824/certification-being-made-easy-to-boost-exports-pm-shehbaz",
+   "title": "IMF pressure not behind end of fuel relief scheme, funds held for future shocks: official",
+   "url": "https://www.dawn.com/news/2052524/imf-pressure-not-behind-end-of-fuel-relief-scheme-funds-held-for-future-shocks-official",
    "source": "Dawn",
-   "published": "2026-12-17T02:50:02+00:00",
-   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif on Wednesday said the government was working to simplify certification procedures to facilitate access for Pakistani products to international markets and address difficulties faced by exporters. He directed the relevant government departments to remove obstacles faced by export…",
-   "image": "https://i.dawn.com/large/2026/12/1707475480b009d.webp",
+   "published": "2026-12-20T03:08:16+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/20041053b7b550e.webp",
    "topics": [
-    "Economy"
+    "Budget & spending"
    ],
-   "relevant": false,
-   "domestic": true
+   "relevant": true,
+   "domestic": false
   },
   {
-   "title": "IMF says no talks with govt on new provinces",
-   "url": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces",
+   "title": "Food exports surge 23.96pc YoY in first five months of the fiscal year",
+   "url": "https://www.dawn.com/news/2052518/food-exports-surge-2396pc-yoy-in-first-five-months-of-the-fiscal-year",
    "source": "Dawn",
-   "published": "2026-12-17T02:42:48+00:00",
-   "summary": "• Fund’s mission chief says Pakistan’s automobile policy under discussion to avoid costly fiscal incentives • Tax reforms, energy subsidies and private-sector growth remain key priorities • IMF warns growth outlook remains weak despite programme progress • SBP receives $1.2bn tranche, taking reserves to $23bn ISLAMABAD…",
-   "image": "https://i.dawn.com/large/2026/02/20145948aca1e3d.webp",
+   "published": "2026-12-20T02:22:42+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/200318254ecd725.webp",
    "topics": [
     "Budget & spending",
     "Economy"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "FBR to expand digital monitoring",
-   "url": "https://www.dawn.com/news/2051818/fbr-to-expand-digital-monitoring",
-   "source": "Dawn",
-   "published": "2026-12-17T01:56:53+00:00",
-   "summary": "ISLAMABAD: Federal Board of Revenue (FBR) Chairman Rashid Mahmood Langrial said the government intends to extend the digital production monitoring system (DPMS) across all industries to eliminate tax officials’ discretionary powers, prevent manipulation of production figures, and ensure a level playing field for busine…",
-   "image": "https://i.dawn.com/large/2025/06/12110733e3fbaea.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
+   "domestic": false
   },
   {
    "title": "Inflation to rise further",
@@ -286,37 +312,11 @@
    "domestic": false
   },
   {
-   "title": "Pakistan govt to end fuel subsidy scheme on Dec 20",
-   "url": "https://www.brecorder.com/news/40454399/pakistan-govt-to-end-fuel-subsidy-scheme-on-dec-20",
-   "source": "Business Recorder",
-   "published": "2026-12-19T15:26:49+00:00",
-   "summary": "Pakistan government will conclude its fuel subsidy scheme on December 20, 2026, after providing approximately Rs80 billion in financial assistance to around 20 million families, the Ministry of Information Technology and Telecommunication said on Saturday. In a statement, an IT ministry spokesperson said the scheme was…",
-   "image": "https://i.brecorder.com/large/2026/10/10035434de17146.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "PM’s fuel subsidy scheme to wrap up on Dec 20, Rs80b disbursed in relief: IT ministry",
-   "url": "https://tribune.com.pk/story/2646398/pms-fuel-scheme-to-wrap-up-on-dec-20-rs80b-disbursed-in-relief-it-ministry",
+   "title": "Govt sets floor price for LPG auction",
+   "url": "https://tribune.com.pk/story/2646420/govt-sets-floor-price-for-lpg-auction",
    "source": "The Express Tribune",
-   "published": "2026-12-19T10:32:05+00:00",
-   "summary": "Says the subsidy benefited 20 million families, comprising around 100 million people",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "PM panel to review cane price",
-   "url": "https://tribune.com.pk/story/2646272/pm-panel-to-review-cane-price",
-   "source": "The Express Tribune",
-   "published": "2026-12-18T16:17:54+00:00",
-   "summary": "Farmers get Rs300-375 per 40kg despite 924,000 tonnes export approval",
+   "published": "2026-12-19T15:16:40+00:00",
+   "summary": "Links it to PSO's import parity price at 75% to prevent cartelisation",
    "image": null,
    "topics": [
     "Economy"
@@ -325,11 +325,24 @@
    "domestic": false
   },
   {
-   "title": "LPG, flour drive 8.8% annual rise in SPI",
-   "url": "https://tribune.com.pk/story/2646275/lpg-flour-drive-88-annual-rise-in-spi",
+   "title": "Bourse extends losing streak",
+   "url": "https://tribune.com.pk/story/2646422/bourse-extends-losing-streak",
    "source": "The Express Tribune",
-   "published": "2026-12-18T16:17:54+00:00",
-   "summary": "Short-term inflation stays high despite weekly decline of 0.67%",
+   "published": "2026-12-19T15:16:40+00:00",
+   "summary": "KSE-100 index sheds 1,322 points, or 0.78%, amid weak investor interest",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "SBP showcases Raast at book fair",
+   "url": "https://tribune.com.pk/story/2646421/sbp-showcases-raast-at-book-fair",
+   "source": "The Express Tribune",
+   "published": "2026-12-19T15:16:40+00:00",
+   "summary": "Five-day exhibition featured over 325 stalls, with participation from around 140 local publishers",
    "image": null,
    "topics": [
     "Economy"
@@ -468,32 +481,6 @@
    "domestic": false
   },
   {
-   "title": "Profit-taking drags PSX below 169,000",
-   "url": "https://tribune.com.pk/story/2646105/profit-taking-drags-psx-below-169000",
-   "source": "The Express Tribune",
-   "published": "2026-12-17T16:05:46+00:00",
-   "summary": "KSE-100 drops 912 points as selling pressure persists",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Bank of England wrong-foots investors by holding rates but could move in February",
-   "url": "https://www.dawn.com/news/2051882/bank-of-england-wrong-foots-investors-by-holding-rates-but-could-move-in-february",
-   "source": "Dawn",
-   "published": "2026-12-17T12:30:07+00:00",
-   "summary": "The Bank of England (BoE) on Thursday unexpectedly kept interest rates unchanged, wrong-footing many investors who had bet on a hike, but it said an increase might come at its next meeting in February if inflation pressures build. The Monetary Policy Committee voted 5-4 ​to maintain the Bank Rate at 4.0 per cent, with …",
-   "image": "https://i.dawn.com/large/2026/12/171726122a2bed5.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Most Gulf markets gain as investors weigh Fed signals, maritime risks",
    "url": "https://www.brecorder.com/news/40454082/most-gulf-markets-gain-as-investors-weigh-fed-signals-maritime-risks",
    "source": "Business Recorder",
@@ -507,25 +494,12 @@
    "domestic": false
   },
   {
-   "title": "Rupee holds firm as $1.2b lands in SBP",
-   "url": "https://tribune.com.pk/story/2645922/rupee-holds-firm-as-12b-lands-in-sbp",
-   "source": "The Express Tribune",
-   "published": "2026-12-16T16:00:20+00:00",
-   "summary": "Gold falls Rs2,500 per tola; 10-gram price down Rs2,143",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Textile exporters demand zero-rating restoration",
-   "url": "https://tribune.com.pk/story/2645923/textile-exporters-demand-zero-rating-restoration",
-   "source": "The Express Tribune",
-   "published": "2026-12-16T16:00:20+00:00",
-   "summary": "Lower duty drawback rates compound problems for industry",
-   "image": null,
+   "title": "European shares rebound on tech boost ahead of ECB decision",
+   "url": "https://www.brecorder.com/news/40454078/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision",
+   "source": "Business Recorder",
+   "published": "2026-12-17T08:19:19+00:00",
+   "summary": "European shares bounced back from three-week lows on Thursday, lifted by tech stocks following an overnight Wall Street rally, while investors awaited the European Central Bank’s policy announcement for interest rate outlook. The focus will be on the ECB’s messaging later in the day, following a softer euro zone busine…",
+   "image": "https://i.brecorder.com/large/2026/06/091242209036178.webp",
    "topics": [
     "Economy"
    ],
