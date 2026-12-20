@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-20T17:45:37+00:00",
- "count": 27,
- "relevant_count": 5,
- "domestic_count": 3,
+ "generated": "2026-12-20T21:05:00+00:00",
+ "count": 41,
+ "relevant_count": 12,
+ "domestic_count": 12,
  "sources": {
-  "Dawn": "error: RuntimeError",
+  "Dawn": "ok (14)",
   "Business Recorder": "ok (13)",
-  "The Express Tribune": "ok (5)",
+  "The Express Tribune": "ok (4)",
   "ARY News": "ok (5)"
  },
  "stories": [
@@ -24,12 +24,130 @@
    "domestic": true
   },
   {
+   "title": "Islamic Development Bank approves $92.7m grid loan",
+   "url": "https://www.dawn.com/news/2052510/islamic-development-bank-approves-927m-grid-loan",
+   "source": "Dawn",
+   "published": "2026-12-20T02:35:15+00:00",
+   "summary": "ISLAMABAD: The Islamic Development Bank (IsDB) has approved $92.7 million in financing for the grid stability enhancement project, which would strengthen Pakistan’s energy security by improving transmission reliability and efficiency, helping the grid meet growing demand and integrate more renewable energy. The project…",
+   "image": "https://i.dawn.com/large/2023/06/04083210db45a79.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Competition Commission of Pakistan proposes aviation reform roadmap",
+   "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap",
+   "source": "Dawn",
+   "published": "2026-12-20T02:12:16+00:00",
+   "summary": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation. The draft study, “Competition in the Skies: Pakistan’s Civil Avi…",
+   "image": "https://i.dawn.com/large/2024/04/02144922dd7e4cf.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PSX extends weekly losses amid geopolitical concerns",
+   "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns",
+   "source": "Dawn",
+   "published": "2026-12-19T23:51:39+00:00",
+   "summary": "KARACHI: For yet another week, the Pakistan Stock Exchange (PSX) remained under pressure as escalating geopolitical tensions in the Middle East and rising international oil prices dampened investor sentiment amid a lack of positive triggers. The benchmark KSE-100 index lost around 1,322 points, or 0.78 per cent, week o…",
+   "image": "https://i.dawn.com/large/2026/04/26084800a3e84a7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan agrees to five new IMF benchmarks",
+   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+   "source": "Dawn",
+   "published": "2026-12-19T03:52:06+00:00",
+   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Pow…",
+   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Flour prices stay elevated despite wheat imports",
+   "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports",
+   "source": "Dawn",
+   "published": "2026-12-19T02:36:44+00:00",
+   "summary": "KARACHI: The import of 387,299 tonnes of wheat worth $136 million in the October-November period has failed to provide any relief to the masses, as prices of various flour varieties have remained unchanged. According to data from the Pakistan Bureau of Sta­t­istics (PBS), the country imported 51,000 tonnes ($18m) in Oc…",
+   "image": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Two energy firms reject tax liability",
+   "url": "https://www.dawn.com/news/2052304/two-energy-firms-reject-tax-liability",
+   "source": "Dawn",
+   "published": "2026-12-19T01:51:56+00:00",
+   "summary": "ISLAMABAD: Frontier Holdings Ltd (FHL) and Spud Energy Ltd (SEL) said that they have no outstanding tax demands against them and the reported Rs3.15bn tax liability figure was due to routine assessment orders raised in the ordinary course of tax proceedings against SEL. A joint statement by both FHL and SEL said the ta…",
+   "image": "https://i.dawn.com/large/2026/12/19074351ac88b75.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBP launches Economic Data Matrix",
+   "url": "https://www.dawn.com/news/2052309/sbp-launches-economic-data-matrix",
+   "source": "Dawn",
+   "published": "2026-12-19T01:51:56+00:00",
+   "summary": "KARACHI: The State Bank launched the Pakistan Economic Data Matrix on Friday. This data matrix is a single searchable platform that provides access to a wide range of economic and socioeconomic datasets for Pakistan from national and international sources. The initiative is part of SBP’s efforts to modernise official s…",
+   "image": "https://i.dawn.com/large/2024/04/301728308dcd508.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
    "title": "Rupee records gain against US dollar",
    "url": "https://www.brecorder.com/news/40454264/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
    "published": "2026-12-18T15:05:37+00:00",
    "summary": "The Pakistani rupee continued its marginal gain against the US dollar, appreciating 0.01% in the inter-bank market on Friday. At close, the local currency settled at 276.17, a gain of Re0.03 against the greenback. Interbank closing #ExchangeRate for today https://t.co/qTNxy9OYe7 #sbpexchangerate pic.twitter.com/KHiKZBl…",
    "image": "https://i.brecorder.com/large/2026/12/181602213cb5188.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
+   "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
+   "source": "Dawn",
+   "published": "2026-12-18T10:31:38+00:00",
+   "summary": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), rose by 8.78 per cent year-on-year in the week ending Dec 17, driven largely by higher prices of wheat flour, liquefied petroleum gas, electricity and meat, official data showed on Friday. The annual SPI inflation rate, however, eased from 9.…",
+   "image": "https://i.dawn.com/large/2026/05/1107185645b1afd.webp",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Equities lose another 912 points on uncertainty",
+   "url": "https://www.dawn.com/news/2052015/equities-lose-another-912-points-on-uncertainty",
+   "source": "Dawn",
+   "published": "2026-12-18T03:23:28+00:00",
+   "summary": "KARACHI: Bears further tightened their grip on the Pakistan Stock Exchange (PSX) on Thursday amid intensified selling pressure and a lack of positive triggers, dragging the benchmark KSE-100 index below the 168,000 level intraday and extending losses for the fourth straight session. Topline Securities Ltd said the PSX …",
+   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
    "topics": [
     "Economy"
    ],
@@ -48,6 +166,19 @@
    ],
    "relevant": false,
    "domestic": true
+  },
+  {
+   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
+   "url": "https://www.brecorder.com/news/40454574/ukraine-secures-315-billion-from-canada-for-2027-budget-zelenskiy-says",
+   "source": "Business Recorder",
+   "published": "2026-12-20T20:42:38+00:00",
+   "summary": "President Volodymyr Zelenskiy thanked Canada on Sunday for a decision that he said would enable Ukraine to secure around $3.15 billion in support for its 2027 budget. “This is truly substantial and just support that helps our people cope with the consequences of the war and ensures that our state continues to function …",
+   "image": "https://i.brecorder.com/large/2026/12/210137056b54441.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
@@ -142,6 +273,33 @@
    "domestic": false
   },
   {
+   "title": "IMF pressure not behind end of fuel relief scheme, funds held for future shocks: official",
+   "url": "https://www.dawn.com/news/2052524/imf-pressure-not-behind-end-of-fuel-relief-scheme-funds-held-for-future-shocks-official",
+   "source": "Dawn",
+   "published": "2026-12-20T03:08:16+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/20041053b7b550e.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Food exports surge 23.96pc YoY in first five months of the fiscal year",
+   "url": "https://www.dawn.com/news/2052518/food-exports-surge-2396pc-yoy-in-first-five-months-of-the-fiscal-year",
+   "source": "Dawn",
+   "published": "2026-12-20T02:22:42+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/200318254ecd725.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Inflation to rise further",
    "url": "https://www.brecorder.com/news/40454404/inflation-to-rise-further",
    "source": "Business Recorder",
@@ -160,19 +318,6 @@
    "source": "The Express Tribune",
    "published": "2026-12-19T15:16:40+00:00",
    "summary": "Links it to PSO's import parity price at 75% to prevent cartelisation",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Bourse extends losing streak",
-   "url": "https://tribune.com.pk/story/2646422/bourse-extends-losing-streak",
-   "source": "The Express Tribune",
-   "published": "2026-12-19T15:16:40+00:00",
-   "summary": "KSE-100 index sheds 1,322 points, or 0.78%, amid weak investor interest",
    "image": null,
    "topics": [
     "Economy"
@@ -278,6 +423,45 @@
    "published": "2026-12-18T05:29:10+00:00",
    "summary": "HONG KONG: The yen strengthened from a four-month low on Friday after the Bank of Japan delivered an expected hike, while the dollar was on track for the longest winning streak in more than three years. The yen was 0.2% stronger at 161.15 per dollar to lift off its weakest point since July, but was still on track for a…",
    "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "FBR says mandatory for companies to submit financial statements in electronically readable format",
+   "url": "https://www.dawn.com/news/2052095/fbr-says-mandatory-for-companies-to-submit-financial-statements-in-electronically-readable-format",
+   "source": "Dawn",
+   "published": "2026-12-18T03:22:09+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/01/01075801c6f8204.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Textile exports rise 7.21pc YoY in first five months of FY27",
+   "url": "https://www.dawn.com/news/2052093/textile-exports-rise-721pc-yoy-in-first-five-months-of-fy27",
+   "source": "Dawn",
+   "published": "2026-12-18T03:15:24+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2023/06/14084502c3bf0ba.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Planning minister eyes $100bn export target",
+   "url": "https://www.dawn.com/news/2052087/planning-minister-eyes-100bn-export-target",
+   "source": "Dawn",
+   "published": "2026-12-18T02:48:24+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2025/11/0313260367ba131.webp",
    "topics": [
     "Economy"
    ],
