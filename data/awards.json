@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T06:54:24+00:00",
+ "generated": "2026-12-20T13:04:59+00:00",
  "count": 1085,
  "with_value": 1030,
  "with_winner": 404,
@@ -20652,6 +20652,44 @@
   }
  ],
  "evaluations": [
+  {
+   "evaluation_no": "EVL00000006234",
+   "tender_no": "TS0000018417E",
+   "reference": "Tender No. 6/2026/PWC",
+   "title": "Vehicle Insurance Services",
+   "organisation": "Ministry of Foreign Affairs Head of Chancery, Embassy of Pakistan Riyad, KSA Riyadh - Pakistan",
+   "bid_count": 6,
+   "lowest": [
+    "MS/Walaa"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-20",
+   "city": null,
+   "province": null,
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006234",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006233",
+   "tender_no": "TS0000018417E",
+   "reference": "Tender No. 6/2026/PWC",
+   "title": "Vehicle Insurance Services Ministry of Foreign Affairs",
+   "organisation": "Ministry of Foreign Affairs Head of Chancery, Embassy of Pakistan Riyad, KSA Riyadh - Pakistan",
+   "bid_count": 6,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-20",
+   "city": null,
+   "province": null,
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006233",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
   {
    "evaluation_no": "EVL00000006231",
    "tender_no": "TS0000016931E",
@@ -59607,44 +59645,6 @@
    "city": "Multan",
    "province": "Punjab",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004123",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004122",
-   "tender_no": "TS0000005160E",
-   "reference": "2025-26/Land/Estate/8 x NRCs",
-   "title": "PROPOSAL REQUIRED BY REGIONAL HEAD OFFICE NADRA PESHAWAR IN ORDER TO PURCHASE LAND FOR NADRA OFFICES, KP Leasing Ministry of Interior and Narcotics Control",
-   "organisation": "Ministry of Interior and Narcotics Control NADRA RHO Peshawar Peshawar - Pakistan",
-   "bid_count": 34,
-   "lowest": [],
-   "sector": null,
-   "evaluation_type": "Technical Evaluation",
-   "advertised": "2026-10-12",
-   "city": "Peshawar",
-   "province": "Khyber Pakhtunkhwa",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004122",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000002936",
-   "tender_no": "TS0000009050E",
-   "reference": "23/IESCO/P&#38;PD/MM/2026-27",
-   "title": "Procurement of HT Steel Structure 36 Feet Electrical Items",
-   "organisation": "Islamabad Electric Supply Company (IESCO) Islamabad Electric Supply Company (IESCO) Islamabad - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "A.W Engineering (Pvt) Ltd. Lahore"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-12",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000002936",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []

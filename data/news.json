@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-20T06:54:30+00:00",
- "count": 43,
- "relevant_count": 9,
- "domestic_count": 13,
+ "generated": "2026-12-20T13:05:05+00:00",
+ "count": 46,
+ "relevant_count": 10,
+ "domestic_count": 12,
  "sources": {
   "Dawn": "ok (14)",
-  "Business Recorder": "ok (11)",
+  "Business Recorder": "ok (13)",
   "The Express Tribune": "ok (5)",
   "ARY News": "ok (4)"
  },
  "stories": [
+  {
+   "title": "IBA Karachi to develop PIA privatisation into academic case study: PM's aide",
+   "url": "https://www.brecorder.com/news/40454486/iba-karachi-to-develop-pia-privatisation-into-academic-case-study-pms-aide",
+   "source": "Business Recorder",
+   "published": "2026-12-20T08:01:10+00:00",
+   "summary": "The Institute of Business Administration (IBA) Karachi is developing an academic business case study on the privatisation of Pakistan International Airlines (PIA), highlighting the strategic decisions, competitive bidding and execution behind the landmark transaction. The development was shared by Adviser to the Prime …",
+   "image": "https://i.brecorder.com/large/2026/12/2013002886d4ee7.webp",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Islamic Development Bank approves $92.7m grid loan",
    "url": "https://www.dawn.com/news/2052510/islamic-development-bank-approves-927m-grid-loan",
@@ -47,32 +60,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "SBP promotes financial literacy, digital inclusion",
-   "url": "https://www.brecorder.com/news/40454421/sbp-promotes-financial-literacy-digital-inclusion",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "KARACHI: The State Bank of Pakistan (SBP), through SBP BSC Karachi, participated in the Karachi World Book Fair 2026, held from 17 to 21 December 2026 at the Expo Centre. The five-day exhibition featured over 325 stalls, with participation from around 140 local publishers and booksellers and 40 international exhibitors…",
-   "image": "https://i.brecorder.com/large/2025/08/689d1b60279b7.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Sale of NCP goods: FBR fails to implement FTO’s recommendations",
-   "url": "https://www.brecorder.com/news/40454424/sale-of-ncp-goods-fbr-fails-to-implement-ftos-recommendations",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has failed to implement the binding recommendations of the Federal Tax Ombudsman (FTO) directing a detailed investigation into an alleged nationwide racket in the sale of non-customs paid goods. It has been accused that some Customs and Inland Revenue officials were also in…",
-   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -179,6 +166,71 @@
    ],
    "relevant": false,
    "domestic": true
+  },
+  {
+   "title": "China taps more copper concentrate from Russia even as total imports fall",
+   "url": "https://www.brecorder.com/news/40454494/china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall",
+   "source": "Business Recorder",
+   "published": "2026-12-20T10:42:26+00:00",
+   "summary": "China’s imports of copper concentrate from Russia have soared 75.6% for the year to date, partly due to cheap pricing, but total imports have logged a rare fall as copper smelters worldwide compete fiercely for the scarce concentrate. China bought 1.4 million metric tons from Russia in the first 11 months of this year,…",
+   "image": "https://i.brecorder.com/large/2026/10/051559557897946.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China records first shipment of gallium to the US since 2023",
+   "url": "https://www.brecorder.com/news/40454493/china-records-first-shipment-of-gallium-to-the-us-since-2023",
+   "source": "Business Recorder",
+   "published": "2026-12-20T10:00:36+00:00",
+   "summary": "China sent in November its first shipment of gallium to the United States since introducing export controls on the strategic metal in 2023, customs data showed on Sunday. China exported 505 kilograms of unwrought and wrought gallium last month, its first shipment to the US since June 2023, according to data from the Ge…",
+   "image": "https://i.brecorder.com/large/2024/12/03142100ae56a57.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Planning minister calls for ‘economic long march’, policy continuity",
+   "url": "https://www.brecorder.com/news/40454492/planning-minister-calls-for-economic-long-march-policy-continuity",
+   "source": "Business Recorder",
+   "published": "2026-12-20T09:21:33+00:00",
+   "summary": "Pakistan must embark on an economic long march focusing on exports, productivity, innovation and sustained growth rather than political confrontation, Federal Minister for Planning, Development and Special Initiatives Professor Ahsan Iqbal said here today emphasising that the country needs at least a decade of politica…",
+   "image": "https://i.brecorder.com/large/2026/12/20142040a583a62.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China's November soybean imports from Brazil fall amid weak demand",
+   "url": "https://www.brecorder.com/news/40454491/chinas-november-soybean-imports-from-brazil-fall-amid-weak-demand",
+   "source": "Business Recorder",
+   "published": "2026-12-20T08:54:48+00:00",
+   "summary": "BEIJING: China’s soybean imports from Brazil fell 35% in November from a year earlier, weighed down by weak crushing margins, sluggish feed demand and domestic customs-clearance delays, while tighter supplies in Brazil also limited shipments. Imports from Brazil fell to 3.79 million tons from 5.85 million tons in Novem…",
+   "image": "https://i.brecorder.com/large/2022/03/09100234793fe00.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Libya's Sirte Oil says new well tests at 1.97 million cubic feet of gas per day",
+   "url": "https://www.brecorder.com/news/40454489/libyas-sirte-oil-says-new-well-tests-at-197-million-cubic-feet-of-gas-per-day",
+   "source": "Business Recorder",
+   "published": "2026-12-20T08:42:28+00:00",
+   "summary": "BENGHAZI: Libya’s Sirte Oil Production and Manufacturing Company said on Sunday it had completed drilling a new well at the Al-Khair field that produced 2,466 barrels of oil and 1.97 million cubic feet of gas per day during tests. The company, a subsidiary of Libya’s National Oil Corporation, said in a statement the we…",
+   "image": "https://i.brecorder.com/large/2026/12/20134158fe8aeb7.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "IMF pressure not behind end of fuel relief scheme, funds held for future shocks: official",
@@ -487,19 +539,6 @@
    "published": "2026-12-17T09:05:09+00:00",
    "summary": "Most major Gulf stock markets advanced in early trade on Thursday, as investors digested comments from Federal Reserve officials for signals on the outlook for US interest rates, while rising maritime risks and renewed Saudi-Houthi hostilities kept geopolitical concerns in focus. Saudi Arabia’s benchmark index advanced…",
    "image": "https://i.brecorder.com/large/2026/02/17144808237803d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "European shares rebound on tech boost ahead of ECB decision",
-   "url": "https://www.brecorder.com/news/40454078/european-shares-rebound-on-tech-boost-ahead-of-ecb-decision",
-   "source": "Business Recorder",
-   "published": "2026-12-17T08:19:19+00:00",
-   "summary": "European shares bounced back from three-week lows on Thursday, lifted by tech stocks following an overnight Wall Street rally, while investors awaited the European Central Bank’s policy announcement for interest rate outlook. The focus will be on the ECB’s messaging later in the day, following a softer euro zone busine…",
-   "image": "https://i.brecorder.com/large/2026/06/091242209036178.webp",
    "topics": [
     "Economy"
    ],
