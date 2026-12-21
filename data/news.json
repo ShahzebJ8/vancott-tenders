@@ -1,15 +1,55 @@
 {
- "generated": "2026-12-21T00:24:40+00:00",
- "count": 44,
+ "generated": "2026-12-21T06:05:09+00:00",
+ "count": 49,
  "relevant_count": 13,
- "domestic_count": 17,
+ "domestic_count": 16,
  "sources": {
-  "Dawn": "ok (14)",
-  "Business Recorder": "ok (13)",
-  "The Express Tribune": "ok (4)",
+  "Dawn": "ok (15)",
+  "Business Recorder": "ok (15)",
+  "The Express Tribune": "ok (6)",
   "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Pakistan eyes Omani investment in food processing to boost exports",
+   "url": "https://www.brecorder.com/news/40454589/pakistan-eyes-omani-investment-in-food-processing-to-boost-exports",
+   "source": "Business Recorder",
+   "published": "2026-12-21T05:22:57+00:00",
+   "summary": "Pakistan is courting Omani traders and investors to buy more of its rice, meat, and produce, and to invest in domestic food processing, as Islamabad seeks to expand agricultural exports to the Gulf. The development came during a meeting between Federal Minister for Commerce Jam Kamal Khan, on his official visit to Oman…",
+   "image": "https://i.brecorder.com/large/2026/12/21102206023443f.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "IMF pushes govt for sweeping tax reforms",
+   "url": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
+   "source": "Dawn",
+   "published": "2026-12-21T04:40:56+00:00",
+   "summary": "• Fund calls for end to tax exemptions on solar panels, fertiliser • Seeks uniform GST regime across Centre and provinces • Urges equal income tax rates for salaried, non-salaried individuals • Tajir Dost scheme falls short of revenue targets, says IMF ISLAMABAD: Noting the failure of the recent Tajir Dost scheme to me…",
+   "image": "https://i.dawn.com/large/2024/05/140947274e4036e.jpg",
+   "topics": [
+    "Budget & spending",
+    "Energy & power"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Shehbaz takes 170 firms to Oman for business forum",
+   "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
+   "source": "Dawn",
+   "published": "2026-12-21T02:21:02+00:00",
+   "summary": "• PM to hold talks with Sultan Haitham bin Tariq • MoUs expected in agriculture, textiles, IT and other sectors • Representatives of 170 companies to explore export opportunities ISLAMABAD: Prime Minister Shehbaz Sharif will leave for Oman on Monday on a two-day official visit, during which several bilateral memorandum…",
+   "image": "https://i.dawn.com/large/2025/09/26190103c858b22.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Saylani’s mega AI assessment test: Governor urges youth to lead ‘IT revolution’",
    "url": "https://www.brecorder.com/news/40454510/saylanis-mega-ai-assessment-test-governor-urges-youth-to-lead-it-revolution",
@@ -60,32 +100,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "KP mulling restoring trade taxes abolished during Covid-19",
-   "url": "https://www.brecorder.com/news/40454536/kp-mulling-restoring-trade-taxes-abolished-during-covid-19",
-   "source": "Business Recorder",
-   "published": "2026-12-20T22:12:09+00:00",
-   "summary": "PESHAWAR: Steps have been initiated to address the financial difficulties facing Tehsil Municipal Administrations (TMAs) and the Metropolitan Government in Khyber Pakhtunkhwa, with a view to restoring their revenue sources and ensuring long-term financial stability. Adviser to the Governor for Local Government, Communi…",
-   "image": "https://i.brecorder.com/large/2025/01/6786d76d751ea.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "SBCA demolishes illegal structures in PECHS, FB Area",
-   "url": "https://www.brecorder.com/news/40454538/sbca-demolishes-illegal-structures-in-pechs-fb-area",
-   "source": "Business Recorder",
-   "published": "2026-12-20T22:12:09+00:00",
-   "summary": "KARACHI: The Sindh Building Control Authority (SBCA) continued its operation against illegal constructions and unauthorised additional floors across Karachi on Sunday, demolishing several unlawful structures in different districts and towns. The ongoing citywide crackdown, launched on November 26 following a deadly bui…",
-   "image": "https://i.brecorder.com/large/2025/10/68df361719fd9.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -207,30 +221,95 @@
    "domestic": true
   },
   {
-   "title": "Equities lose another 912 points on uncertainty",
-   "url": "https://www.dawn.com/news/2052015/equities-lose-another-912-points-on-uncertainty",
-   "source": "Dawn",
-   "published": "2026-12-18T03:23:28+00:00",
-   "summary": "KARACHI: Bears further tightened their grip on the Pakistan Stock Exchange (PSX) on Thursday amid intensified selling pressure and a lack of positive triggers, dragging the benchmark KSE-100 index below the 168,000 level intraday and extending losses for the fourth straight session. Topline Securities Ltd said the PSX …",
-   "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
+   "title": "PSX: selling at bourse, KSE-100 down over 300 points",
+   "url": "https://www.brecorder.com/news/40454588/psx-selling-at-bourse-kse-100-down-over-300-points",
+   "source": "Business Recorder",
+   "published": "2026-12-21T05:11:52+00:00",
+   "summary": "Selling was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding over 300 points during the opening minutes of trading on Monday. At 10:05am, the benchmark index hovered at 168,769.59, down 316.17 points or 0.19%. Selling was observed in key sectors, including automobile assemblers, …",
+   "image": "https://i.brecorder.com/large/2026/12/21101147fe51ad9.webp",
    "topics": [
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
+   "domestic": false
   },
   {
-   "title": "SBP-held foreign exchange reserves rise $231mn to $21.84bn",
-   "url": "https://www.brecorder.com/news/40454106/sbp-held-foreign-exchange-reserves-rise-231mn-to-2184bn",
+   "title": "Pakistan Refinery halts crude unit after fire at plant",
+   "url": "https://www.brecorder.com/news/40454587/pakistan-refinery-halts-crude-unit-after-fire-at-plant",
    "source": "Business Recorder",
-   "published": "2026-12-17T15:58:05+00:00",
-   "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $231 million to $21.84 billion during the week ended December 11, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $26.93 billion as of December 11, 2026. According to the SBP’s latest data, net …",
-   "image": "https://i.brecorder.com/large/2026/11/05205432b2a83aa.jpg",
+   "published": "2026-12-21T04:58:07+00:00",
+   "summary": "Pakistan Refinery Limited (PRL) has shut down its crude distillation unit and three other units after a fire broke out at its plant on Friday night. The listed refinery disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on Monday. “During the spading/isolation activity of the Crude Distillation …",
+   "image": "https://i.brecorder.com/large/2025/01/677f1d06aa1ce.jpg",
    "topics": [
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
+   "domestic": false
+  },
+  {
+   "title": "How can Pakistan turn olive oil into an industry",
+   "url": "https://www.dawn.com/news/2052737/how-can-pakistan-turn-olive-oil-into-an-industry",
+   "source": "Dawn",
+   "published": "2026-12-21T04:38:11+00:00",
+   "summary": "Pakistan’s emerging olive oil industry is entering a new phase. After years of government-backed plantation programmes and growing private investment, the challenge is to turn the expanding plantation base into a commercially viable industry capable of reducing import dependence and competing in international markets. …",
+   "image": "https://i.dawn.com/large/2026/10/2304373616647ba.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
+   "url": "https://www.brecorder.com/news/40454582/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk",
+   "source": "Business Recorder",
+   "published": "2026-12-21T03:12:49+00:00",
+   "summary": "SYDNEY: Asian share markets crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to ​underline the risk that yet higher interest rates are coming from the Federal Reserve. Concerns over the AI boom are also unlikely to ‌go away as the US House of Representatives…",
+   "image": "https://i.brecorder.com/large/2024/12/26080929b8877c5.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Dollar retreats from highs as traders prepare to stand down for holidays",
+   "url": "https://www.brecorder.com/news/40454581/dollar-retreats-from-highs-as-traders-prepare-to-stand-down-for-holidays",
+   "source": "Business Recorder",
+   "published": "2026-12-21T02:58:05+00:00",
+   "summary": "SINGAPORE: The dollar eased off recent highs in Asian trade on Monday as ‌traders prepared for the release of inflation data and central bank minutes later in the week before breaking for the Christmas holiday on Friday. The euro was up 0.2% at $1.0686, edging off a 21-month low, while against the yen , the US dollar w…",
+   "image": "https://i.brecorder.com/large/2026/12/210752196c59915.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee likely to weaken on return of oil risks, trading activity set to thin",
+   "url": "https://www.brecorder.com/news/40454579/indian-rupee-likely-to-weaken-on-return-of-oil-risks-trading-activity-set-to-thin",
+   "source": "Business Recorder",
+   "published": "2026-12-21T02:44:13+00:00",
+   "summary": "MUMBAI: The Indian rupee is set to come under pressure at the open on Monday following a resurgence in oil-related risks, ​though holiday-thinned trading volumes are likely to keep the currency largely ‌range-bound through the week. The Indian rupee is expected to open in the 92.35-92.40 range, per traders, having sett…",
+   "image": "https://i.brecorder.com/large/2026/12/21074247fb5e261.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold rises on softer dollar ahead of key US inflation data",
+   "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data",
+   "source": "Business Recorder",
+   "published": "2026-12-21T02:38:20+00:00",
+   "summary": "Gold prices rose on ‌Monday , supported by a softer dollar, while investors awaited key US inflation data due this week for clues on the Federal Reserve’s interest rate outlook. Spot gold was up 0.5% ​at $3,673.54 per ounce, as of 0154 GMT, after falling nearly 2% ​last week. US gold futures for February delivery gaine…",
+   "image": "https://i.brecorder.com/large/2026/12/21073515c7857f8.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "IMF’s quarterly review documents",
@@ -265,6 +344,45 @@
    "published": "2026-12-20T22:12:09+00:00",
    "summary": "NEW YORK: US Treasury yields edged higher on Friday as traders weighed the likely path of Federal Reserve policy, with trading volumes expected to thin out ahead of next week’s Christmas Day holiday. The Fed is expected to keep raising interest rates next year as it fights high inflation. Traders, however, are debating…",
    "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Small farmers need an ecosystem, not just subsidies",
+   "url": "https://tribune.com.pk/story/2646572/small-farmers-need-an-ecosystem-not-just-subsidies",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T15:55:26+00:00",
+   "summary": "Fragmented holdings, costly inputs and weak market linkages are the real constraints",
+   "image": null,
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan after the IMF",
+   "url": "https://tribune.com.pk/story/2646573/pakistan-after-the-imf",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T15:55:26+00:00",
+   "summary": "Better future will come only when govt imposes fiscal discipline on itself",
+   "image": null,
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "The next-door trap in Pakistan's exports",
+   "url": "https://tribune.com.pk/story/2646575/the-next-door-trap-in-pakistans-exports",
+   "source": "The Express Tribune",
+   "published": "2026-12-20T15:55:26+00:00",
+   "summary": "Kinnow escaped because it had other buyers while ghee and motorcycles did not",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -378,32 +496,6 @@
    "domestic": false
   },
   {
-   "title": "PSX modestly higher amid cautious trading",
-   "url": "https://tribune.com.pk/story/2646280/psx-modestly-higher-amid-cautious-trading",
-   "source": "The Express Tribune",
-   "published": "2026-12-18T16:17:54+00:00",
-   "summary": "KSE-100 index recovers only 186 points amid external concerns",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: KSE-100 Index gains nearly 200 points amid range-bound trading",
-   "url": "https://www.brecorder.com/news/40454231/psx-kse-100-index-gains-nearly-200-points-amid-range-bound-trading",
-   "source": "Business Recorder",
-   "published": "2026-12-18T13:17:24+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) maintained a positive trajectory on Friday, with the benchmark KSE-100 Index ending the week’s last session with a gain of nearly 200 points. The market witnessed range-bound trading during the session, fluctuating between an intra-day high of 169,403.98 and a low of 168,550.62. The be…",
-   "image": "https://i.brecorder.com/large/2023/01/05185425a0023dd.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Asia gold demand muted as price volatility, seasonal lull weigh on buying",
    "url": "https://www.brecorder.com/news/40454243/asia-gold-demand-muted-as-price-volatility-seasonal-lull-weigh-on-buying",
    "source": "Business Recorder",
@@ -453,32 +545,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
-   "url": "https://www.brecorder.com/news/40454234/yen-holds-ground-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023",
-   "source": "Business Recorder",
-   "published": "2026-12-18T05:29:10+00:00",
-   "summary": "HONG KONG: The yen strengthened from a four-month low on Friday after the Bank of Japan delivered an expected hike, while the dollar was on track for the longest winning streak in more than three years. The yen was 0.2% stronger at 161.15 per dollar to lift off its weakest point since July, but was still on track for a…",
-   "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "FBR says mandatory for companies to submit financial statements in electronically readable format",
-   "url": "https://www.dawn.com/news/2052095/fbr-says-mandatory-for-companies-to-submit-financial-statements-in-electronically-readable-format",
-   "source": "Dawn",
-   "published": "2026-12-18T03:22:09+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/01/01075801c6f8204.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
