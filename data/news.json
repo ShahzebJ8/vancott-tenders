@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-20T21:05:00+00:00",
- "count": 41,
- "relevant_count": 12,
- "domestic_count": 12,
+ "generated": "2026-12-21T00:24:40+00:00",
+ "count": 44,
+ "relevant_count": 13,
+ "domestic_count": 17,
  "sources": {
   "Dawn": "ok (14)",
   "Business Recorder": "ok (13)",
@@ -11,14 +11,79 @@
  },
  "stories": [
   {
-   "title": "IBA Karachi to develop PIA privatisation into academic case study: PM's aide",
-   "url": "https://www.brecorder.com/news/40454486/iba-karachi-to-develop-pia-privatisation-into-academic-case-study-pms-aide",
+   "title": "Saylani’s mega AI assessment test: Governor urges youth to lead ‘IT revolution’",
+   "url": "https://www.brecorder.com/news/40454510/saylanis-mega-ai-assessment-test-governor-urges-youth-to-lead-it-revolution",
    "source": "Business Recorder",
-   "published": "2026-12-20T08:01:10+00:00",
-   "summary": "The Institute of Business Administration (IBA) Karachi is developing an academic business case study on the privatisation of Pakistan International Airlines (PIA), highlighting the strategic decisions, competitive bidding and execution behind the landmark transaction. The development was shared by Adviser to the Prime …",
-   "image": "https://i.brecorder.com/large/2026/12/2013002886d4ee7.webp",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "KARACHI: Sindh Governor Syed Nehal Hashmi has said that Pakistan’s youth, equipped with modern IT skills, can help the country overcome its debt burden and achieve economic prosperity. He said Prime Minister Shehbaz Sharif had set a target of increasing Pakistan’s IT exports to USD25–30 billion by 2030. He was addressi…",
+   "image": "https://i.brecorder.com/large/2026/03/15004941c05310c.webp",
    "topics": [
-    "Procurement"
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Sharjeel greets KUJ on launch of health cards for journalists",
+   "url": "https://www.brecorder.com/news/40454511/sharjeel-greets-kuj-on-launch-of-health-cards-for-journalists",
+   "source": "Business Recorder",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "KARACHI: Sindh Senior Minister and Provincial Minister for Information, Transport and Mass Transit Sharjeel Inam Memon congratulated the Karachi Union of Journalists (KUJ) on the launch of health cards for journalists, calling it an important milestone for the journalist community. He said that journalists working in t…",
+   "image": "https://i.brecorder.com/large/2026/07/29014110e040dee.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PSA President congratulates S M Tanveer",
+   "url": "https://www.brecorder.com/news/40454513/psa-president-congratulates-s-m-tanveer",
+   "source": "Business Recorder",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "LAHORE: Pakistan Solar Association (PSA) President Adil Mahmood has congratulated S.M. Tanveer on his election as President of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI), expressing confidence that his business experience and leadership would help strengthen the country’s trade and industrial …",
+   "image": "https://i.brecorder.com/large/2026/03/04031900b70f5fa.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "‘Young people need opportunities to learn, lead and grow’",
+   "url": "https://www.brecorder.com/news/40454514/young-people-need-opportunities-to-learn-lead-and-grow",
+   "source": "Business Recorder",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "KARACHI: Bringing people from different generations and backgrounds together, the Pakistan Authors’ Network held its monthly session, with a special focus on young people, their talents, interests and aspirations. The meeting highlighted the importance of creating opportunities for young people to learn, develop new sk…",
+   "image": "https://i.brecorder.com/large/2026/09/15010918b9448b1.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "KP mulling restoring trade taxes abolished during Covid-19",
+   "url": "https://www.brecorder.com/news/40454536/kp-mulling-restoring-trade-taxes-abolished-during-covid-19",
+   "source": "Business Recorder",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "PESHAWAR: Steps have been initiated to address the financial difficulties facing Tehsil Municipal Administrations (TMAs) and the Metropolitan Government in Khyber Pakhtunkhwa, with a view to restoring their revenue sources and ensuring long-term financial stability. Adviser to the Governor for Local Government, Communi…",
+   "image": "https://i.brecorder.com/large/2025/01/6786d76d751ea.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBCA demolishes illegal structures in PECHS, FB Area",
+   "url": "https://www.brecorder.com/news/40454538/sbca-demolishes-illegal-structures-in-pechs-fb-area",
+   "source": "Business Recorder",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "KARACHI: The Sindh Building Control Authority (SBCA) continued its operation against illegal constructions and unauthorised additional floors across Karachi on Sunday, demolishing several unlawful structures in different districts and towns. The ongoing citywide crackdown, launched on November 26 following a deadly bui…",
+   "image": "https://i.brecorder.com/large/2025/10/68df361719fd9.jpg",
+   "topics": [
+    "Construction & projects"
    ],
    "relevant": true,
    "domestic": true
@@ -168,12 +233,12 @@
    "domestic": true
   },
   {
-   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-   "url": "https://www.brecorder.com/news/40454574/ukraine-secures-315-billion-from-canada-for-2027-budget-zelenskiy-says",
+   "title": "IMF’s quarterly review documents",
+   "url": "https://www.brecorder.com/news/40454522/imfs-quarterly-review-documents",
    "source": "Business Recorder",
-   "published": "2026-12-20T20:42:38+00:00",
-   "summary": "President Volodymyr Zelenskiy thanked Canada on Sunday for a decision that he said would enable Ukraine to secure around $3.15 billion in support for its 2027 budget. “This is truly substantial and just support that helps our people cope with the consequences of the war and ensures that our state continues to function …",
-   "image": "https://i.brecorder.com/large/2026/12/210137056b54441.webp",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "EDITORIAL: The International Monetary Fund (IMF) uploaded its staff-level agreement on the fourth quarterly review of the Extended Fund Facility and the third review of the Resilience and Sustainability Facility Friday past, and cautioned Pakistan that “sustained implementation of the structural reforms would be critic…",
+   "image": "https://i.brecorder.com/large/2022/11/07132254751b94e.jpg",
    "topics": [
     "Budget & spending"
    ],
@@ -181,12 +246,25 @@
    "domestic": false
   },
   {
-   "title": "US Senate passes chip export restrictions in wake of Nvidia scandal",
-   "url": "https://www.brecorder.com/news/40454507/us-senate-passes-chip-export-restrictions-in-wake-of-nvidia-scandal",
+   "title": "Took a long time coming",
+   "url": "https://www.brecorder.com/news/40454523/took-a-long-time-coming",
    "source": "Business Recorder",
-   "published": "2026-12-20T16:45:02+00:00",
-   "summary": "WASHINGTON: US senators on Sunday passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal, risking retaliation from China and a fresh flare-up in trade tensions between the two powers. The legislation has also raised concerns among Washington’s allies, some of which would be af…",
-   "image": "https://i.brecorder.com/large/2023/08/64ebd1698bfcc.jpg",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "EDITORIAL: FBR (Federal Board of Revenue) is finally bringing financial visibility to the growing crypto assets market in Pakistan. The tax authority has amended income tax rules to bring crypto assets and other digital financial assets into the formal tax and reporting system. The Common Reporting Standard will now go…",
+   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "US yields edge up as traders weigh Fed hike path before holiday lull",
+   "url": "https://www.brecorder.com/news/40454553/us-yields-edge-up-as-traders-weigh-fed-hike-path-before-holiday-lull",
+   "source": "Business Recorder",
+   "published": "2026-12-20T22:12:09+00:00",
+   "summary": "NEW YORK: US Treasury yields edged higher on Friday as traders weighed the likely path of Federal Reserve policy, with trading volumes expected to thin out ahead of next week’s Christmas Day holiday. The Fed is expected to keep raising interest rates next year as it fights high inflation. Traders, however, are debating…",
+   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
    "topics": [
     "Economy"
    ],
@@ -234,19 +312,6 @@
    "domestic": false
   },
   {
-   "title": "Planning minister calls for ‘economic long march’, policy continuity",
-   "url": "https://www.brecorder.com/news/40454492/planning-minister-calls-for-economic-long-march-policy-continuity",
-   "source": "Business Recorder",
-   "published": "2026-12-20T09:21:33+00:00",
-   "summary": "Pakistan must embark on an economic long march focusing on exports, productivity, innovation and sustained growth rather than political confrontation, Federal Minister for Planning, Development and Special Initiatives Professor Ahsan Iqbal said here today emphasising that the country needs at least a decade of politica…",
-   "image": "https://i.brecorder.com/large/2026/12/20142040a583a62.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "China's November soybean imports from Brazil fall amid weak demand",
    "url": "https://www.brecorder.com/news/40454491/chinas-november-soybean-imports-from-brazil-fall-amid-weak-demand",
    "source": "Business Recorder",
@@ -257,19 +322,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Libya's Sirte Oil says new well tests at 1.97 million cubic feet of gas per day",
-   "url": "https://www.brecorder.com/news/40454489/libyas-sirte-oil-says-new-well-tests-at-197-million-cubic-feet-of-gas-per-day",
-   "source": "Business Recorder",
-   "published": "2026-12-20T08:42:28+00:00",
-   "summary": "BENGHAZI: Libya’s Sirte Oil Production and Manufacturing Company said on Sunday it had completed drilling a new well at the Al-Khair field that produced 2,466 barrels of oil and 1.97 million cubic feet of gas per day during tests. The company, a subsidiary of Libya’s National Oil Corporation, said in a statement the we…",
-   "image": "https://i.brecorder.com/large/2026/12/20134158fe8aeb7.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -297,19 +349,6 @@
     "Economy"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Inflation to rise further",
-   "url": "https://www.brecorder.com/news/40454404/inflation-to-rise-further",
-   "source": "Business Recorder",
-   "published": "2026-12-19T21:19:18+00:00",
-   "summary": "EDITORIAL: Asian Development Bank (ADB) retained Pakistan’s growth rate at 3.7 percent and raised the inflation forecast to 9 percent from the earlier projection of 8.3 percent. The growth forecast remains in synch with the projection by the World Bank; however, it is 0.2 percentage points higher than the forecast by t…",
-   "image": "https://i.brecorder.com/large/2026/05/04012950ee8c5a2.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
