@@ -1,21 +1,73 @@
 {
- "generated": "2026-12-21T14:58:34+00:00",
- "count": 44,
- "relevant_count": 10,
- "domestic_count": 12,
+ "generated": "2026-12-21T22:25:18+00:00",
+ "count": 43,
+ "relevant_count": 12,
+ "domestic_count": 16,
  "sources": {
-  "Dawn": "ok (13)",
-  "Business Recorder": "ok (18)",
+  "Dawn": "ok (12)",
+  "Business Recorder": "ok (16)",
   "The Express Tribune": "ok (5)",
-  "ARY News": "ok (5)"
+  "ARY News": "ok (4)"
  },
  "stories": [
+  {
+   "title": "HPHL invests Rs8bn more in Mega Motor",
+   "url": "https://www.brecorder.com/news/40454740/hphl-invests-rs8bn-more-in-mega-motor",
+   "source": "Business Recorder",
+   "published": "2026-12-21T21:20:40+00:00",
+   "summary": "KARACHI: Hub Power Holdings Limited (HPHL), a wholly-owned subsidiary of The Hub Power Company Limited (Hubco), has invested an additional Rs8 billion in Mega Motor Company (Private) Limited (MMCPL) to support the funding requirements of its New Energy Vehicle assembly project in Pakistan. In a material information dis…",
+   "image": "https://i.brecorder.com/large/2024/02/200841249c53bac.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Five industrial sectors: FBR expands authorised surveillance vendors",
+   "url": "https://www.brecorder.com/news/40454746/five-industrial-sectors-fbr-expands-authorised-surveillance-vendors",
+   "source": "Business Recorder",
+   "published": "2026-12-21T21:20:40+00:00",
+   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has revised the list of authorised vendors for the installation, testing and maintenance of electronic video-surveillance systems to monitor production activities in five industrial sectors, expanding the list from four to eight companies . In this regard, the FBR issued Sa…",
+   "image": "https://i.brecorder.com/large/2024/12/6774568f42359.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Rs42.5bn free medical treatment provided in Punjab",
+   "url": "https://www.brecorder.com/news/40454753/rs425bn-free-medical-treatment-provided-in-punjab",
+   "source": "Business Recorder",
+   "published": "2026-12-21T21:20:40+00:00",
+   "summary": "LAHORE: The government is committed to providing the public with high-quality healthcare facilities. To date, free medical treatment worth over 42.5 billion rupees has been provided to patients under the specialized health programmes across selected hospitals. Thanks to the Chief Minister of Punjab’s special healthcare…",
+   "image": "https://i.brecorder.com/large/2026/04/040226160c2321d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Sindh Assembly concerned over poor school facilities",
+   "url": "https://www.brecorder.com/news/40454703/sindh-assembly-concerned-over-poor-school-facilities",
+   "source": "Business Recorder",
+   "published": "2026-12-21T21:20:39+00:00",
+   "summary": "KARACHI: The Sindh Assembly on Monday took up the poor condition of local government schools in Karachi, with members raising questions about the availability of free textbooks and basic facilities, including furniture, electricity and washrooms. The government informed the House that 672 schools were being run by loca…",
+   "image": "https://i.brecorder.com/large/2026/09/10014313ec3db34.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Rupee records gain against US dollar",
    "url": "https://www.brecorder.com/news/40454632/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
-   "published": "2026-12-21T12:33:41+00:00",
-   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Monday. At close, the local currency settled at 276.16, a gain of Re0.01, against the greenback. During the previous week, the Pakistani rupee extended its marginal gain against the US dollar for another week, appreciating…",
+   "published": "2026-12-21T16:12:16+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Monday. At close, the local currency settled at 276.16, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/SA8KFjVHJI #sbpexchangerate pic.twitter.com/kmIyhESgmS — SBP (@StateBa…",
    "image": "https://i.brecorder.com/large/2026/02/11003537fdb8fce.webp",
    "topics": [
     "Economy"
@@ -24,12 +76,12 @@
    "domestic": true
   },
   {
-   "title": "Reko Diq setback: What does Barrick's force majeure mean for Pakistan?",
-   "url": "https://www.brecorder.com/news/40454625/reko-diq-setback-what-does-barricks-force-majeure-mean-for-pakistan",
-   "source": "Business Recorder",
-   "published": "2026-12-21T11:35:37+00:00",
-   "summary": "Barrick Mining’s decision to declare force majeure at Pakistan’s Reko Diq copper-gold project in Balochistan could be a significant setback for the country’s ambitions to turn its mineral wealth into a major source of foreign investment, export earnings, and economic growth. While the move does not mean Barrick is aban…",
-   "image": "https://i.brecorder.com/large/2026/11/141356306aa3e04.webp",
+   "title": "Pakistani firm among 47 entities, individuals added to US export blacklist",
+   "url": "https://tribune.com.pk/story/2646722/pakistani-firm-among-47-entities-individuals-added-to-us-export-blacklist",
+   "source": "The Express Tribune",
+   "published": "2026-12-21T14:32:35+00:00",
+   "summary": "The largest group of additions targets entities dealing with advanced computing, artificial intelligence supply chains",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -169,16 +221,29 @@
    "domestic": true
   },
   {
-   "title": "Kolkata appoint Stokes as captain for IPL 2027",
-   "url": "https://www.brecorder.com/news/40454642/kolkata-appoint-stokes-as-captain-for-ipl-2027",
+   "title": "Attock Refinery Limited",
+   "url": "https://www.brecorder.com/news/40454687/attock-refinery-limited",
    "source": "Business Recorder",
-   "published": "2026-12-21T14:46:11+00:00",
-   "summary": "Former England all-rounder Ben Stokes will captain Kolkata Knight Riders in the 2027 Indian Premier League, the three-time champions announced on Monday. Stokes, who has retired from international cricket, last played in the IPL in 2023 and was bought by KKR for 140 million rupees ($1.51 million) at last week’s auction…",
-   "image": "https://i.brecorder.com/large/2026/06/10194845ebf9605.webp",
+   "published": "2026-12-21T21:28:52+00:00",
+   "summary": "Attock Refinery Limited (PSX: ATRL) is Pakistan’s oldest petroleum refinery, with operations dating back to 1922. Incorporated in 1978 and converted into a public limited company in 1979, ATRL is a subsidiary of The Attock Oil Company Limited, England, and part of the vertically integrated Attock Group. Its refinery co…",
+   "image": "https://i.brecorder.com/large/2026/02/0609585959b2e3c.webp",
    "topics": [
-    "Economy"
+    "Budget & spending"
    ],
-   "relevant": false,
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Tax burden to deepen",
+   "url": "https://www.brecorder.com/news/40454686/tax-burden-to-deepen",
+   "source": "Business Recorder",
+   "published": "2026-12-21T21:20:39+00:00",
+   "summary": "High taxation continues to bite the formal taxpayer, with no respite in sight. The IMF, in its latest staff-level report, has once again emphasised the need for broad-based tax reforms, as another scheme to collect taxes from traders has failed, while efforts to collect income tax on agriculture have yet to yield resul…",
+   "image": "https://i.brecorder.com/large/2024/09/66d7c0bc97fd6.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
@@ -218,19 +283,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "India's November infrastructure output rises 4.5% on-year, slowest pace in six months",
-   "url": "https://www.brecorder.com/news/40454635/indias-november-infrastructure-output-rises-45-on-year-slowest-pace-in-six-months",
-   "source": "Business Recorder",
-   "published": "2026-12-21T12:35:07+00:00",
-   "summary": "NEW DELHI: India’s infrastructure output rose 4.5% year-on-year in November, its slowest pace in six months, due mainly to a drop in fertilizer, cement and natural gas output, government data showed on Monday. The index, which tracks activity across nine sectors and makes up about a third of the country’s industrial pr…",
-   "image": "https://i.brecorder.com/large/2026/08/15113701cd63d8b.gif",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -403,45 +455,6 @@
    "domestic": false
   },
   {
-   "title": "Indian rupee likely to weaken on return of oil risks, trading activity set to thin",
-   "url": "https://www.brecorder.com/news/40454579/indian-rupee-likely-to-weaken-on-return-of-oil-risks-trading-activity-set-to-thin",
-   "source": "Business Recorder",
-   "published": "2026-12-21T02:44:13+00:00",
-   "summary": "MUMBAI: The Indian rupee is set to come under pressure at the open on Monday following a resurgence in oil-related risks, ​though holiday-thinned trading volumes are likely to keep the currency largely ‌range-bound through the week. The Indian rupee is expected to open in the 92.35-92.40 range, per traders, having sett…",
-   "image": "https://i.brecorder.com/large/2026/12/21074247fb5e261.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold rises on softer dollar ahead of key US inflation data",
-   "url": "https://www.brecorder.com/news/40454577/gold-rises-on-softer-dollar-ahead-of-key-us-inflation-data",
-   "source": "Business Recorder",
-   "published": "2026-12-21T02:38:20+00:00",
-   "summary": "Gold prices rose on ‌Monday , supported by a softer dollar, while investors awaited key US inflation data due this week for clues on the Federal Reserve’s interest rate outlook. Spot gold was up 0.5% ​at $3,673.54 per ounce, as of 0154 GMT, after falling nearly 2% ​last week. US gold futures for February delivery gaine…",
-   "image": "https://i.brecorder.com/large/2026/12/21073515c7857f8.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Small farmers need an ecosystem, not just subsidies",
-   "url": "https://tribune.com.pk/story/2646572/small-farmers-need-an-ecosystem-not-just-subsidies",
-   "source": "The Express Tribune",
-   "published": "2026-12-20T15:55:26+00:00",
-   "summary": "Fragmented holdings, costly inputs and weak market linkages are the real constraints",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "The next-door trap in Pakistan's exports",
    "url": "https://tribune.com.pk/story/2646575/the-next-door-trap-in-pakistans-exports",
    "source": "The Express Tribune",
@@ -495,19 +508,6 @@
    "domestic": false
   },
   {
-   "title": "Textile exports rise 7.21pc YoY in first five months of FY27",
-   "url": "https://www.dawn.com/news/2052093/textile-exports-rise-721pc-yoy-in-first-five-months-of-fy27",
-   "source": "Dawn",
-   "published": "2026-12-18T03:15:24+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2023/06/14084502c3bf0ba.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Shrimp export target set at $107.5m",
    "url": "https://tribune.com.pk/story/2643213/shrimp-export-target-set-at-1075m",
    "source": "The Express Tribune",
@@ -526,7 +526,7 @@
    "source": "ARY News",
    "published": null,
    "summary": "Pakistan’s energy sector circular debt reaches Rs5,306bn, says IMF",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/09/IMF-1.jpg",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/09/IMF-1.jpg",
    "topics": [
     "Budget & spending"
    ],
@@ -539,7 +539,7 @@
    "source": "ARY News",
    "published": null,
    "summary": "Pakistan assures IMF no new tax amnesty and special concessions",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/05/IMF-seeks-higher-taxes-on-solar-panels.jpg.jpeg",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/05/IMF-seeks-higher-taxes-on-solar-panels.jpg.jpeg",
    "topics": [
     "Budget & spending"
    ],
@@ -552,7 +552,7 @@
    "source": "ARY News",
    "published": null,
    "summary": "Pakistan moves to export another 200,000 tons of sugar",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/01/Sugar-Sector-de-regulation-on-IMF-demand.jpg.jpeg",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/01/Sugar-Sector-de-regulation-on-IMF-demand.jpg.jpeg",
    "topics": [
     "Economy"
    ],
@@ -565,20 +565,7 @@
    "source": "ARY News",
    "published": null,
    "summary": "SBP brings 550 datasets from 170 agencies under one digital platform",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/12/State-Bank-of-Pakistan.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: Stock closes lower as KSE-100 index declines over 900 points",
-   "url": "https://arynews.tv/psx-stock-closes-lower-as-kse-100-index-declines-over-900-points",
-   "source": "ARY News",
-   "published": null,
-   "summary": "PSX: Stock closes lower as KSE-100 index declines over 900 points",
-   "image": "https://static.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks.jpg",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/State-Bank-of-Pakistan.jpg",
    "topics": [
     "Economy"
    ],
