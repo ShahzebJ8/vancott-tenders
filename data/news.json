@@ -1,15 +1,41 @@
 {
- "generated": "2026-12-21T22:25:18+00:00",
- "count": 43,
- "relevant_count": 12,
+ "generated": "2026-12-22T03:30:45+00:00",
+ "count": 42,
+ "relevant_count": 11,
  "domestic_count": 16,
  "sources": {
-  "Dawn": "ok (12)",
-  "Business Recorder": "ok (16)",
+  "Dawn": "ok (13)",
+  "Business Recorder": "ok (17)",
   "The Express Tribune": "ok (5)",
   "ARY News": "ok (4)"
  },
  "stories": [
+  {
+   "title": "Islamabad seeks preferential access to Chinese market",
+   "url": "https://www.dawn.com/news/2052969/islamabad-seeks-preferential-access-to-chinese-market",
+   "source": "Dawn",
+   "published": "2026-12-22T03:17:47+00:00",
+   "summary": "• Ahsan Iqbal says Pakistan wants to become China’s manufacturing and export partner, not just a market for its products • Reaffirms commitment to full security for Chinese workers and professionals ISLAMABAD: Reiterating its commitment to providing full security to Chinese workers and professionals, Pakistan on Monday…",
+   "image": "https://i.dawn.com/large/2025/12/2611054852b4ef4.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Govt relies on exports to bail out cane growers",
+   "url": "https://www.dawn.com/news/2052941/govt-relies-on-exports-to-bail-out-cane-growers",
+   "source": "Dawn",
+   "published": "2026-12-22T02:51:17+00:00",
+   "summary": "• ECC approves export of extra 500,000 tonnes of sugar • State-owned TCP to buy 1m tonnes from mills, borrow Rs120bn against govt credit limit • Move comes weeks after policy to deregulate the sugar sector ISLAMABAD: Within weeks after announcing ‘National Policy for Deregulation of Sugar Sector’, the government on Mon…",
+   "image": "https://i.dawn.com/large/2026/01/27075607ef7c33b.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "HPHL invests Rs8bn more in Mega Motor",
    "url": "https://www.brecorder.com/news/40454740/hphl-invests-rs8bn-more-in-mega-motor",
@@ -45,19 +71,6 @@
    "image": "https://i.brecorder.com/large/2026/04/040226160c2321d.webp",
    "topics": [
     "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Sindh Assembly concerned over poor school facilities",
-   "url": "https://www.brecorder.com/news/40454703/sindh-assembly-concerned-over-poor-school-facilities",
-   "source": "Business Recorder",
-   "published": "2026-12-21T21:20:39+00:00",
-   "summary": "KARACHI: The Sindh Assembly on Monday took up the poor condition of local government schools in Karachi, with members raising questions about the availability of free textbooks and basic facilities, including furniture, electricity and washrooms. The government informed the House that 672 schools were being run by loca…",
-   "image": "https://i.brecorder.com/large/2026/09/10014313ec3db34.webp",
-   "topics": [
-    "Energy & power"
    ],
    "relevant": false,
    "domestic": true
@@ -207,26 +220,12 @@
    "domestic": true
   },
   {
-   "title": "Short-term inflation rises 8.78pc on higher food, energy prices",
-   "url": "https://www.dawn.com/news/2052126/short-term-inflation-rises-878pc-on-higher-food-energy-prices",
-   "source": "Dawn",
-   "published": "2026-12-18T10:31:38+00:00",
-   "summary": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), rose by 8.78 per cent year-on-year in the week ending Dec 17, driven largely by higher prices of wheat flour, liquefied petroleum gas, electricity and meat, official data showed on Friday. The annual SPI inflation rate, however, eased from 9.…",
-   "image": "https://i.dawn.com/large/2026/05/1107185645b1afd.webp",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Attock Refinery Limited",
-   "url": "https://www.brecorder.com/news/40454687/attock-refinery-limited",
+   "title": "IMF approves $2 billion loan arrangement for Senegal",
+   "url": "https://www.brecorder.com/news/40454760/imf-approves-2-billion-loan-arrangement-for-senegal",
    "source": "Business Recorder",
-   "published": "2026-12-21T21:28:52+00:00",
-   "summary": "Attock Refinery Limited (PSX: ATRL) is Pakistan’s oldest petroleum refinery, with operations dating back to 1922. Incorporated in 1978 and converted into a public limited company in 1979, ATRL is a subsidiary of The Attock Oil Company Limited, England, and part of the vertically integrated Attock Group. Its refinery co…",
-   "image": "https://i.brecorder.com/large/2026/02/0609585959b2e3c.webp",
+   "published": "2026-12-22T03:07:40+00:00",
+   "summary": "The International ​Monetary Fund’s ‌ board on ​Monday ​approved a 36-month, $2 ⁠billion ​lending ​arrangement for Senegal, allowing ​the ​West African country ‌to ⁠immediately access about $365.6 ​million, ​the ⁠IMF said.",
+   "image": "https://i.brecorder.com/large/2026/12/22080612b3f50a8.webp",
    "topics": [
     "Budget & spending"
    ],
@@ -234,16 +233,55 @@
    "domestic": false
   },
   {
-   "title": "Tax burden to deepen",
-   "url": "https://www.brecorder.com/news/40454686/tax-burden-to-deepen",
+   "title": "Indian rupee weighed down by fading inflows, oil pressures and waning momentum",
+   "url": "https://www.brecorder.com/news/40454757/indian-rupee-weighed-down-by-fading-inflows-oil-pressures-and-waning-momentum",
    "source": "Business Recorder",
-   "published": "2026-12-21T21:20:39+00:00",
-   "summary": "High taxation continues to bite the formal taxpayer, with no respite in sight. The IMF, in its latest staff-level report, has once again emphasised the need for broad-based tax reforms, as another scheme to collect taxes from traders has failed, while efforts to collect income tax on agriculture have yet to yield resul…",
-   "image": "https://i.brecorder.com/large/2024/09/66d7c0bc97fd6.jpg",
+   "published": "2026-12-22T02:59:12+00:00",
+   "summary": "MUMBAI: The Indian rupee is losing support that had powered its recent rally , with equity inflows losing steam, oil prices coming ​under pressure and bullish momentum beginning to fade. The Indian rupee is ‌expected to open marginally weaker at 92.40 to the dollar on Tuesday, per traders, having settled at 92.37 on Mo…",
+   "image": "https://i.brecorder.com/large/2026/12/220758130c8e3d5.webp",
    "topics": [
-    "Budget & spending"
+    "Economy"
    ],
-   "relevant": true,
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Asian shares drift as US chip curb sours AI mood",
+   "url": "https://www.brecorder.com/news/40454756/asian-shares-drift-as-us-chip-curb-sours-ai-mood",
+   "source": "Business Recorder",
+   "published": "2026-12-22T02:56:44+00:00",
+   "summary": "HONG KONG: Asian shares weakened on ​Tuesday as worries about the AI trade returned after the US House of Representatives approved ‌broad chip export-control legislation, while thin trading ahead of the holiday kept moves small. MSCI’s broadest index of Asia-Pacific shares outside Japan was down 0.8%, pulling back from…",
+   "image": "https://i.brecorder.com/large/2026/12/220754285f45207.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Dollar holds ground ahead of key US inflation reading",
+   "url": "https://www.brecorder.com/news/40454755/dollar-holds-ground-ahead-of-key-us-inflation-reading",
+   "source": "Business Recorder",
+   "published": "2026-12-22T02:53:45+00:00",
+   "summary": "SINGAPORE: The US dollar steadied on Tuesday after a bout of ​profit-taking, holding within striking distance of a 21-month top as investors stayed bullish on the near-term prospects for ‌the currency ahead of a key inflation reading due later in the week. Currencies were largely rangebound in early Asian trade as mark…",
+   "image": "https://i.brecorder.com/large/2026/12/22075115cadc251.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Oil holds steady as Middle East risks offset rising supply",
+   "url": "https://www.brecorder.com/news/40454754/oil-holds-steady-as-middle-east-risks-offset-rising-supply",
+   "source": "Business Recorder",
+   "published": "2026-12-22T02:50:22+00:00",
+   "summary": "Oil prices were steady on Tuesday as ship attacks in the Strait of Hormuz were balanced by a surge in Saudi crude exports , ​which hit their highest since February. Brent crude futures rose 12 cents, ‌or 0.13%, to $90.73 a barrel by 0100 GMT, while US West Texas Intermediate crude futures rose 2 cents, or 0.02%, to $81…",
+   "image": "https://i.brecorder.com/large/2026/09/23074917357c51e.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
@@ -253,19 +291,6 @@
    "published": "2026-12-21T14:29:38+00:00",
    "summary": "BEIJING: China vowed on Monday to take “resolute measures” after US senators passed three bills aimed at tightening controls on chip exports in the wake of the Nvidia scandal. The legislation, which could lead to a fresh flare-up in trade tensions between the world’s top two economies, has also raised concerns among Wa…",
    "image": "https://i.brecorder.com/large/2023/08/64ebd1698bfcc.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: KSE-100 sheds over 1% as Reko Diq force majeure weighs on sentiment",
-   "url": "https://www.brecorder.com/news/40454588/psx-kse-100-sheds-over-1-as-reko-diq-force-majeure-weighs-on-sentiment",
-   "source": "Business Recorder",
-   "published": "2026-12-21T14:26:18+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) witnessed a bearish trading session on Monday, with the benchmark KSE-100 Index shedding over 1% as investor sentiment remained under pressure amid concerns surrounding Barrick Mining Corporation’s force majeure announcement for the crucial Reko Diq copper-gold project. The benchmark i…",
-   "image": "https://i.brecorder.com/large/2026/12/21101147fe51ad9.webp",
    "topics": [
     "Economy"
    ],
@@ -403,51 +428,12 @@
    "domestic": false
   },
   {
-   "title": "South Korean shares rise more than 2% as chipmakers jump",
-   "url": "https://www.brecorder.com/news/40454594/south-korean-shares-rise-more-than-2-as-chipmakers-jump",
-   "source": "Business Recorder",
-   "published": "2026-12-21T06:25:47+00:00",
-   "summary": "SEOUL: Round-up of South Korean financial markets: South Korean shares rose more than 2% on Monday, led by gains in chipmakers on strong exports. The benchmark KOSPI was up 116.11 points, or 2.25%, at 5,266.59 as of 0448 GMT, hitting its highest intraday level since December 10. South Korea’s exports surged 83.5% in th…",
-   "image": "https://i.brecorder.com/large/2024/09/2410065632f72c3.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX tumbles 1,812 points amid Reko Diq project uncertainty",
    "url": "https://tribune.com.pk/story/2646676/selling-pressure-drags-kse-100-down-by-more-than-1000-points",
    "source": "The Express Tribune",
    "published": "2026-12-21T04:22:59+00:00",
    "summary": "KSE-100 settles at 167,273 points as investor confidence weakens over Barrick Holdings’ formal Notice of Force Majeure",
    "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Shares rise in Asia, inflation and Nvidia remain a risk",
-   "url": "https://www.brecorder.com/news/40454582/shares-rise-in-asia-inflation-and-nvidia-remain-a-risk",
-   "source": "Business Recorder",
-   "published": "2026-12-21T03:12:49+00:00",
-   "summary": "SYDNEY: Asian share markets crept higher on Monday to track gains on Wall Street, though a key US inflation report due this week is likely to ​underline the risk that yet higher interest rates are coming from the Federal Reserve. Concerns over the AI boom are also unlikely to ‌go away as the US House of Representatives…",
-   "image": "https://i.brecorder.com/large/2024/12/26080929b8877c5.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Dollar retreats from highs as traders prepare to stand down for holidays",
-   "url": "https://www.brecorder.com/news/40454581/dollar-retreats-from-highs-as-traders-prepare-to-stand-down-for-holidays",
-   "source": "Business Recorder",
-   "published": "2026-12-21T02:58:05+00:00",
-   "summary": "SINGAPORE: The dollar eased off recent highs in Asian trade on Monday as ‌traders prepared for the release of inflation data and central bank minutes later in the week before breaking for the Christmas holiday on Friday. The euro was up 0.2% at $1.0686, edging off a 21-month low, while against the yen , the US dollar w…",
-   "image": "https://i.brecorder.com/large/2026/12/210752196c59915.webp",
    "topics": [
     "Economy"
    ],
