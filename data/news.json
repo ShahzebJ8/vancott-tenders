@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-22T17:54:04+00:00",
- "count": 40,
- "relevant_count": 13,
- "domestic_count": 12,
+ "generated": "2026-12-22T22:47:11+00:00",
+ "count": 41,
+ "relevant_count": 14,
+ "domestic_count": 11,
  "sources": {
   "Dawn": "ok (10)",
   "Business Recorder": "ok (16)",
@@ -34,19 +34,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "New provinces: Govt to make decision after consultations, says interior minister",
-   "url": "https://www.brecorder.com/news/40454801/new-provinces-govt-to-make-decision-after-consultations-says-interior-minister",
-   "source": "Business Recorder",
-   "published": "2026-12-22T08:45:32+00:00",
-   "summary": "Interior Minister Mohsin Naqvi has said that any decision regarding the creation of new provinces will be taken after consultations and in the best interest of the country. Speaking to the media during a visit to the under-construction convention and expo centre in Islamabad early Tuesday, Naqvi said he met President A…",
-   "image": "https://i.ytimg.com/vi/O1wjphIL92c/maxresdefault.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -166,6 +153,34 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
+   "url": "https://www.brecorder.com/news/40454895/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy",
+   "source": "Business Recorder",
+   "published": "2026-12-22T20:06:24+00:00",
+   "summary": "The International Monetary Fund on Tuesday approved about $1.6 billion in fresh funding for Ukraine as intensifying Russian attacks on infrastructure put further strain on the country’s economy. The IMF’s executive board completed the second and third reviews of Ukraine’s four-year lending program, bringing total disbu…",
+   "image": "https://i.brecorder.com/large/2026/12/230104395ea11fd.webp",
+   "topics": [
+    "Budget & spending",
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSO says storage capacity, nationwide network helped sustain fuel supplies amid Middle East crisis",
+   "url": "https://www.brecorder.com/news/40454834/pso-says-storage-capacity-nationwide-network-helped-sustain-fuel-supplies-amid-middle-east-crisis",
+   "source": "Business Recorder",
+   "published": "2026-12-22T18:25:03+00:00",
+   "summary": "Pakistan State Oil (PSO) said its 1.2 million metric tons of storage capacity, procurement capabilities, and nationwide distribution network helped maintain uninterrupted petroleum supplies during the Middle East crisis, cushioning the country against disruptions to imports through the Strait of Hormuz and ensuring fue…",
+   "image": "https://i.brecorder.com/large/2026/12/22230433cc8085c.webp",
+   "topics": [
+    "Procurement",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "Chip stocks fall on US bill to tighten China exports",
