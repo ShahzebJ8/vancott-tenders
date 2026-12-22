@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-22T10:42:42+00:00",
- "count": 31,
- "relevant_count": 8,
- "domestic_count": 4,
+ "generated": "2026-12-22T17:54:04+00:00",
+ "count": 40,
+ "relevant_count": 13,
+ "domestic_count": 12,
  "sources": {
-  "Dawn": "error: RuntimeError",
-  "Business Recorder": "ok (18)",
+  "Dawn": "ok (10)",
+  "Business Recorder": "ok (16)",
   "The Express Tribune": "ok (4)",
   "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Rupee registers gain against US dollar",
+   "url": "https://www.brecorder.com/news/40454815/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-22T14:24:53+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Tuesday. At close, the local currency settled at 276.15, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/GcPoHUfSMl #sbpexchangerate pic.twitter.com/ZyTVpE95XP — SBP (@StateB…",
+   "image": "https://i.brecorder.com/large/2026/12/22075115cadc251.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Pakistan assembles 24.64m mobile phones in 11 months, nearly six times imports",
    "url": "https://www.brecorder.com/news/40454803/pakistan-assembles-2464m-mobile-phones-in-11-months-nearly-six-times-imports",
@@ -37,16 +50,108 @@
    "domestic": true
   },
   {
-   "title": "E-commerce giant Alibaba seeks to bring more Pakistani manufacturers onto global platform",
-   "url": "https://www.brecorder.com/news/40454793/e-commerce-giant-alibaba-seeks-to-bring-more-pakistani-manufacturers-onto-global-platform",
-   "source": "Business Recorder",
-   "published": "2026-12-22T08:14:23+00:00",
-   "summary": "Chinese e-commerce giant Alibaba is seeking to bring more Pakistani manufacturers and exporters onto its global business-to-business (B2B) e-commerce platform, encouraging local businesses, particularly small and medium enterprises (SMEs), to tap into international markets and expand their export opportunities. The rem…",
-   "image": "https://i.brecorder.com/large/2026/12/221312455fbeecd.webp",
+   "title": "Islamabad seeks preferential access to Chinese market",
+   "url": "https://www.dawn.com/news/2052969/islamabad-seeks-preferential-access-to-chinese-market",
+   "source": "Dawn",
+   "published": "2026-12-22T03:17:47+00:00",
+   "summary": "• Ahsan Iqbal says Pakistan wants to become China’s manufacturing and export partner, not just a market for its products • Reaffirms commitment to full security for Chinese workers and professionals ISLAMABAD: Reiterating its commitment to providing full security to Chinese workers and professionals, Pakistan on Monday…",
+   "image": "https://i.dawn.com/large/2025/12/2611054852b4ef4.webp",
    "topics": [
     "Economy"
    ],
    "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Govt relies on exports to bail out cane growers",
+   "url": "https://www.dawn.com/news/2052941/govt-relies-on-exports-to-bail-out-cane-growers",
+   "source": "Dawn",
+   "published": "2026-12-22T02:51:17+00:00",
+   "summary": "• ECC approves export of extra 500,000 tonnes of sugar • State-owned TCP to buy 1m tonnes from mills, borrow Rs120bn against govt credit limit • Move comes weeks after policy to deregulate the sugar sector ISLAMABAD: Within weeks after announcing ‘National Policy for Deregulation of Sugar Sector’, the government on Mon…",
+   "image": "https://i.dawn.com/large/2026/01/27075607ef7c33b.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "IMF pushes govt for sweeping tax reforms",
+   "url": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms",
+   "source": "Dawn",
+   "published": "2026-12-21T04:40:56+00:00",
+   "summary": "• Fund calls for end to tax exemptions on solar panels, fertiliser • Seeks uniform GST regime across Centre and provinces • Urges equal income tax rates for salaried, non-salaried individuals • Tajir Dost scheme falls short of revenue targets, says IMF ISLAMABAD: Noting the failure of the recent Tajir Dost scheme to me…",
+   "image": "https://i.dawn.com/large/2024/05/140947274e4036e.jpg",
+   "topics": [
+    "Budget & spending",
+    "Energy & power"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Shehbaz takes 170 firms to Oman for business forum",
+   "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
+   "source": "Dawn",
+   "published": "2026-12-21T02:21:02+00:00",
+   "summary": "• PM to hold talks with Sultan Haitham bin Tariq • MoUs expected in agriculture, textiles, IT and other sectors • Representatives of 170 companies to explore export opportunities ISLAMABAD: Prime Minister Shehbaz Sharif will leave for Oman on Monday on a two-day official visit, during which several bilateral memorandum…",
+   "image": "https://i.dawn.com/large/2025/09/26190103c858b22.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Islamic Development Bank approves $92.7m grid loan",
+   "url": "https://www.dawn.com/news/2052510/islamic-development-bank-approves-927m-grid-loan",
+   "source": "Dawn",
+   "published": "2026-12-20T02:35:15+00:00",
+   "summary": "ISLAMABAD: The Islamic Development Bank (IsDB) has approved $92.7 million in financing for the grid stability enhancement project, which would strengthen Pakistan’s energy security by improving transmission reliability and efficiency, helping the grid meet growing demand and integrate more renewable energy. The project…",
+   "image": "https://i.dawn.com/large/2023/06/04083210db45a79.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Competition Commission of Pakistan proposes aviation reform roadmap",
+   "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap",
+   "source": "Dawn",
+   "published": "2026-12-20T02:12:16+00:00",
+   "summary": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation. The draft study, “Competition in the Skies: Pakistan’s Civil Avi…",
+   "image": "https://i.dawn.com/large/2024/04/02144922dd7e4cf.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PSX extends weekly losses amid geopolitical concerns",
+   "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns",
+   "source": "Dawn",
+   "published": "2026-12-19T23:51:39+00:00",
+   "summary": "KARACHI: For yet another week, the Pakistan Stock Exchange (PSX) remained under pressure as escalating geopolitical tensions in the Middle East and rising international oil prices dampened investor sentiment amid a lack of positive triggers. The benchmark KSE-100 index lost around 1,322 points, or 0.78 per cent, week o…",
+   "image": "https://i.dawn.com/large/2026/04/26084800a3e84a7.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan agrees to five new IMF benchmarks",
+   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
+   "source": "Dawn",
+   "published": "2026-12-19T03:52:06+00:00",
+   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Pow…",
+   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": true
   },
   {
@@ -63,10 +168,75 @@
    "domestic": true
   },
   {
-   "title": "Bank AL Habib to set up tech subsidiary in Pakistan",
-   "url": "https://www.brecorder.com/news/40454811/bank-al-habib-to-set-up-tech-subsidiary-in-pakistan",
+   "title": "Chip stocks fall on US bill to tighten China exports",
+   "url": "https://www.brecorder.com/news/40454826/chip-stocks-fall-on-us-bill-to-tighten-china-exports",
    "source": "Business Recorder",
-   "published": "2026-12-22T10:29:43+00:00",
+   "published": "2026-12-22T15:03:57+00:00",
+   "summary": "NEW YORK: Semiconductor shares saw renewed selling early Tuesday as Wall Street stocks responded negatively to new US legislation unanimously passed in Congress to tighten export controls on China. Nvidia, AMD and Micron were down around five percent or more as the export bill threatened to derail a rally extended in t…",
+   "image": "https://i.brecorder.com/large/2026/11/20070524cc79f63.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: KSE-100 gains 234 points after volatile trading",
+   "url": "https://www.brecorder.com/news/40454766/psx-kse-100-gains-234-points-after-volatile-trading",
+   "source": "Business Recorder",
+   "published": "2026-12-22T13:36:57+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) remained volatile during Tuesday’s trading session, with the benchmark KSE-100 Index initially coming under selling pressure before staging a strong recovery in the latter half of the session to close in positive territory. After opening on a positive note, the benchmark KSE-100 Index …",
+   "image": "https://i.brecorder.com/large/2026/12/1109541370e8757.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Israel signs $780 million deal with Nebius for AI computing power",
+   "url": "https://www.brecorder.com/news/40454822/israel-signs-780-million-deal-with-nebius-for-ai-computing-power",
+   "source": "Business Recorder",
+   "published": "2026-12-22T12:36:52+00:00",
+   "summary": "JERUSALEM: Israel has signed a six-year deal worth 2.6 billion shekels ($780 million) with AI cloud firm Nebius to provide advanced AI infrastructure services and computing power to Israel’s economy. Nebius is among the companies expected to deploy more ‌than 200,000 Nvidia graphics processing units (GPUs) and other ne…",
+   "image": "https://i.brecorder.com/large/2026/12/221735463f2d7ae.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "China threatens 'countermeasures' over US chip restrictions",
+   "url": "https://www.brecorder.com/news/40454816/china-threatens-countermeasures-over-us-chip-restrictions",
+   "source": "Business Recorder",
+   "published": "2026-12-22T11:14:54+00:00",
+   "summary": "BEIJING: China accused the United States on Tuesday of undermining international rules and threatened “countermeasures” after US lawmakers passed legislation to tighten export controls on chips crucial to AI. The measures, which could endanger a fragile trade truce between the world’s top two economies but which US Pre…",
+   "image": "https://i.brecorder.com/large/2023/08/64ed27f98e378.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Copper slips below $12,000 as US chip curbs revive AI jitters",
+   "url": "https://www.brecorder.com/news/40454814/copper-slips-below-12000-as-us-chip-curbs-revive-ai-jitters",
+   "source": "Business Recorder",
+   "published": "2026-12-22T11:12:10+00:00",
+   "summary": "Copper gave up early gains to fall back below $12,000 on Tuesday as new US restrictions on chip exports to China rekindled concerns over the AI boom. Three-month copper on the London Metal Exchange was down 0.9% to $11,900 a metric ton as of 1030 GMT, having earlier climbed as much as 0.6% to $12,070. Tech stocks came …",
+   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Bank AL Habib to set up tech subsidiary with Rs1bn authorised capital",
+   "url": "https://www.brecorder.com/news/40454811/bank-al-habib-to-set-up-tech-subsidiary-with-rs1bn-authorised-capital",
+   "source": "Business Recorder",
+   "published": "2026-12-22T10:53:20+00:00",
    "summary": "The board of Bank AL Habib Limited (BAHL) has approved setting up a wholly owned technology subsidiary in Pakistan with authorised capital of Rs1 billion (i.e. approx. $3.6 million) to provide software development and digital services. BAHL disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on T…",
    "image": "https://i.brecorder.com/large/2026/12/221528492cae4bd.webp",
    "topics": [
@@ -77,38 +247,12 @@
    "domestic": false
   },
   {
-   "title": "Oil prices rise as shipping risks offsets rising supply in Middle East",
-   "url": "https://www.brecorder.com/news/40454754/oil-prices-rise-as-shipping-risks-offsets-rising-supply-in-middle-east",
-   "source": "Business Recorder",
-   "published": "2026-12-22T10:22:21+00:00",
-   "summary": "LONDON: Oil prices rose on Tuesday as markets weighed the impact of a surge in Saudi crude exports to their highest since February against persistent ship attacks in the Strait of Hormuz, which could once again dent supply. Brent crude futures rose 1.13%, or $1.02, to $91.63 a barrel by 0946 GMT — the highest in two we…",
-   "image": "https://i.brecorder.com/large/2026/09/23074917357c51e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Indian rupee logs worst drop in nearly three weeks troubled by outflows, dollar",
    "url": "https://www.brecorder.com/news/40454807/indian-rupee-logs-worst-drop-in-nearly-three-weeks-troubled-by-outflows-dollar",
    "source": "Business Recorder",
    "published": "2026-12-22T10:17:46+00:00",
    "summary": "MUMBAI: The Indian rupee posted its biggest single-day decline in nearly three weeks on Tuesday, pressured by outflows linked to corporate transactions and equity block deals as well as a broadly stronger dollar. The Indian rupee closed at 92.79 per dollar before closing, down 0.4% from the previous session. Traders ha…",
    "image": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: KSE-100 sheds over 600 points as selling continues",
-   "url": "https://www.brecorder.com/news/40454766/psx-kse-100-sheds-over-600-points-as-selling-continues",
-   "source": "Business Recorder",
-   "published": "2026-12-22T09:24:03+00:00",
-   "summary": "Selling pressure continued at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index shedding over 600 points during the trading session on Tuesday. At 2:20pm, the benchmark index hovered at 166,670.95, down 602.42 points or 0.36%. Selling was observed in key sectors, including commercial banks, fertiliser…",
-   "image": "https://i.brecorder.com/large/2026/12/1109541370e8757.webp",
    "topics": [
     "Economy"
    ],
@@ -135,19 +279,6 @@
    "published": "2026-12-22T08:17:00+00:00",
    "summary": "MADRID: Spain’s Santander has offered unions a revised redundancy plan affecting 1,730 employees, down from an initial figure of 2,308, at its technology subsidiary in Spain, trade union UGT said on Tuesday. The union believes that this will be the bank’s final offer, which represents 26.3% of the current workforce of …",
    "image": "https://i.brecorder.com/large/2026/07/22105616c870757.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "IMF board approves $2 billion in urgent aid to Senegal",
-   "url": "https://www.brecorder.com/news/40454760/imf-board-approves-2-billion-in-urgent-aid-to-senegal",
-   "source": "Business Recorder",
-   "published": "2026-12-22T08:02:28+00:00",
-   "summary": "WASHINGTON: The International Monetary Fund said Monday its board has approved a $2 billion loan agreement for Senegal to cope with deteriorating economic and financial conditions. The disbursement comes a week after Senegal’s President Bassirou Diomaye Faye signed the contentious 2027 budget into law, a necessary prec…",
-   "image": "https://i.brecorder.com/large/2026/12/22080612b3f50a8.webp",
    "topics": [
     "Budget & spending"
    ],
@@ -273,51 +404,12 @@
    "domestic": false
   },
   {
-   "title": "PSX stays under pressure as selling grips key sectors",
+   "title": "PSX stages late-session recovery to gain 234 points",
    "url": "https://tribune.com.pk/story/2646846/psx-stays-under-pressure-as-selling-grips-key-sectors",
    "source": "The Express Tribune",
    "published": "2026-12-22T03:46:31+00:00",
-   "summary": "KSE-100 index sheds 563 points over lingering investor anxiety",
+   "summary": "Benchmark KSE-100 Index closes at 167,508 as buying interest picked up in the final hours of trading",
    "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee weighed down by fading inflows, oil pressures and waning momentum",
-   "url": "https://www.brecorder.com/news/40454757/indian-rupee-weighed-down-by-fading-inflows-oil-pressures-and-waning-momentum",
-   "source": "Business Recorder",
-   "published": "2026-12-22T02:59:12+00:00",
-   "summary": "MUMBAI: The Indian rupee is losing support that had powered its recent rally , with equity inflows losing steam, oil prices coming ​under pressure and bullish momentum beginning to fade. The Indian rupee is ‌expected to open marginally weaker at 92.40 to the dollar on Tuesday, per traders, having settled at 92.37 on Mo…",
-   "image": "https://i.brecorder.com/large/2026/12/220758130c8e3d5.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Asian shares drift as US chip curb sours AI mood",
-   "url": "https://www.brecorder.com/news/40454756/asian-shares-drift-as-us-chip-curb-sours-ai-mood",
-   "source": "Business Recorder",
-   "published": "2026-12-22T02:56:44+00:00",
-   "summary": "HONG KONG: Asian shares weakened on ​Tuesday as worries about the AI trade returned after the US House of Representatives approved ‌broad chip export-control legislation, while thin trading ahead of the holiday kept moves small. MSCI’s broadest index of Asia-Pacific shares outside Japan was down 0.8%, pulling back from…",
-   "image": "https://i.brecorder.com/large/2026/12/220754285f45207.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Dollar holds ground ahead of key US inflation reading",
-   "url": "https://www.brecorder.com/news/40454755/dollar-holds-ground-ahead-of-key-us-inflation-reading",
-   "source": "Business Recorder",
-   "published": "2026-12-22T02:53:45+00:00",
-   "summary": "SINGAPORE: The US dollar steadied on Tuesday after a bout of ​profit-taking, holding within striking distance of a 21-month top as investors stayed bullish on the near-term prospects for ‌the currency ahead of a key inflation reading due later in the week. Currencies were largely rangebound in early Asian trade as mark…",
-   "image": "https://i.brecorder.com/large/2026/12/22075115cadc251.webp",
    "topics": [
     "Economy"
    ],
@@ -335,6 +427,33 @@
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "IMF pressure not behind end of fuel relief scheme, funds held for future shocks: official",
+   "url": "https://www.dawn.com/news/2052524/imf-pressure-not-behind-end-of-fuel-relief-scheme-funds-held-for-future-shocks-official",
+   "source": "Dawn",
+   "published": "2026-12-20T03:08:16+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/20041053b7b550e.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Food exports surge 23.96pc YoY in first five months of the fiscal year",
+   "url": "https://www.dawn.com/news/2052518/food-exports-surge-2396pc-yoy-in-first-five-months-of-the-fiscal-year",
+   "source": "Dawn",
+   "published": "2026-12-20T02:22:42+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/200318254ecd725.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
