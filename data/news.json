@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-23T10:43:13+00:00",
+ "generated": "2026-12-23T17:46:49+00:00",
  "count": 40,
- "relevant_count": 11,
+ "relevant_count": 14,
  "domestic_count": 10,
  "sources": {
-  "Dawn": "ok (10)",
-  "Business Recorder": "ok (14)",
-  "The Express Tribune": "ok (7)",
-  "ARY News": "ok (5)"
+  "Dawn": "ok (9)",
+  "Business Recorder": "ok (13)",
+  "The Express Tribune": "ok (6)",
+  "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "Pakistan rupee registers gain against US dollar",
+   "url": "https://www.brecorder.com/news/40454996/pakistan-rupee-registers-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-23T14:48:54+00:00",
+   "summary": "The Pakistani rupee strengthened against the US dollar, appreciating 0.01% in the inter-bank market on Wednesday. At close, the local currency settled at 276.12, a gain of Re0.03, against the greenback. Interbank closing #ExchangeRate for today https://t.co/dIbw7AgTq1 #sbpexchangerate pic.twitter.com/j0k4eTm7mj — SBP (…",
+   "image": "https://i.brecorder.com/large/2026/01/05053507e87e348.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "SBP to remain closed on Friday, December 25",
    "url": "https://www.brecorder.com/news/40454982/sbp-to-remain-closed-on-friday-december-25",
@@ -117,19 +130,6 @@
    "domestic": true
   },
   {
-   "title": "Shehbaz takes 170 firms to Oman for business forum",
-   "url": "https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum",
-   "source": "Dawn",
-   "published": "2026-12-21T02:21:02+00:00",
-   "summary": "• PM to hold talks with Sultan Haitham bin Tariq • MoUs expected in agriculture, textiles, IT and other sectors • Representatives of 170 companies to explore export opportunities ISLAMABAD: Prime Minister Shehbaz Sharif will leave for Oman on Monday on a two-day official visit, during which several bilateral memorandum…",
-   "image": "https://i.dawn.com/large/2025/09/26190103c858b22.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Pakistan ‘accelerates’ privatisation of Karachi, Lahore and Islamabad airports",
    "url": "https://arynews.tv/pakistan-accelerates-privatisation-of-karachi-lahore-and-islamabad-airports",
    "source": "ARY News",
@@ -143,6 +143,110 @@
    "domestic": true
   },
   {
+   "title": "PM Shehbaz calls for greater civil-military synergy to counter security threats",
+   "url": "https://www.brecorder.com/news/40455009/pm-shehbaz-calls-for-greater-civil-military-synergy-to-counter-security-threats",
+   "source": "Business Recorder",
+   "published": "2026-12-23T16:51:27+00:00",
+   "summary": "Prime Minister Shehbaz Sharif on Wednesday stressed the need for a whole-of-nation approach to address national security challenges, underscoring the importance of close coordination among all elements of national power. The prime minister made these remarks during a visit to the National Defence University (NDU) in Is…",
+   "image": "https://i.brecorder.com/large/2026/12/232147502ce6a6b.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
+   "url": "https://www.brecorder.com/news/40455005/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say",
+   "source": "Business Recorder",
+   "published": "2026-12-23T15:45:26+00:00",
+   "summary": "BEIJING/WASHINGTON/SINGAPORE: China is considering broad new rare earth export restrictions, including a possible outright ban, in retaliation for sweeping US legislation aimed at its access to advanced artificial intelligence chips and chipmaking equipment, two people familiar with the matter said. Beijing is also wei…",
+   "image": "https://i.brecorder.com/large/2026/12/232044541b73728.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gulf bourses end mixed as shipping risks, regional tensions weigh",
+   "url": "https://www.brecorder.com/news/40455000/gulf-bourses-end-mixed-as-shipping-risks-regional-tensions-weigh",
+   "source": "Business Recorder",
+   "published": "2026-12-23T13:47:35+00:00",
+   "summary": "Gulf stock markets ended mixedon Wednesday, as maritime threats, simmering hostilities between Saudi Arabia and the Houthis, and stalled diplomatic efforts weighed on sentiment. Oil fell over $2 on Wednesday after US President Donald Trump said there were no immediate plans regarding military action against Iran, follo…",
+   "image": "https://i.brecorder.com/large/2026/12/23184651414174c.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: volatility at bourse, KSE-100 ends flat",
+   "url": "https://www.brecorder.com/news/40454938/psx-volatility-at-bourse-kse-100-ends-flat",
+   "source": "Business Recorder",
+   "published": "2026-12-23T13:46:56+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a largely volatile trading session on Wednesday, with the benchmark KSE-100 Index closing on a flat note after fluctuating throughout the day. Trading began on a positive note, with the benchmark briefly climbing above the 168,000, hitting an intra-day high of 168,129.83. How…",
+   "image": "https://i.brecorder.com/large/2026/12/23100123186d384.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "SAPM calls for integrated plan to safeguard Pakistan’s fuel supplies",
+   "url": "https://www.brecorder.com/news/40454993/sapm-calls-for-integrated-plan-to-safeguard-pakistans-fuel-supplies",
+   "source": "Business Recorder",
+   "published": "2026-12-23T13:00:40+00:00",
+   "summary": "Special Assistant to the Prime Minister (SAPM) on Energy Lieutenant General (Retd) Muhammad Zafar Iqbal has stressed the need for an integrated strategy to address immediate risks to Pakistan’s fuel supplies while ensuring long-term investment in energy infrastructure. The SAPM made these remarks during his visit to Pa…",
+   "image": "https://i.brecorder.com/large/2026/12/231800328824850.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Trump to sign first farm bill since 2018 at Mar-a-Lago",
+   "url": "https://www.brecorder.com/news/40454995/trump-to-sign-first-farm-bill-since-2018-at-mar-a-lago",
+   "source": "Business Recorder",
+   "published": "2026-12-23T12:56:41+00:00",
+   "summary": "PALM BEACH, FLORIDA: President Donald Trump will sign the first five-year farm bill since 2018 at his Mar-a-Lago club on Wednesday, enacting a nearly $1.4 trillion package that updates subsidies, raises farm loan limits, allows year-round E15 gasoline sales and delays a shift of food stamp costs to states. The signing …",
+   "image": "https://i.brecorder.com/large/2026/01/140038150b2f2e6.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee dips as year-end flows, oil worries pinch",
+   "url": "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch",
+   "source": "Business Recorder",
+   "published": "2026-12-23T12:15:17+00:00",
+   "summary": "MUMBAI: The Indian rupee ended marginally weaker on Wednesday after touching a three-week low of 93 per dollar as year-end corporate dollar demand and elevated oil prices pressured the South Asian unit. The Indian rupee closed at 92.8450 per dollar, down from its previous closing level of 92.79 and weaker by about 1% o…",
+   "image": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Turbat airport ready for A320 operations after Rs944mn upgrade",
+   "url": "https://www.brecorder.com/news/40454988/turbat-airport-ready-for-a320-operations-after-rs944mn-upgrade",
+   "source": "Business Recorder",
+   "published": "2026-12-23T12:09:43+00:00",
+   "summary": "The Pakistan Airports Authority (PAA) has completed the improvement and rehabilitation of Turbat International Airport at a cost of Rs944 million, enabling the facility to accommodate Airbus A320 aircraft and significantly enhancing its passenger handling capacity. In a statement on Wednesday, the PAA said the upgrade …",
+   "image": "https://i.brecorder.com/large/2026/12/23164119b539640.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Habib Metropolitan Bank appoints Syed Ather Ahmed as President, CEO after Khurram Shahzad resignation",
    "url": "https://www.brecorder.com/news/40454980/habib-metropolitan-bank-appoints-syed-ather-ahmed-as-president-ceo-after-khurram-shahzad-resignation",
    "source": "Business Recorder",
@@ -153,46 +257,6 @@
     "Construction & projects"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Noventra to issue 600mn right shares to buy controlling stake in Engro Polymer",
-   "url": "https://www.brecorder.com/news/40454977/noventra-to-issue-600mn-right-shares-to-buy-controlling-stake-in-engro-polymer",
-   "source": "Business Recorder",
-   "published": "2026-12-23T09:25:39+00:00",
-   "summary": "Noventra Limited, formerly known as Lotte Chemical Pakistan Limited, will issue 600 million right shares at Rs30 each to raise funds to acquire a controlling 56.19% stake in Engro Polymer & Chemicals Limited (EPCL) from Engro Corporation. The company disclosed the development in a notice to the Pakistan Stock Exchange …",
-   "image": "https://i.brecorder.com/large/2023/07/18081831edf80fd.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Oil prices fall after Trump says no immediate plan on Iran",
-   "url": "https://www.brecorder.com/news/40454929/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran",
-   "source": "Business Recorder",
-   "published": "2026-12-23T07:58:06+00:00",
-   "summary": "SINGAPORE: Oil fell over $1 on Wednesday after US President Donald Trump said there were no immediate plans regarding military action against Iran, while a stronger dollar and an unexpected rise in US crude inventories also pressured prices in thin holiday trading. Brent crude futures were down $1.61, or 1.7%, to $92.2…",
-   "image": "https://i.brecorder.com/large/2026/12/2312575786afb4f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Kohat Textile adds 1 MW of solar to cut electricity costs",
-   "url": "https://www.brecorder.com/news/40454966/kohat-textile-adds-1-mw-of-solar-to-cut-electricity-costs",
-   "source": "Business Recorder",
-   "published": "2026-12-23T07:27:25+00:00",
-   "summary": "Kohat Textile Mills Limited has signed a contract to install an additional 1-megawatt (MW) solar power system, raising its total installed solar capacity to 6.1 MW. The listed company disclosed the development in a filing to the Pakistan Stock Exchange (PSX) on Wednesday. “Kohat Textile Mills Limited is pleased to anno…",
-   "image": "https://i.brecorder.com/large/2026/05/06204454583f9e8.webp",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -287,19 +351,6 @@
    "domestic": false
   },
   {
-   "title": "PSX: buying at bourse, KSE-100 up over 250 points",
-   "url": "https://www.brecorder.com/news/40454938/psx-buying-at-bourse-kse-100-up-over-250-points",
-   "source": "Business Recorder",
-   "published": "2026-12-23T05:00:52+00:00",
-   "summary": "Buying interest was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 250 points during the opening minutes of trading on Wednesday. At 9:50am, the benchmark index hovered at 167,772.17, up 264.45 points or 0.16%. Buying was observed in key sectors, including automobile assemb…",
-   "image": "https://i.brecorder.com/large/2026/12/23100123186d384.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "IMF says governance reforms offer biggest GDP gains for Pakistan",
    "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
    "source": "Dawn",
@@ -353,45 +404,6 @@
    "domestic": false
   },
   {
-   "title": "Asia stocks edge higher as Trump casts doubts on sweeping chip curbs",
-   "url": "https://www.brecorder.com/news/40454930/asia-stocks-edge-higher-as-trump-casts-doubts-on-sweeping-chip-curbs",
-   "source": "Business Recorder",
-   "published": "2026-12-23T03:08:04+00:00",
-   "summary": "SINGAPORE: Asian stocks rose on Wednesday as US ​President Donald Trump’s reluctance to back sweeping new restrictions on AI chip exports eased some market jitters, while the dollar’s ‌rally stalled ahead of the final US inflation report of 2026. Trump stopped short of endorsing legislation passed by Congress that woul…",
-   "image": "https://i.brecorder.com/large/2026/12/2308050644b1f1e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Oil surge poised to test bullish bets on Indian rupee",
-   "url": "https://www.brecorder.com/news/40454927/oil-surge-poised-to-test-bullish-bets-on-indian-rupee",
-   "source": "Business Recorder",
-   "published": "2026-12-23T02:56:16+00:00",
-   "summary": "MUMBAI: Surging oil prices are expected to test bullish sentiment towards the Indian rupee , threatening to undermine confidence in ​its recent recovery. Brent crude jumped 3.6% on Tuesday to ‌a three-week high, extending a rally of more than $10 a barrel since last Tuesday, when it traded near $82.50. Escalating attac…",
-   "image": "https://i.brecorder.com/large/2026/12/230754162b98719.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold holds ground as markets await US inflation data",
-   "url": "https://www.brecorder.com/news/40454926/gold-holds-ground-as-markets-await-us-inflation-data",
-   "source": "Business Recorder",
-   "published": "2026-12-23T02:53:22+00:00",
-   "summary": "Gold prices steadied on Wednesday as investors awaited US ‌inflation data for clues on the Federal Reserve’s monetary policy outlook. Spot gold was little changed at $3,602.99 per ounce, as of 0151 GMT, after falling to its lowest since November 27 on Tuesday. ​ US gold futures for February delivery rose 0.3% to $3,617…",
-   "image": "https://i.brecorder.com/large/2026/12/23075040dab546b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX recoups early losses, rises 234 points",
    "url": "https://tribune.com.pk/story/2646963/psx-recoups-early-losses-rises-234-points",
    "source": "The Express Tribune",
@@ -432,37 +444,11 @@
    "domestic": false
   },
   {
-   "title": "Chip stocks fall on US bill to tighten China exports",
-   "url": "https://www.brecorder.com/news/40454826/chip-stocks-fall-on-us-bill-to-tighten-china-exports",
-   "source": "Business Recorder",
-   "published": "2026-12-22T15:03:57+00:00",
-   "summary": "NEW YORK: Semiconductor shares saw renewed selling early Tuesday as Wall Street stocks responded negatively to new US legislation unanimously passed in Congress to tighten export controls on China. Nvidia, AMD and Micron were down around five percent or more as the export bill threatened to derail a rally extended in t…",
-   "image": "https://i.brecorder.com/large/2026/11/20070524cc79f63.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "The next-door trap in Pakistan's exports",
    "url": "https://tribune.com.pk/story/2646575/the-next-door-trap-in-pakistans-exports",
    "source": "The Express Tribune",
    "published": "2026-12-20T15:55:26+00:00",
    "summary": "Kinnow escaped because it had other buyers while ghee and motorcycles did not",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP showcases Raast at book fair",
-   "url": "https://tribune.com.pk/story/2646421/sbp-showcases-raast-at-book-fair",
-   "source": "The Express Tribune",
-   "published": "2026-12-19T15:16:40+00:00",
-   "summary": "Five-day exhibition featured over 325 stalls, with participation from around 140 local publishers",
    "image": null,
    "topics": [
     "Economy"
@@ -477,6 +463,19 @@
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan’s rice exports to China rise to $147 million",
+   "url": "https://arynews.tv/pakistans-rice-exports-to-china-rise-to-147-million",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan’s rice exports to China rise to $147 million",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-5-9.jpg",
    "topics": [
     "Economy"
    ],
