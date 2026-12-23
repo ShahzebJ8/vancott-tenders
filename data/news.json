@@ -1,22 +1,22 @@
 {
- "generated": "2026-12-22T22:47:11+00:00",
- "count": 41,
- "relevant_count": 14,
- "domestic_count": 11,
+ "generated": "2026-12-23T03:06:53+00:00",
+ "count": 39,
+ "relevant_count": 12,
+ "domestic_count": 13,
  "sources": {
   "Dawn": "ok (10)",
-  "Business Recorder": "ok (16)",
+  "Business Recorder": "ok (15)",
   "The Express Tribune": "ok (4)",
   "ARY News": "ok (5)"
  },
  "stories": [
   {
-   "title": "Rupee registers gain against US dollar",
-   "url": "https://www.brecorder.com/news/40454815/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-22T14:24:53+00:00",
-   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Tuesday. At close, the local currency settled at 276.15, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/GcPoHUfSMl #sbpexchangerate pic.twitter.com/ZyTVpE95XP — SBP (@StateB…",
-   "image": "https://i.brecorder.com/large/2026/12/22075115cadc251.webp",
+   "title": "PSX edges higher amid geopolitical uncertainty",
+   "url": "https://www.dawn.com/news/2053142/psx-edges-higher-amid-geopolitical-uncertainty",
+   "source": "Dawn",
+   "published": "2026-12-23T02:59:16+00:00",
+   "summary": "KARACHI: Despite a rebound in oil prices, driven by renewed supply fears as attacks on oil tankers in the Strait of Hormuz escalated, the Pakistan Stock Exchange (PSX) closed in the green on Tuesday, as some investors pursued value-hunting amid a lack of positive triggers and persistent geopolitical concerns. Topline S…",
+   "image": "https://i.dawn.com/large/2026/12/230755063ab5eef.webp",
    "topics": [
     "Economy"
    ],
@@ -24,12 +24,78 @@
    "domestic": true
   },
   {
-   "title": "Pakistan assembles 24.64m mobile phones in 11 months, nearly six times imports",
-   "url": "https://www.brecorder.com/news/40454803/pakistan-assembles-2464m-mobile-phones-in-11-months-nearly-six-times-imports",
+   "title": "Islamabad High Court asks FBR to monitor production lines only",
+   "url": "https://www.dawn.com/news/2053165/islamabad-high-court-asks-fbr-to-monitor-production-lines-only",
+   "source": "Dawn",
+   "published": "2026-12-23T02:51:53+00:00",
+   "summary": "ISLAMABAD: The Islamabad High Court (IHC) on Tuesday issued a detailed judgement on appeals against the electronic and video analytics-based monitoring of industrial production, with a direction to the Federal Board of Revenue (FBR) to keep the monitoring confined to production lines only. A division bench comprising J…",
+   "image": "https://i.dawn.com/large/2025/04/161745207e855e7.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Governance reform offers biggest GDP gains: IMF",
+   "url": "https://www.dawn.com/news/2053162/governance-reform-offers-biggest-gdp-gains-imf",
+   "source": "Dawn",
+   "published": "2026-12-23T02:33:34+00:00",
+   "summary": "• Per capita GDP growth averaged 1.6pc against about 5pc in Bangladesh, India, Vietnam • Fund urges Pakistan to open up trade, ease business rules • Combined reforms may lift investment by 7-11pc, real exports by 5-6pc ISLAMABAD: With economic growth struggling at an average of 1.6 per cent over the past 25 years, the …",
+   "image": "https://i.dawn.com/large/2026/10/01073946c7b4952.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Industrial recovery at risk as LSM contracts 1.41pc YoY: BMP",
+   "url": "https://www.brecorder.com/news/40454859/industrial-recovery-at-risk-as-lsm-contracts-141pc-yoy-bmp",
    "source": "Business Recorder",
-   "published": "2026-12-22T09:51:17+00:00",
-   "summary": "ISLAMABAD: Pakistan’s local mobile phone production surged to 24.64 million units during January-November 2026, nearly six times the 4.31 million handsets imported commercially during the period, with VGO TEL overtaking Infinix to emerge as the country’s leading locally assembled smartphone brand. According to official…",
-   "image": "https://i.brecorder.com/large/2025/11/26130823ec79db5.gif",
+   "published": "2026-12-22T23:24:54+00:00",
+   "summary": "LAHORE: The Businessmen Panel (BMP) of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has warned that declining manufacturing activity could undermine Pakistan’s economic recovery, investment, exports and employment, urging the government to introduce an industry-led growth strategy. BMP Chairman …",
+   "image": "https://i.brecorder.com/large/2025/09/68cb22b58c29d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Expert warns of cyber risk to every PSX-listed company",
+   "url": "https://www.brecorder.com/news/40454868/expert-warns-of-cyber-risk-to-every-psx-listed-company",
+   "source": "Business Recorder",
+   "published": "2026-12-22T23:24:54+00:00",
+   "summary": "ISLAMABAD: Cyber risk is now a major board risk for every listed company at the Pakistan Stock Exchange (PSX), not a technical matter for the IT department or a problem for banks alone, according to the international governance, risk and compliance (GRC) expert Muhammad Ghazali Wasti. He said the question for boards wa…",
+   "image": "https://i.brecorder.com/large/2026/03/03035409f34596a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Pakistan and Türkiye: Business leaders agree to boost trade, investment partnership",
+   "url": "https://www.brecorder.com/news/40454871/pakistan-and-turkiye-business-leaders-agree-to-boost-trade-investment-partnership",
+   "source": "Business Recorder",
+   "published": "2026-12-22T23:24:54+00:00",
+   "summary": "KARACHI: Business leaders from Pakistan and Türkiye have reaffirmed their commitment to strengthening bilateral trade and investment ties. As part of these efforts, a high-level delegation from the Turkish Exporters Assembly visited Tabani Corp in Karachi, where they formally inaugurated the company’s newly established…",
+   "image": "https://i.brecorder.com/large/2026/09/01024756e2cbc2a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Rupee registers gain against US dollar",
+   "url": "https://www.brecorder.com/news/40454815/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-22T14:24:53+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Tuesday. At close, the local currency settled at 276.15, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/GcPoHUfSMl #sbpexchangerate pic.twitter.com/ZyTVpE95XP — SBP (@StateB…",
+   "image": "https://i.brecorder.com/large/2026/12/22075115cadc251.webp",
    "topics": [
     "Economy"
    ],
@@ -103,45 +169,6 @@
    "domestic": true
   },
   {
-   "title": "Competition Commission of Pakistan proposes aviation reform roadmap",
-   "url": "https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap",
-   "source": "Dawn",
-   "published": "2026-12-20T02:12:16+00:00",
-   "summary": "ISLAMABAD: A Competition Commission of Pakistan (CCP) study says Pakistan can build a resilient, competitive and globally connected aviation industry through coordinated reforms, better financing, modern infrastructure and carefully phased liberalisation. The draft study, “Competition in the Skies: Pakistan’s Civil Avi…",
-   "image": "https://i.dawn.com/large/2024/04/02144922dd7e4cf.jpg",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "PSX extends weekly losses amid geopolitical concerns",
-   "url": "https://www.dawn.com/news/2052497/psx-extends-weekly-losses-amid-geopolitical-concerns",
-   "source": "Dawn",
-   "published": "2026-12-19T23:51:39+00:00",
-   "summary": "KARACHI: For yet another week, the Pakistan Stock Exchange (PSX) remained under pressure as escalating geopolitical tensions in the Middle East and rising international oil prices dampened investor sentiment amid a lack of positive triggers. The benchmark KSE-100 index lost around 1,322 points, or 0.78 per cent, week o…",
-   "image": "https://i.dawn.com/large/2026/04/26084800a3e84a7.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan agrees to five new IMF benchmarks",
-   "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks",
-   "source": "Dawn",
-   "published": "2026-12-19T03:52:06+00:00",
-   "summary": "ISLAMABAD: Pak­is­tan has committed to five new or modified structural benchmarks (SBs) with the Inter­national Mone­tary Fund (IMF), including add­itional tax measures in the event of revenue shortfalls by the end of this month, streamlining the development programme and amendments to laws governing the Wat­er and Pow…",
-   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "Pakistan ‘accelerates’ privatisation of Karachi, Lahore and Islamabad airports",
    "url": "https://arynews.tv/pakistan-accelerates-privatisation-of-karachi-lahore-and-islamabad-airports",
    "source": "ARY News",
@@ -155,29 +182,54 @@
    "domestic": true
   },
   {
-   "title": "IMF approves $1.6 billion for Ukraine as Russian attacks strain economy",
-   "url": "https://www.brecorder.com/news/40454895/imf-approves-16-billion-for-ukraine-as-russian-attacks-strain-economy",
+   "title": "Oil surge poised to test bullish bets on Indian rupee",
+   "url": "https://www.brecorder.com/news/40454927/oil-surge-poised-to-test-bullish-bets-on-indian-rupee",
    "source": "Business Recorder",
-   "published": "2026-12-22T20:06:24+00:00",
-   "summary": "The International Monetary Fund on Tuesday approved about $1.6 billion in fresh funding for Ukraine as intensifying Russian attacks on infrastructure put further strain on the country’s economy. The IMF’s executive board completed the second and third reviews of Ukraine’s four-year lending program, bringing total disbu…",
-   "image": "https://i.brecorder.com/large/2026/12/230104395ea11fd.webp",
+   "published": "2026-12-23T02:56:16+00:00",
+   "summary": "MUMBAI: Surging oil prices are expected to test bullish sentiment towards the Indian rupee , threatening to undermine confidence in ​its recent recovery. Brent crude jumped 3.6% on Tuesday to ‌a three-week high, extending a rally of more than $10 a barrel since last Tuesday, when it traded near $82.50. Escalating attac…",
+   "image": "https://i.brecorder.com/large/2026/12/230754162b98719.webp",
    "topics": [
-    "Budget & spending",
-    "Construction & projects"
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold holds ground as markets await US inflation data",
+   "url": "https://www.brecorder.com/news/40454926/gold-holds-ground-as-markets-await-us-inflation-data",
+   "source": "Business Recorder",
+   "published": "2026-12-23T02:53:22+00:00",
+   "summary": "Gold prices steadied on Wednesday as investors awaited US ‌inflation data for clues on the Federal Reserve’s monetary policy outlook. Spot gold was little changed at $3,602.99 per ounce, as of 0151 GMT, after falling to its lowest since November 27 on Tuesday. ​ US gold futures for February delivery rose 0.3% to $3,617…",
+   "image": "https://i.brecorder.com/large/2026/12/23075040dab546b.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Zarea Limited: Building Pakistan’s Next Generation Commodity Procurement Platform",
+   "url": "https://www.brecorder.com/news/40454846/zarea-limited-building-pakistans-next-generation-commodity-procurement-platform",
+   "source": "Business Recorder",
+   "published": "2026-12-23T00:47:55+00:00",
+   "summary": "Zarea Limited is a technology-enabled business-to-business (B2B) commodity procurement and supply chain company operating in Pakistan. The company combines a digital marketplace with physical commodity sourcing, logistics, procurement infrastructure, and data analytics, catering to the requirements of industrial and ag…",
+   "image": "https://i.brecorder.com/large/2026/01/21123210bddb20a.webp",
+   "topics": [
+    "Construction & projects",
+    "Procurement"
    ],
    "relevant": true,
    "domestic": false
   },
   {
-   "title": "PSO says storage capacity, nationwide network helped sustain fuel supplies amid Middle East crisis",
-   "url": "https://www.brecorder.com/news/40454834/pso-says-storage-capacity-nationwide-network-helped-sustain-fuel-supplies-amid-middle-east-crisis",
+   "title": "Fuel subsidies and the cost of relief",
+   "url": "https://www.brecorder.com/news/40454847/fuel-subsidies-and-the-cost-of-relief",
    "source": "Business Recorder",
-   "published": "2026-12-22T18:25:03+00:00",
-   "summary": "Pakistan State Oil (PSO) said its 1.2 million metric tons of storage capacity, procurement capabilities, and nationwide distribution network helped maintain uninterrupted petroleum supplies during the Middle East crisis, cushioning the country against disruptions to imports through the Strait of Hormuz and ensuring fue…",
-   "image": "https://i.brecorder.com/large/2026/12/22230433cc8085c.webp",
+   "published": "2026-12-23T00:02:14+00:00",
+   "summary": "EDITORIAL: The government’s decision to discontinue the Prime Minister’s Fuel Relief Scheme marks the end of an unusual intervention in petroleum pricing; it was introduced at a time when the Middle East conflict had spiked international oil prices sharply, and domestic consumers were bearing the brunt of the adjustmen…",
+   "image": "https://i.brecorder.com/large/2026/09/16015607a836b18.webp",
    "topics": [
-    "Procurement",
-    "Economy"
+    "Budget & spending"
    ],
    "relevant": true,
    "domestic": false
@@ -196,45 +248,6 @@
    "domestic": false
   },
   {
-   "title": "PSX: KSE-100 gains 234 points after volatile trading",
-   "url": "https://www.brecorder.com/news/40454766/psx-kse-100-gains-234-points-after-volatile-trading",
-   "source": "Business Recorder",
-   "published": "2026-12-22T13:36:57+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) remained volatile during Tuesday’s trading session, with the benchmark KSE-100 Index initially coming under selling pressure before staging a strong recovery in the latter half of the session to close in positive territory. After opening on a positive note, the benchmark KSE-100 Index …",
-   "image": "https://i.brecorder.com/large/2026/12/1109541370e8757.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Israel signs $780 million deal with Nebius for AI computing power",
-   "url": "https://www.brecorder.com/news/40454822/israel-signs-780-million-deal-with-nebius-for-ai-computing-power",
-   "source": "Business Recorder",
-   "published": "2026-12-22T12:36:52+00:00",
-   "summary": "JERUSALEM: Israel has signed a six-year deal worth 2.6 billion shekels ($780 million) with AI cloud firm Nebius to provide advanced AI infrastructure services and computing power to Israel’s economy. Nebius is among the companies expected to deploy more ‌than 200,000 Nvidia graphics processing units (GPUs) and other ne…",
-   "image": "https://i.brecorder.com/large/2026/12/221735463f2d7ae.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "China threatens 'countermeasures' over US chip restrictions",
-   "url": "https://www.brecorder.com/news/40454816/china-threatens-countermeasures-over-us-chip-restrictions",
-   "source": "Business Recorder",
-   "published": "2026-12-22T11:14:54+00:00",
-   "summary": "BEIJING: China accused the United States on Tuesday of undermining international rules and threatened “countermeasures” after US lawmakers passed legislation to tighten export controls on chips crucial to AI. The measures, which could endanger a fragile trade truce between the world’s top two economies but which US Pre…",
-   "image": "https://i.brecorder.com/large/2023/08/64ed27f98e378.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Copper slips below $12,000 as US chip curbs revive AI jitters",
    "url": "https://www.brecorder.com/news/40454814/copper-slips-below-12000-as-us-chip-curbs-revive-ai-jitters",
    "source": "Business Recorder",
@@ -245,20 +258,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Bank AL Habib to set up tech subsidiary with Rs1bn authorised capital",
-   "url": "https://www.brecorder.com/news/40454811/bank-al-habib-to-set-up-tech-subsidiary-with-rs1bn-authorised-capital",
-   "source": "Business Recorder",
-   "published": "2026-12-22T10:53:20+00:00",
-   "summary": "The board of Bank AL Habib Limited (BAHL) has approved setting up a wholly owned technology subsidiary in Pakistan with authorised capital of Rs1 billion (i.e. approx. $3.6 million) to provide software development and digital services. BAHL disclosed the development in a notice to the Pakistan Stock Exchange (PSX) on T…",
-   "image": "https://i.brecorder.com/large/2026/12/221528492cae4bd.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -386,32 +385,6 @@
    "published": "2026-12-22T06:20:31+00:00",
    "summary": "SYDNEY: The Australian dollar held steady on Tuesday after the country’s central bank reiterated it had likely raised interest rates enough to fight inflation, while cautioning against expecting a cut anytime soon. Minutes of the Reserve Bank of Australia’s December board meeting showed members saw risks on both sides …",
    "image": "https://i.brecorder.com/large/2026/07/231115114796996.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Australian shares pare early gains as RBA minutes signal rate uncertainty",
-   "url": "https://www.brecorder.com/news/40454769/australian-shares-pare-early-gains-as-rba-minutes-signal-rate-uncertainty",
-   "source": "Business Recorder",
-   "published": "2026-12-22T06:17:04+00:00",
-   "summary": "Australian shares pared early gains on Tuesday after minutes from the Reserve Bank of Australia’s December meeting highlighted uncertainty over the outlook for interest rates in 2027. The S&P/ASX 200 index was up 0.2% at 8,894.90 points by 0044 GMT, having risen as much as 0.5% earlier in the session. The RBA’s board s…",
-   "image": "https://i.brecorder.com/large/2026/04/08103429d64d92f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold hits near three-week low as US rate hike bets weigh",
-   "url": "https://www.brecorder.com/news/40454767/gold-hits-near-three-week-low-as-us-rate-hike-bets-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-22T05:42:04+00:00",
-   "summary": "Gold prices edged lower to their weakest in nearly three weeks on Tuesday as expectations of further US interest rate hikes weighed on the non-yielding precious metal. Spot gold was down 0.1% at $3,613.85 per ounce, as of 0349 GMT, after touching $3,603.09, its lowest since December 2 earlier in the session. US gold fu…",
-   "image": "https://i.brecorder.com/large/2026/12/21073515c7857f8.webp",
    "topics": [
     "Economy"
    ],
