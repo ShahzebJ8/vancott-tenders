@@ -1,22 +1,35 @@
 {
- "generated": "2026-12-24T09:51:11+00:00",
- "count": 38,
- "relevant_count": 12,
- "domestic_count": 6,
+ "generated": "2026-12-24T17:03:58+00:00",
+ "count": 42,
+ "relevant_count": 11,
+ "domestic_count": 7,
  "sources": {
   "Dawn": "ok (9)",
-  "Business Recorder": "ok (15)",
+  "Business Recorder": "ok (17)",
   "The Express Tribune": "ok (7)",
-  "ARY News": "ok (6)"
+  "ARY News": "ok (7)"
  },
  "stories": [
   {
-   "title": "Pakistan rupee registers gain against US dollar",
-   "url": "https://www.brecorder.com/news/40454996/pakistan-rupee-registers-gain-against-us-dollar",
+   "title": "SBP to issue Rs150 commemorative coin to mark Quaid-i-Azam’s 150th birth anniversary",
+   "url": "https://www.brecorder.com/news/40455186/sbp-to-issue-rs150-commemorative-coin-to-mark-quaid-i-azams-150th-birth-anniversary",
    "source": "Business Recorder",
-   "published": "2026-12-23T14:48:54+00:00",
-   "summary": "The Pakistani rupee strengthened against the US dollar, appreciating 0.01% in the inter-bank market on Wednesday. At close, the local currency settled at 276.12, a gain of Re0.03, against the greenback. Interbank closing #ExchangeRate for today https://t.co/dIbw7AgTq1 #sbpexchangerate pic.twitter.com/j0k4eTm7mj — SBP (…",
-   "image": "https://i.brecorder.com/large/2026/01/05053507e87e348.webp",
+   "published": "2026-12-24T16:19:49+00:00",
+   "summary": "The State Bank of Pakistan (SBP) said on Thursday it would issue a commemorative coin of Rs150 to mark the 150th birth anniversary of the Father of the Nation, Quaid-i-Azam Muhammad Ali Jinnah. Muhammad Ali Jinnah was the founder of Pakistan and its first Governor-General. Born on December 25, 1876, in Karachi, he was …",
+   "image": "https://i.brecorder.com/large/2026/12/242109266218eef.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Rupee registers gain against US dollar",
+   "url": "https://www.brecorder.com/news/40455173/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-24T15:29:49+00:00",
+   "summary": "The Pakistani rupee strengthened against the US dollar in the inter-bank market on Thursday. At close, the local currency settled at 276.11, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/VbeGVENbZR #sbpexchangerate pic.twitter.com/54XkH0lFfg — SBP (@StateBank_Pak) Decem…",
+   "image": "https://i.brecorder.com/large/2026/12/24162653255f51c.webp",
    "topics": [
     "Economy"
    ],
@@ -88,6 +101,84 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "PSX: selling continues, KSE-100 settles nearly 250 points lower",
+   "url": "https://www.brecorder.com/news/40455131/psx-selling-continues-kse-100-settles-nearly-250-points-lower",
+   "source": "Business Recorder",
+   "published": "2026-12-24T13:57:14+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Thursday, with the benchmark KSE-100 Index initially gaining ground before coming under selling pressure during the day, as it settled with a loss of nearly 250 points. The benchmark index climbed to an intra-day high of 167,919.17 points in earl…",
+   "image": "https://i.brecorder.com/large/2026/12/240959574c9a987.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Most Gulf shares little changed as investors eschew risk",
+   "url": "https://www.brecorder.com/news/40455181/most-gulf-shares-little-changed-as-investors-eschew-risk",
+   "source": "Business Recorder",
+   "published": "2026-12-24T13:29:54+00:00",
+   "summary": "Most Gulf stock markets closed around flat on Thursday, as maritime security risks and Saudi-Houthi hostilities weighed, though gains in Emirates NBD Bank buoyed Dubai shares. Iran’s Revolutionary Guards Navy said on Thursday it had destroyed a US GARC drone boat in the Strait of Hormuz, its fourth claimed kill or capt…",
+   "image": "https://i.brecorder.com/large/2026/10/0917343522e0eb1.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Palm oil posts nearly 4% weekly gains, highest close in nine weeks",
+   "url": "https://www.brecorder.com/news/40455179/palm-oil-posts-nearly-4-weekly-gains-highest-close-in-nine-weeks",
+   "source": "Business Recorder",
+   "published": "2026-12-24T11:59:09+00:00",
+   "summary": "JAKARTA: Malaysian palm oil futures rose on Thursday and posted their second straight weekly gainon stronger Chicago soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil contract for March delivery on the Bursa Malaysia Derivatives Exchange gained 54 rin…",
+   "image": "https://i.brecorder.com/large/2026/09/221615240c18c90.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Asia rice: Indian rice export prices steady, trading slows ahead of holiday",
+   "url": "https://www.brecorder.com/news/40455177/asia-rice-indian-rice-export-prices-steady-trading-slows-ahead-of-holiday",
+   "source": "Business Recorder",
+   "published": "2026-12-24T11:48:34+00:00",
+   "summary": "Indian rice export prices held steady this week near their highest level in more than 21 months, while trading activity in most key Asian hubs remained muted ahead of the holidays. India’s 5% broken parboiled variety was quoted at $408-$414 per ton, unchanged from last week. Indian 5% broken white rice was priced at $4…",
+   "image": "https://i.brecorder.com/large/2026/07/09183237c2f1172.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen",
+   "url": "https://www.brecorder.com/news/40455176/oil-prices-corporate-flows-push-indian-rupee-to-sharpest-weekly-fall-in-sixteen",
+   "source": "Business Recorder",
+   "published": "2026-12-24T11:43:16+00:00",
+   "summary": "MUMBAI: The Indian rupee logged its sharpest weekly decline since mid-September as a jump in oil prices combined with a broadly stronger dollar and upbeat corporate demand for the greenback to weigh on the South Asian currency. The Indian rupee closed at 92.93 per dollar on Friday, down 0.1% from its previous close and…",
+   "image": "https://i.brecorder.com/large/2026/12/21074247fb5e261.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian shares post worst week in 2 months on rate, oil woes",
+   "url": "https://www.brecorder.com/news/40455175/indian-shares-post-worst-week-in-2-months-on-rate-oil-woes",
+   "source": "Business Recorder",
+   "published": "2026-12-24T11:40:10+00:00",
+   "summary": "Indian shares recorded their worst week in two months on Thursday as rising market expectations of tighter Federal Reserve policy next year and oil-price volatility weighed on investor sentiment. A souring external environment has blunted the Indian stock market’s appeal as an investment destination for those looking t…",
+   "image": "https://i.brecorder.com/large/2026/10/23073943b1eaca5.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "Pakistan, Saudi Arabia discuss strengthening economic ties, regional security",
@@ -246,24 +337,11 @@
    "domestic": false
   },
   {
-   "title": "PSX: buying interest at bourse, KSE-100 up over 250 points",
-   "url": "https://www.brecorder.com/news/40455131/psx-buying-interest-at-bourse-kse-100-up-over-250-points",
-   "source": "Business Recorder",
-   "published": "2026-12-24T05:00:10+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) opened on a positive note, with the benchmark KSE-100 Index gaining over 250 points during the opening minutes of trading on Thursday. At 9:50am, the benchmark index hovered at 167,726.73, up 255.56 points or 0.15%. Buying was observed in key sectors, including automobile assemblers, c…",
-   "image": "https://i.brecorder.com/large/2026/12/240959574c9a987.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX profit-taking wipes out morning advance",
+   "title": "PSX down 245 points in pre-holiday trading",
    "url": "https://tribune.com.pk/story/2647212/psx-profit-taking-wipes-out-morning-advance",
    "source": "The Express Tribune",
    "published": "2026-12-24T03:43:41+00:00",
-   "summary": "KSE-100 slips 0.23% by midday after erasing early gains",
+   "summary": "KSE-100 loses early gains, closes lower by 0.15%",
    "image": null,
    "topics": [
     "Economy"
@@ -338,45 +416,6 @@
    "domestic": false
   },
   {
-   "title": "Gulf bourses end mixed as shipping risks, regional tensions weigh",
-   "url": "https://www.brecorder.com/news/40455000/gulf-bourses-end-mixed-as-shipping-risks-regional-tensions-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-23T13:47:35+00:00",
-   "summary": "Gulf stock markets ended mixedon Wednesday, as maritime threats, simmering hostilities between Saudi Arabia and the Houthis, and stalled diplomatic efforts weighed on sentiment. Oil fell over $2 on Wednesday after US President Donald Trump said there were no immediate plans regarding military action against Iran, follo…",
-   "image": "https://i.brecorder.com/large/2026/12/23184651414174c.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SAPM calls for integrated plan to safeguard Pakistan’s fuel supplies",
-   "url": "https://www.brecorder.com/news/40454993/sapm-calls-for-integrated-plan-to-safeguard-pakistans-fuel-supplies",
-   "source": "Business Recorder",
-   "published": "2026-12-23T13:00:40+00:00",
-   "summary": "Special Assistant to the Prime Minister (SAPM) on Energy Lieutenant General (Retd) Muhammad Zafar Iqbal has stressed the need for an integrated strategy to address immediate risks to Pakistan’s fuel supplies while ensuring long-term investment in energy infrastructure. The SAPM made these remarks during his visit to Pa…",
-   "image": "https://i.brecorder.com/large/2026/12/231800328824850.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee dips as year-end flows, oil worries pinch",
-   "url": "https://www.brecorder.com/news/40454991/indian-rupee-dips-as-year-end-flows-oil-worries-pinch",
-   "source": "Business Recorder",
-   "published": "2026-12-23T12:15:17+00:00",
-   "summary": "MUMBAI: The Indian rupee ended marginally weaker on Wednesday after touching a three-week low of 93 per dollar as year-end corporate dollar demand and elevated oil prices pressured the South Asian unit. The Indian rupee closed at 92.8450 per dollar, down from its previous closing level of 92.79 and weaker by about 1% o…",
-   "image": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "IMF says governance reforms offer biggest GDP gains for Pakistan",
    "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
    "source": "Dawn",
@@ -436,6 +475,19 @@
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan engages global fashion and retail buyers to expand textiles and apparel exports",
+   "url": "https://arynews.tv/pakistan-engages-global-fashion-and-retail-buyers",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan engages global fashion and retail buyers to expand textiles and apparel exports",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/pakistan-textile.jpg",
    "topics": [
     "Economy"
    ],
