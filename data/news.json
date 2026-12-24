@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-24T17:03:58+00:00",
+ "generated": "2026-12-24T21:58:01+00:00",
  "count": 42,
- "relevant_count": 11,
- "domestic_count": 7,
+ "relevant_count": 12,
+ "domestic_count": 8,
  "sources": {
   "Dawn": "ok (9)",
-  "Business Recorder": "ok (17)",
+  "Business Recorder": "ok (16)",
   "The Express Tribune": "ok (7)",
   "ARY News": "ok (7)"
  },
  "stories": [
+  {
+   "title": "SBP-held foreign exchange reserves jump $703mn to $22.55bn",
+   "url": "https://www.brecorder.com/news/40455189/sbp-held-foreign-exchange-reserves-jump-703mn-to-2255bn",
+   "source": "Business Recorder",
+   "published": "2026-12-24T17:54:39+00:00",
+   "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $703 million to $22.55 billion during the week ended December 18, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.63 billion as of December 18, 2026. According to the SBP’s latest data, net …",
+   "image": "https://i.brecorder.com/large/2026/11/05205432b2a83aa.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "SBP to issue Rs150 commemorative coin to mark Quaid-i-Azam’s 150th birth anniversary",
    "url": "https://www.brecorder.com/news/40455186/sbp-to-issue-rs150-commemorative-coin-to-mark-quaid-i-azams-150th-birth-anniversary",
@@ -103,16 +116,16 @@
    "domestic": true
   },
   {
-   "title": "PSX: selling continues, KSE-100 settles nearly 250 points lower",
-   "url": "https://www.brecorder.com/news/40455131/psx-selling-continues-kse-100-settles-nearly-250-points-lower",
+   "title": "Standard Chartered, Haier Pakistan enter $150mn strategic financial arrangement",
+   "url": "https://www.brecorder.com/news/40455190/standard-chartered-haier-pakistan-enter-150mn-strategic-financial-arrangement",
    "source": "Business Recorder",
-   "published": "2026-12-24T13:57:14+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Thursday, with the benchmark KSE-100 Index initially gaining ground before coming under selling pressure during the day, as it settled with a loss of nearly 250 points. The benchmark index climbed to an intra-day high of 167,919.17 points in earl…",
-   "image": "https://i.brecorder.com/large/2026/12/240959574c9a987.webp",
+   "published": "2026-12-24T19:01:00+00:00",
+   "summary": "Standard Chartered Bank (Pakistan) Limited has entered into a $150 million strategic financial arrangement with Haier Pakistan to support the company’s inventory procurement, distribution, and supply-chain requirements, strengthening their partnership and facilitating Haier’s manufacturing expansion and business growth…",
+   "image": "https://i.brecorder.com/large/2026/12/24235702f088216.webp",
    "topics": [
-    "Economy"
+    "Procurement"
    ],
-   "relevant": false,
+   "relevant": true,
    "domestic": false
   },
   {
@@ -324,19 +337,6 @@
    "domestic": false
   },
   {
-   "title": "Gold heads for weekly dip as Fed rate-hike bets weigh",
-   "url": "https://www.brecorder.com/news/40455132/gold-heads-for-weekly-dip-as-fed-rate-hike-bets-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-24T05:21:37+00:00",
-   "summary": "Gold prices ticked higher on Thursday but headed for a weekly loss as persistent US inflation reinforced expectations of further Federal Reserve interest rate hikes next year, weighing on bullion’s outlook. Spot gold rose 0.4% to $3,638.03 per ounce by 0443 GMT and was down 0.5% for the week so far. US gold futures for…",
-   "image": "https://i.brecorder.com/large/2026/12/23075040dab546b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PSX down 245 points in pre-holiday trading",
    "url": "https://tribune.com.pk/story/2647212/psx-profit-taking-wipes-out-morning-advance",
    "source": "The Express Tribune",
@@ -482,6 +482,19 @@
    "domestic": false
   },
   {
+   "title": "Dollar eyes best year since 2022, yuan rises on trade truce",
+   "url": "https://arynews.tv/dollar-eyes-best-year-since-2022-yuan-rises-on-trade-truce",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Dollar eyes best year since 2022, yuan rises on trade truce",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/Dollar-best-2022-yuan.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "Pakistan engages global fashion and retail buyers to expand textiles and apparel exports",
    "url": "https://arynews.tv/pakistan-engages-global-fashion-and-retail-buyers",
    "source": "ARY News",
@@ -540,19 +553,6 @@
    "published": null,
    "summary": "Pakistan moves to export another 200,000 tons of sugar",
    "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/01/Sugar-Sector-de-regulation-on-IMF-demand.jpg.jpeg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP brings 550 datasets from 170 agencies under one digital platform",
-   "url": "https://arynews.tv/state-bank-of-pakistan-launches-new-data-platform",
-   "source": "ARY News",
-   "published": null,
-   "summary": "SBP brings 550 datasets from 170 agencies under one digital platform",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/State-Bank-of-Pakistan.jpg",
    "topics": [
     "Economy"
    ],
