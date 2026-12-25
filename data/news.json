@@ -1,101 +1,22 @@
 {
- "generated": "2026-12-25T02:10:29+00:00",
- "count": 47,
- "relevant_count": 16,
- "domestic_count": 14,
+ "generated": "2026-12-25T09:23:23+00:00",
+ "count": 41,
+ "relevant_count": 17,
+ "domestic_count": 6,
  "sources": {
-  "Dawn": "ok (9)",
+  "Dawn": "ok (11)",
   "Business Recorder": "ok (16)",
-  "The Express Tribune": "ok (7)",
+  "The Express Tribune": "ok (6)",
   "ARY News": "ok (7)"
  },
  "stories": [
   {
-   "title": "JI urges govt to extend fuel relief package for three more months",
-   "url": "https://www.brecorder.com/news/40455217/ji-urges-govt-to-extend-fuel-relief-package-for-three-more-months",
-   "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "ISLAMABAD: Jamaat-e-Islami (JI) on Thursday urged the government to extend its fuel relief package for another three months, saying that providing relief to inflation-hit segments of society was its responsibility, particularly as the government had already collected more than its targeted revenue from the petroleum le…",
-   "image": "https://i.brecorder.com/large/2026/09/300505494dd95bf.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Businesses urged to enhance Pakistan-South Africa trade volume",
-   "url": "https://www.brecorder.com/news/40455224/businesses-urged-to-enhance-pakistan-south-africa-trade-volume",
-   "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "KARACHI: Pakistani businessmen have been urged to establish joint ventures and processing industries in South Africa to expand exports, strengthen economic ties and help achieve a bilateral trade target of USD 5 billion by 2027. Muhammad Sajid Pardesi, president of the Pakistan SADC Chamber Trade Federation (PSCTF), ma…",
-   "image": "https://i.brecorder.com/large/2025/11/1205225982ab540.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "PM’s Apna Ghar Housing Scheme: Rs152bn disbursed to over 25,000 families",
-   "url": "https://www.brecorder.com/news/40455226/pms-apna-ghar-housing-scheme-rs152bn-disbursed-to-over-25000-families",
-   "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "ISLAMABAD: The Prime Minister Apna Ghar Housing Scheme has disbursed Rs 152 billion to more than 25,000 families, while total financing approvals have reached Rs 723 billion for over 121,000 prospective homeowners, reflecting a significant expansion in housing finance under the initiative. According to the latest progr…",
-   "image": "https://i.brecorder.com/large/2026/07/27163421f6fc007.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "SBCA warns public against investing in 45 GFS Builders projects",
-   "url": "https://www.brecorder.com/news/40455227/sbca-warns-public-against-investing-in-45-gfs-builders-projects",
-   "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "KARACHI: The Sindh Building Control Authority (SBCA) has warned the public against booking, purchasing or investing in 45 projects developed by GFS Builders, stating that no No Objection Certificates (NOCs) for their sale or advertisement have been issued by the authority. In a public notice, the SBCA advised prospecti…",
-   "image": "https://i.brecorder.com/large/2026/08/170044380dc0121.webp",
-   "topics": [
-    "Advertising & media"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Failure to recover Rs1.12trn in alleged tax evasion in Fata, Pata: Senate panel summons presidents of all banks on 28th",
-   "url": "https://www.brecorder.com/news/40455228/failure-to-recover-rs112trn-in-alleged-tax-evasion-in-fata-pata-senate-panel-summons-presidents-of-all-banks-on-28th",
-   "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "ISLAMABAD: A parliamentary panel on Thursday summoned presidents of all commercial banks to explain their failure to recover billions of rupees in alleged tax evasion involving the misuse of Rs1.12 trillion worth of tax exemptions granted to companies operating in the erstwhile tribal areas. The sub-committee of the Se…",
-   "image": "https://i.brecorder.com/large/2025/12/19075640749c757.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Proposed two-part tariff for industrial consumers: APTMA urges govt to rationalise MDI-based fixed charges",
-   "url": "https://www.brecorder.com/news/40455240/proposed-two-part-tariff-for-industrial-consumers-aptma-urges-govt-to-rationalise-mdi-based-fixed-charges",
-   "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "ISLAMABAD: The All Pakistan Textile Mills Association (APTMA) has urged the government to rationalise maximum demand indicator (MDI)-based fixed charges under the proposed optional two-part electricity tariff for industrial consumers, warning that the existing structure could discourage industries from shifting back to…",
-   "image": "https://i.brecorder.com/large/2024/10/6711accb2e61e.jpg",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Property tax boost: World Bank sets strict conditions for Sindh govt",
-   "url": "https://www.brecorder.com/news/40455241/property-tax-boost-world-bank-sets-strict-conditions-for-sindh-govt",
-   "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "ISLAMABAD: In a bid to improve property tax collection in Sindh, the World Bank has set strict conditions for the provincial government, requiring it to strengthen implementation, monitoring and accountability mechanisms within specified deadlines. Under the Implementing Entity Agreement signed between the Internationa…",
-   "image": "https://i.brecorder.com/large/2024/12/674f6f94acfa2.jpg",
+   "title": "SME borrowers jump by 81pc in two years",
+   "url": "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
+   "source": "Dawn",
+   "published": "2026-12-24T23:57:00+00:00",
+   "summary": "KARACHI: The number of SME borrowers surged by 81 per cent over the past two fiscal years, while the non-performing loan (NPL) ratio fell to 12pc from 18pc. This was revealed in the report titled “Banking Sector Insights and Statistics 2026”, released by A. F. Ferguson and Co (PwC Pakistan) on Thursday. “SME and agricu…",
+   "image": "https://i.dawn.com/large/2026/12/25081937f94bb03.webp",
    "topics": [
     "Budget & spending"
    ],
@@ -156,32 +77,6 @@
    "domestic": true
   },
   {
-   "title": "PSX edges higher amid geopolitical uncertainty",
-   "url": "https://www.dawn.com/news/2053142/psx-edges-higher-amid-geopolitical-uncertainty",
-   "source": "Dawn",
-   "published": "2026-12-23T02:59:16+00:00",
-   "summary": "KARACHI: Despite a rebound in oil prices, driven by renewed supply fears as attacks on oil tankers in the Strait of Hormuz escalated, the Pakistan Stock Exchange (PSX) closed in the green on Tuesday, as some investors pursued value-hunting amid a lack of positive triggers and persistent geopolitical concerns. Topline S…",
-   "image": "https://i.dawn.com/large/2026/12/230755063ab5eef.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Govt relies on exports to bail out cane growers",
-   "url": "https://www.dawn.com/news/2052941/govt-relies-on-exports-to-bail-out-cane-growers",
-   "source": "Dawn",
-   "published": "2026-12-22T02:51:17+00:00",
-   "summary": "• ECC approves export of extra 500,000 tonnes of sugar • State-owned TCP to buy 1m tonnes from mills, borrow Rs120bn against govt credit limit • Move comes weeks after policy to deregulate the sugar sector ISLAMABAD: Within weeks after announcing ‘National Policy for Deregulation of Sugar Sector’, the government on Mon…",
-   "image": "https://i.dawn.com/large/2026/01/27075607ef7c33b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Pakistan ‘accelerates’ privatisation of Karachi, Lahore and Islamabad airports",
    "url": "https://arynews.tv/pakistan-accelerates-privatisation-of-karachi-lahore-and-islamabad-airports",
    "source": "ARY News",
@@ -195,16 +90,174 @@
    "domestic": true
   },
   {
-   "title": "Turkiye and Iraq sign agreement on transport project",
-   "url": "https://www.brecorder.com/news/40455238/turkiye-and-iraq-sign-agreement-on-transport-project",
+   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
+   "url": "https://www.brecorder.com/news/40455296/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
    "source": "Business Recorder",
-   "published": "2026-12-25T00:12:47+00:00",
-   "summary": "ISTANBUL: Turkiye and Iraq have signed a memorandum of understanding on construction and financing arrangements for the Development Road transport project, under which Iraqi oil revenues would be used to fund infrastructure investments, Turkiye’s transport ministry said on Thursday. Iraq launched the USD 17 billion Dev…",
-   "image": "https://i.brecorder.com/large/2026/12/2503450726fb1c3.webp",
+   "published": "2026-12-25T06:46:51+00:00",
+   "summary": "TOKYO: Asian markets were mixed Friday as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays keeping trade volumes thin. The caution came despite gains on Wall Street overnight after Washington and Beijing agreed to extend their…",
+   "image": "https://i.brecorder.com/large/2026/12/2308050644b1f1e.webp",
    "topics": [
-    "Construction & projects"
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
+   "url": "https://www.brecorder.com/news/40455289/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions",
+   "source": "Business Recorder",
+   "published": "2026-12-25T06:01:37+00:00",
+   "summary": "SHANGHAI: China’s yuan weakened against the US dollar on Friday as the prospect of tighter US curbs on Chinese access to advanced AI chips hurt sentiment. Optimism toward the Chinese currency is also being undermined by the widening yield gap between the United States and China, as well as the prospect of slowing Chine…",
+   "image": "https://i.brecorder.com/large/2026/03/050846573115d11.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Japan agrees record $10bn in US troop hosting payment",
+   "url": "https://www.brecorder.com/news/40455288/japan-agrees-record-10bn-in-us-troop-hosting-payment",
+   "source": "Business Recorder",
+   "published": "2026-12-25T05:58:39+00:00",
+   "summary": "TOKYO: Japan will increase its contribution to the cost of hosting US troops by more than 50% to a record 1.66 trillion yen ($10.25 billion) over five years, the government said on Friday. Japan’s contribution, known as “host nation support”, will cover the fiscal years 2027 to 2031, up from around 1.1 trillion yen ove…",
+   "image": "https://i.brecorder.com/large/2026/12/251057083b90a99.webp",
+   "topics": [
+    "Budget & spending"
    ],
    "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Thai November exports rise 29.7% on year, highest growth in over 5 years",
+   "url": "https://www.brecorder.com/news/40455284/thai-november-exports-rise-297-on-year-highest-growth-in-over-5-years",
+   "source": "Business Recorder",
+   "published": "2026-12-25T05:40:19+00:00",
+   "summary": "BANGKOK: Thailand’s customs-cleared exports rose 29.7% in November from a year earlier, the highest increase in 65 months, the commerce ministry said on Friday. The November reading was slightly lower than the rise of 30.4% forecast in a Reuters poll. Exports rose across all major categories, driven by strong demand fo…",
+   "image": "https://i.brecorder.com/large/2026/11/271113033c3e25f.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
+   "url": "https://www.brecorder.com/news/40455282/trump-to-sign-bill-restricting-chinas-access-to-ai-chips-beijing-threatens-retaliation",
+   "source": "Business Recorder",
+   "published": "2026-12-25T05:34:39+00:00",
+   "summary": "US President Donald Trump said on Thursday he would sign legislation tightening restrictions on China’s access to advanced American AI chips, prompting Beijing to warn of countermeasures and raising the prospect of renewed trade tensions between the world’s two biggest economies. The legislation strengthens US export c…",
+   "image": "https://i.brecorder.com/large/2026/11/06052225ae9526d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "World Bank-affiliated think tank questions IMF call to lower income tax threshold",
+   "url": "https://www.dawn.com/news/2053689/world-bank-affiliated-think-tank-questions-imf-call-to-lower-income-tax-threshold",
+   "source": "Dawn",
+   "published": "2026-12-25T03:25:15+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "FBR orders quarterly scrutiny of steel melters and composite units to ensure compliance",
+   "url": "https://www.dawn.com/news/2053686/fbr-orders-quarterly-scrutiny-of-steel-melters-and-composite-units-to-ensure-compliance",
+   "source": "Dawn",
+   "published": "2026-12-25T03:15:15+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/12/250814182021b3e.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tender",
+   "url": "https://www.dawn.com/news/2053683/13-trading-companies-likely-to-bid-for-trading-corporation-of-pakistans-international-wheat-tender",
+   "source": "Dawn",
+   "published": "2026-12-25T03:03:32+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2023/03/2708223304289c8.jpg",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX ends lower ahead of long weekend",
+   "url": "https://tribune.com.pk/story/2647296/psx-ends-lower-ahead-of-long-weekend",
+   "source": "The Express Tribune",
+   "published": "2026-12-24T15:42:54+00:00",
+   "summary": "KSE-100 index extends losses in subdued trading",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "WB keeps poor rating on tax plan",
+   "url": "https://tribune.com.pk/story/2647288/wb-keeps-poor-rating-on-tax-plan",
+   "source": "The Express Tribune",
+   "published": "2026-12-24T15:42:53+00:00",
+   "summary": "Tax-to-GDP ratio stuck at 10.3%; sales tax integration with provinces incomplete",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "IMF inflows lift reserves to $27.6b",
+   "url": "https://tribune.com.pk/story/2647289/imf-inflows-lift-reserves-to-276b",
+   "source": "The Express Tribune",
+   "published": "2026-12-24T15:42:53+00:00",
+   "summary": "SBP holdings reach $22.6b, up $6.6b in a year; rupee gains 1.43% in 2026",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "US-China trade truce lifts global stocks",
+   "url": "https://tribune.com.pk/story/2647294/us-china-trade-truce-lifts-global-stocks",
+   "source": "The Express Tribune",
+   "published": "2026-12-24T15:42:53+00:00",
+   "summary": "Sticky US inflation fuels rate-hike bets, pushing dollar towards its sharpest annual gain in four years",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Businesses seek clarity on bank dollar rates",
+   "url": "https://tribune.com.pk/story/2647292/businesses-seek-clarity-on-bank-dollar-rates",
+   "source": "The Express Tribune",
+   "published": "2026-12-24T15:42:53+00:00",
+   "summary": "Say complaints warrant examination but assessment must consider transaction type, applicable charges",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
@@ -338,19 +391,6 @@
    "domestic": false
   },
   {
-   "title": "US, China trade truce lends Christmas lift to stocks",
-   "url": "https://www.brecorder.com/news/40455139/us-china-trade-truce-lends-christmas-lift-to-stocks",
-   "source": "Business Recorder",
-   "published": "2026-12-24T05:44:40+00:00",
-   "summary": "SINGAPORE: Stocks inched up on Christmas Eve, and China’s currency jumped on the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes held the dollar on track for its sharpest annual rise in four years. The United States and China agreed a six-month extension of their tariff-ca…",
-   "image": "https://i.brecorder.com/large/2026/12/2308050644b1f1e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "IMF says Middle East war has slowed Pakistan's economic recovery, calls for pursuing structural reforms",
    "url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
    "source": "Dawn",
@@ -364,58 +404,6 @@
    "domestic": false
   },
   {
-   "title": "India bonds hemmed in by debt supply, oil-led caution",
-   "url": "https://www.brecorder.com/news/40455136/india-bonds-hemmed-in-by-debt-supply-oil-led-caution",
-   "source": "Business Recorder",
-   "published": "2026-12-24T05:33:14+00:00",
-   "summary": "MUMBAI: Indian government bonds held steady early on Thursday, but were headed for their first weekly loss in three, as traders braced for fresh supply and Brent crude stayed elevated, keeping risk appetite in check amid a year-end lull. New Delhi will auction bonds worth 330 billion rupees ($3.55 billion) later in the…",
-   "image": "https://i.brecorder.com/large/2026/10/161136359842b40.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian shares subdued as US inflation data reinforces rate hike bets",
-   "url": "https://www.brecorder.com/news/40455134/indian-shares-subdued-as-us-inflation-data-reinforces-rate-hike-bets",
-   "source": "Business Recorder",
-   "published": "2026-12-24T05:26:52+00:00",
-   "summary": "Indian shares slipped in early trade on Thursday as the latest US inflation data reinforced Federal Reserve rate hike bets, while elevated crude oil prices weighed on sentiment. The Nifty 50 fell 0.79% to 25,323.70 and the Sensex shed 0.74% to 82,361.04, as of 10:19 a.m. IST. Fourteen of the 16 major sectors declined. …",
-   "image": "https://i.brecorder.com/large/2026/12/230757142f06348.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Palm oil heads for second straight weekly gains",
-   "url": "https://www.brecorder.com/news/40455133/palm-oil-heads-for-second-straight-weekly-gains",
-   "source": "Business Recorder",
-   "published": "2026-12-24T05:24:02+00:00",
-   "summary": "JAKARTA: Malaysian palm oil futures edged higher on Thursday and were on track for their second straight weekly gains, supported by stronger rival soyoil prices, firm exports and slowing production, although thin holiday trading capped gains. The benchmark palm oil contract for March delivery on the Bursa Malaysia Deri…",
-   "image": "https://i.brecorder.com/large/2024/10/66fde46e876a8.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX down 245 points in pre-holiday trading",
-   "url": "https://tribune.com.pk/story/2647212/psx-profit-taking-wipes-out-morning-advance",
-   "source": "The Express Tribune",
-   "published": "2026-12-24T03:43:41+00:00",
-   "summary": "KSE-100 loses early gains, closes lower by 0.15%",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "FBR chairman vows to remove regulatory, procedural hurdles",
    "url": "https://www.dawn.com/news/2053428/fbr-chairman-vows-to-remove-regulatory-procedural-hurdles",
    "source": "Dawn",
@@ -426,59 +414,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Privatisation board approves DISCO advisers",
-   "url": "https://tribune.com.pk/story/2647119/privatisation-board-approves-disco-advisers",
-   "source": "The Express Tribune",
-   "published": "2026-12-23T15:39:52+00:00",
-   "summary": "IMF says competitive bidding for first-batch of DISCOs to begin by end-March 2027",
-   "image": null,
-   "topics": [
-    "Budget & spending",
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "PSX gives up initial gains amid volatility",
-   "url": "https://tribune.com.pk/story/2647124/psx-gives-up-initial-gains-amid-volatility",
-   "source": "The Express Tribune",
-   "published": "2026-12-23T15:39:52+00:00",
-   "summary": "KSE-100 index sheds 37 points despite easing oil prices",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold inches up despite global slump",
-   "url": "https://tribune.com.pk/story/2647117/gold-inches-up-despite-global-slump",
-   "source": "The Express Tribune",
-   "published": "2026-12-23T15:39:52+00:00",
-   "summary": "Prices rebound Rs1,100 amid rate hike bets; rupee appreciates 3 pasia",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Rice exports to China triple to $147m",
-   "url": "https://tribune.com.pk/story/2647122/rice-exports-to-china-triple-to-147m",
-   "source": "The Express Tribune",
-   "published": "2026-12-23T15:39:52+00:00",
-   "summary": "Exports of broken rice with grain length exceeding 6 mm recorded the fastest growth, jumping 609.32% YoY",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -519,19 +454,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Gold falls Rs5,900 as global prices hit 3-week low",
-   "url": "https://tribune.com.pk/story/2646956/gold-falls-rs5900-as-global-prices-hit-3-week-low",
-   "source": "The Express Tribune",
-   "published": "2026-12-22T18:40:10+00:00",
-   "summary": "Stands at Rs381,636/tola amid rate hike concerns; rupee inches up",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {

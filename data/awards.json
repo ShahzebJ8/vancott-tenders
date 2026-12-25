@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T02:10:24+00:00",
+ "generated": "2026-12-25T09:23:18+00:00",
  "count": 1100,
  "with_value": 1045,
  "with_winner": 416,
@@ -20941,6 +20941,46 @@
   }
  ],
  "evaluations": [
+  {
+   "evaluation_no": "EVL00000006414",
+   "tender_no": "TS0000015280E",
+   "reference": "PRCD/BSNS-CSLT/2026/008",
+   "title": "ENGAGEMENT OF BUSINESS CONSULTANT FOR DEVELOPMENT OF A BUSINESS PLAN AND FLEET FINANCING PLAN FOR PAKISTAN NATIONAL SHIPPING CORPORATION (PNSC), Services",
+   "organisation": "Pakistan National Shipping Corporation (PNSC) PNSC Karachi - Pakistan",
+   "bid_count": 7,
+   "lowest": [
+    "MTBS Pakistan National Shipping Corporation (PNSC)"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-25",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006414",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006411",
+   "tender_no": "TS0000009666E",
+   "reference": "FCS/SDQ/TE/029/26",
+   "title": "River Stone Miscellaneous",
+   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) Project South Spread - Sui Northern Gas Pipelines Limited (SNGPL) Sadiqabad - Pakistan",
+   "bid_count": 2,
+   "lowest": [
+    "Pakistan Traders, faisalabad"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-25",
+   "city": null,
+   "province": null,
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006411",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
   {
    "evaluation_no": "EVL00000006408",
    "tender_no": "TS0000081797E",
@@ -59878,46 +59918,6 @@
    "city": "Karachi",
    "province": "Sindh",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004325",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004324",
-   "tender_no": "TS0000011433E",
-   "reference": "P82513",
-   "title": "Procurement Notice Services",
-   "organisation": "Faisalabad Electric Supply Company (FESCO) Administration Directorate, HQs FESCO Faisalabad - Pakistan",
-   "bid_count": 3,
-   "lowest": [
-    "Alfalah Insurance Company Limited"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-18",
-   "city": "Faisalabad",
-   "province": "Punjab",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004324",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004323",
-   "tender_no": "TS0000009043E",
-   "reference": "No. 1/2/HCI/ISB/DR-Site/LOG/2026",
-   "title": "Procurement of a Hyper-Converged Infrastructure (HCI) Solution (Hardware & Software) for DGIP (HQ), Islamabad and DR Site, Lahore, including three (03) years' support and maintenance services Services",
-   "organisation": "Directorate General of Immigration & Passports Directorate General of Immigration &#38; Passports Islamabad - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "1. M/s Tech-O-Hash,"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-16",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004323",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
