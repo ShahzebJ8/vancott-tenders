@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-25T09:23:23+00:00",
- "count": 41,
+ "generated": "2026-12-25T16:49:02+00:00",
+ "count": 42,
  "relevant_count": 17,
  "domestic_count": 6,
  "sources": {
   "Dawn": "ok (11)",
-  "Business Recorder": "ok (16)",
+  "Business Recorder": "ok (17)",
   "The Express Tribune": "ok (6)",
   "ARY News": "ok (7)"
  },
@@ -88,6 +88,19 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "UAE markets subdued as US interest rate expectations weigh",
+   "url": "https://www.brecorder.com/news/40455312/uae-markets-subdued-as-us-interest-rate-expectations-weigh",
+   "source": "Business Recorder",
+   "published": "2026-12-25T14:31:07+00:00",
+   "summary": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January. Traders are largely pricing in a quarter-point rate increase at the US Federal Reserve’s January meeting, CME’s FedWatch Tool shows. US monetary policy shifts tend to i…",
+   "image": "https://i.brecorder.com/large/2023/10/6520abbe6ce6e.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
