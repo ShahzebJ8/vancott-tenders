@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-24T21:58:01+00:00",
- "count": 42,
- "relevant_count": 12,
- "domestic_count": 8,
+ "generated": "2026-12-25T02:10:29+00:00",
+ "count": 47,
+ "relevant_count": 16,
+ "domestic_count": 14,
  "sources": {
   "Dawn": "ok (9)",
   "Business Recorder": "ok (16)",
@@ -11,12 +11,12 @@
  },
  "stories": [
   {
-   "title": "SBP-held foreign exchange reserves jump $703mn to $22.55bn",
-   "url": "https://www.brecorder.com/news/40455189/sbp-held-foreign-exchange-reserves-jump-703mn-to-2255bn",
+   "title": "JI urges govt to extend fuel relief package for three more months",
+   "url": "https://www.brecorder.com/news/40455217/ji-urges-govt-to-extend-fuel-relief-package-for-three-more-months",
    "source": "Business Recorder",
-   "published": "2026-12-24T17:54:39+00:00",
-   "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $703 million to $22.55 billion during the week ended December 18, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.63 billion as of December 18, 2026. According to the SBP’s latest data, net …",
-   "image": "https://i.brecorder.com/large/2026/11/05205432b2a83aa.jpg",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "ISLAMABAD: Jamaat-e-Islami (JI) on Thursday urged the government to extend its fuel relief package for another three months, saying that providing relief to inflation-hit segments of society was its responsibility, particularly as the government had already collected more than its targeted revenue from the petroleum le…",
+   "image": "https://i.brecorder.com/large/2026/09/300505494dd95bf.webp",
    "topics": [
     "Economy"
    ],
@@ -24,12 +24,91 @@
    "domestic": true
   },
   {
-   "title": "SBP to issue Rs150 commemorative coin to mark Quaid-i-Azam’s 150th birth anniversary",
-   "url": "https://www.brecorder.com/news/40455186/sbp-to-issue-rs150-commemorative-coin-to-mark-quaid-i-azams-150th-birth-anniversary",
+   "title": "Businesses urged to enhance Pakistan-South Africa trade volume",
+   "url": "https://www.brecorder.com/news/40455224/businesses-urged-to-enhance-pakistan-south-africa-trade-volume",
    "source": "Business Recorder",
-   "published": "2026-12-24T16:19:49+00:00",
-   "summary": "The State Bank of Pakistan (SBP) said on Thursday it would issue a commemorative coin of Rs150 to mark the 150th birth anniversary of the Father of the Nation, Quaid-i-Azam Muhammad Ali Jinnah. Muhammad Ali Jinnah was the founder of Pakistan and its first Governor-General. Born on December 25, 1876, in Karachi, he was …",
-   "image": "https://i.brecorder.com/large/2026/12/242109266218eef.webp",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "KARACHI: Pakistani businessmen have been urged to establish joint ventures and processing industries in South Africa to expand exports, strengthen economic ties and help achieve a bilateral trade target of USD 5 billion by 2027. Muhammad Sajid Pardesi, president of the Pakistan SADC Chamber Trade Federation (PSCTF), ma…",
+   "image": "https://i.brecorder.com/large/2025/11/1205225982ab540.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PM’s Apna Ghar Housing Scheme: Rs152bn disbursed to over 25,000 families",
+   "url": "https://www.brecorder.com/news/40455226/pms-apna-ghar-housing-scheme-rs152bn-disbursed-to-over-25000-families",
+   "source": "Business Recorder",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "ISLAMABAD: The Prime Minister Apna Ghar Housing Scheme has disbursed Rs 152 billion to more than 25,000 families, while total financing approvals have reached Rs 723 billion for over 121,000 prospective homeowners, reflecting a significant expansion in housing finance under the initiative. According to the latest progr…",
+   "image": "https://i.brecorder.com/large/2026/07/27163421f6fc007.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBCA warns public against investing in 45 GFS Builders projects",
+   "url": "https://www.brecorder.com/news/40455227/sbca-warns-public-against-investing-in-45-gfs-builders-projects",
+   "source": "Business Recorder",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "KARACHI: The Sindh Building Control Authority (SBCA) has warned the public against booking, purchasing or investing in 45 projects developed by GFS Builders, stating that no No Objection Certificates (NOCs) for their sale or advertisement have been issued by the authority. In a public notice, the SBCA advised prospecti…",
+   "image": "https://i.brecorder.com/large/2026/08/170044380dc0121.webp",
+   "topics": [
+    "Advertising & media"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Failure to recover Rs1.12trn in alleged tax evasion in Fata, Pata: Senate panel summons presidents of all banks on 28th",
+   "url": "https://www.brecorder.com/news/40455228/failure-to-recover-rs112trn-in-alleged-tax-evasion-in-fata-pata-senate-panel-summons-presidents-of-all-banks-on-28th",
+   "source": "Business Recorder",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "ISLAMABAD: A parliamentary panel on Thursday summoned presidents of all commercial banks to explain their failure to recover billions of rupees in alleged tax evasion involving the misuse of Rs1.12 trillion worth of tax exemptions granted to companies operating in the erstwhile tribal areas. The sub-committee of the Se…",
+   "image": "https://i.brecorder.com/large/2025/12/19075640749c757.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Proposed two-part tariff for industrial consumers: APTMA urges govt to rationalise MDI-based fixed charges",
+   "url": "https://www.brecorder.com/news/40455240/proposed-two-part-tariff-for-industrial-consumers-aptma-urges-govt-to-rationalise-mdi-based-fixed-charges",
+   "source": "Business Recorder",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "ISLAMABAD: The All Pakistan Textile Mills Association (APTMA) has urged the government to rationalise maximum demand indicator (MDI)-based fixed charges under the proposed optional two-part electricity tariff for industrial consumers, warning that the existing structure could discourage industries from shifting back to…",
+   "image": "https://i.brecorder.com/large/2024/10/6711accb2e61e.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Property tax boost: World Bank sets strict conditions for Sindh govt",
+   "url": "https://www.brecorder.com/news/40455241/property-tax-boost-world-bank-sets-strict-conditions-for-sindh-govt",
+   "source": "Business Recorder",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "ISLAMABAD: In a bid to improve property tax collection in Sindh, the World Bank has set strict conditions for the provincial government, requiring it to strengthen implementation, monitoring and accountability mechanisms within specified deadlines. Under the Implementing Entity Agreement signed between the Internationa…",
+   "image": "https://i.brecorder.com/large/2024/12/674f6f94acfa2.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBP-held foreign exchange reserves jump $703mn to $22.55bn",
+   "url": "https://www.brecorder.com/news/40455189/sbp-held-foreign-exchange-reserves-jump-703mn-to-2255bn",
+   "source": "Business Recorder",
+   "published": "2026-12-24T17:54:39+00:00",
+   "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $703 million to $22.55 billion during the week ended December 18, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.63 billion as of December 18, 2026. According to the SBP’s latest data, net …",
+   "image": "https://i.brecorder.com/large/2026/11/05205432b2a83aa.jpg",
    "topics": [
     "Economy"
    ],
@@ -116,14 +195,14 @@
    "domestic": true
   },
   {
-   "title": "Standard Chartered, Haier Pakistan enter $150mn strategic financial arrangement",
-   "url": "https://www.brecorder.com/news/40455190/standard-chartered-haier-pakistan-enter-150mn-strategic-financial-arrangement",
+   "title": "Turkiye and Iraq sign agreement on transport project",
+   "url": "https://www.brecorder.com/news/40455238/turkiye-and-iraq-sign-agreement-on-transport-project",
    "source": "Business Recorder",
-   "published": "2026-12-24T19:01:00+00:00",
-   "summary": "Standard Chartered Bank (Pakistan) Limited has entered into a $150 million strategic financial arrangement with Haier Pakistan to support the company’s inventory procurement, distribution, and supply-chain requirements, strengthening their partnership and facilitating Haier’s manufacturing expansion and business growth…",
-   "image": "https://i.brecorder.com/large/2026/12/24235702f088216.webp",
+   "published": "2026-12-25T00:12:47+00:00",
+   "summary": "ISTANBUL: Turkiye and Iraq have signed a memorandum of understanding on construction and financing arrangements for the Development Road transport project, under which Iraqi oil revenues would be used to fund infrastructure investments, Turkiye’s transport ministry said on Thursday. Iraq launched the USD 17 billion Dev…",
+   "image": "https://i.brecorder.com/large/2026/12/2503450726fb1c3.webp",
    "topics": [
-    "Procurement"
+    "Construction & projects"
    ],
    "relevant": true,
    "domestic": false
@@ -187,19 +266,6 @@
    "published": "2026-12-24T11:40:10+00:00",
    "summary": "Indian shares recorded their worst week in two months on Thursday as rising market expectations of tighter Federal Reserve policy next year and oil-price volatility weighed on investor sentiment. A souring external environment has blunted the Indian stock market’s appeal as an investment destination for those looking t…",
    "image": "https://i.brecorder.com/large/2026/10/23073943b1eaca5.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan, Saudi Arabia discuss strengthening economic ties, regional security",
-   "url": "https://www.brecorder.com/news/40455165/pakistan-saudi-arabia-discuss-strengthening-economic-ties-regional-security",
-   "source": "Business Recorder",
-   "published": "2026-12-24T09:11:54+00:00",
-   "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar held a telephone conversation with Saudi Foreign Minister Prince Faisal bin Farhan Al Saud on Thursday, discussing bilateral cooperation and recent developments in the Middle East. During the conversation, Dar underscored the importance of further strengthening econo…",
-   "image": "https://i.brecorder.com/large/2026/12/2414104467e311b.webp",
    "topics": [
     "Economy"
    ],
