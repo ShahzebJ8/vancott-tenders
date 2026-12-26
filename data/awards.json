@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:04:24+00:00",
+ "generated": "2026-12-26T08:32:57+00:00",
  "count": 1100,
  "with_value": 1045,
  "with_winner": 416,
@@ -20941,6 +20941,24 @@
   }
  ],
  "evaluations": [
+  {
+   "evaluation_no": "EVL00000006422",
+   "tender_no": "TS0000018097E",
+   "reference": "FCS/MDK/TE/031/26",
+   "title": "Misc Mild steel Plates & other Material Miscellaneous",
+   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) SNGPL Muridke - Pakistan",
+   "bid_count": 7,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-26",
+   "city": null,
+   "province": null,
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006422",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
   {
    "evaluation_no": "EVL00000006421",
    "tender_no": "TS0000081251E",
@@ -59892,24 +59910,6 @@
    "city": "Islamabad",
    "province": "Islamabad",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004334",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004333",
-   "tender_no": "TS0000015036E",
-   "reference": "02/NHMP/M-5/Sector-II/2026-27",
-   "title": "PROCUREMENT OF CUTTING & STITCHING OF UNIFORMS Clothing/Uniform National Highway and Motorway Police (NHMP)",
-   "organisation": "National Highway and Motorway Police (NHMP) Office of the SSP NHMP M-5 Sector-II, Guddu Ghotki - Pakistan",
-   "bid_count": 2,
-   "lowest": [],
-   "sector": null,
-   "evaluation_type": "Technical Evaluation",
-   "advertised": "2026-10-19",
-   "city": null,
-   "province": null,
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004333",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
