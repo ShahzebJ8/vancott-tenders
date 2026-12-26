@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T08:32:57+00:00",
+ "generated": "2026-12-26T15:11:55+00:00",
  "count": 1100,
  "with_value": 1045,
  "with_winner": 416,
@@ -20942,6 +20942,26 @@
  ],
  "evaluations": [
   {
+   "evaluation_no": "EVL00000006426",
+   "tender_no": "TS0000082581E",
+   "reference": "P238476",
+   "title": "Supply, Installation, Commissioning and Operation & Maintenance (O&M) of Solar Powered LED Street Lights on Already Erected Poles and wall mounted at TCP’s Pipri Godown, Karachi Miscellaneous Trading Corporation of Pakistan (TCP)",
+   "organisation": "Trading Corporation of Pakistan (TCP) Trading Corporation of Pakistan (TCP) Karachi - Pakistan",
+   "bid_count": 5,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-26",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006426",
+   "is_smd": false,
+   "smd_score": 3,
+   "matched_terms": [
+    "led"
+   ]
+  },
+  {
    "evaluation_no": "EVL00000006422",
    "tender_no": "TS0000018097E",
    "reference": "FCS/MDK/TE/031/26",
@@ -21027,6 +21047,26 @@
    "city": "Lahore",
    "province": "Punjab",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006418",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006417",
+   "tender_no": "TS0000083106E",
+   "reference": "P250908",
+   "title": "Provision of Lab Equipment for Surgical technology Appliances",
+   "organisation": "Ministry of Federal Education and Professional Training Registrar, KIWI Islamabad - Pakistan",
+   "bid_count": 3,
+   "lowest": [
+    "Ahad Construction Company"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-25",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006417",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -21251,6 +21291,24 @@
    "city": "Karachi",
    "province": "Sindh",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006404",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006402",
+   "tender_no": "TS0000082185E",
+   "reference": "&#34;P217635",
+   "title": "Procurement of Medicines for Hajj - 2027 Civil Goods Ministry of Religious Affairs & Interfaith Harmony",
+   "organisation": "Ministry of Religious Affairs & Interfaith Harmony Ministry of Religious Affairs &#38; Interfaith Harmony Islamabad - Pakistan",
+   "bid_count": 11,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-24",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006402",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -59854,62 +59912,6 @@
    "city": "Islamabad",
    "province": "Islamabad",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004337",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004336",
-   "tender_no": "TS0000010781E",
-   "reference": "T-4191-FA-(REQ 0726-1-00032) SUPPLY OF SAFETY SHOES",
-   "title": "SUPPLY OF SAFETY SHOES Health/Medicines",
-   "organisation": "Pakistan Security Printing Corporaion (PSPC) Pakistan Security Printing Corporation (PSPC) Islamabad - Pakistan",
-   "bid_count": 5,
-   "lowest": [
-    "Atlas Industrial Supplies (Pvt) Ltd Pakistan Security Printing Corporaion (PSPC)"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-19",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004336",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004335",
-   "tender_no": "TS0000014078E",
-   "reference": "P122626",
-   "title": "Renovation, Refurbishment and Allied Civil Works Civil Works Public Procurement Regulatory Authority (PPRA)",
-   "organisation": "Public Procurement Regulatory Authority (PPRA) Public Procurement Regulatory Authority Islamabad - Pakistan",
-   "bid_count": 5,
-   "lowest": [],
-   "sector": null,
-   "evaluation_type": "Technical Evaluation",
-   "advertised": "2026-10-19",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004335",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004334",
-   "tender_no": "TS0000004070E",
-   "reference": "SN-4786/26",
-   "title": "Door Closure Miscellaneous",
-   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) SNGPL Islamabad - Pakistan",
-   "bid_count": 2,
-   "lowest": [],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-19",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004334",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []

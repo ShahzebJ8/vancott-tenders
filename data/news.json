@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-26T08:33:01+00:00",
- "count": 54,
+ "generated": "2026-12-26T15:12:01+00:00",
+ "count": 52,
  "relevant_count": 20,
- "domestic_count": 16,
+ "domestic_count": 15,
  "sources": {
   "Dawn": "ok (13)",
   "Business Recorder": "ok (16)",
   "The Express Tribune": "ok (6)",
-  "ARY News": "ok (7)"
+  "ARY News": "ok (6)"
  },
  "stories": [
   {
@@ -99,19 +99,6 @@
    "image": "https://i.dawn.com/large/2026/12/2603234390b2344.webp",
    "topics": [
     "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Made in Pakistan, delayed in Islamabad",
-   "url": "https://www.brecorder.com/news/40455333/made-in-pakistan-delayed-in-islamabad",
-   "source": "Business Recorder",
-   "published": "2026-12-26T00:31:31+00:00",
-   "summary": "EDITORIAL: Pakistan’s power sector has managed an expensive contradiction: more than USD4.2 billion worth of electrical equipment could potentially be manufactured at home, yet the policies needed to develop that opportunity remain caught in official delay. For a country perpetually struggling to protect its foreign-ex…",
-   "image": "https://i.brecorder.com/large/2026/08/181700022b81330.webp",
-   "topics": [
-    "Energy & power"
    ],
    "relevant": false,
    "domestic": true
@@ -222,6 +209,20 @@
    "domestic": true
   },
   {
+   "title": "Real estate beats stocks, gold, and bonds to top Pakistan's asset classes in 2026: report",
+   "url": "https://www.brecorder.com/news/40455387/real-estate-beats-stocks-gold-and-bonds-to-top-pakistans-asset-classes-in-2026-report",
+   "source": "Business Recorder",
+   "published": "2026-12-26T12:26:10+00:00",
+   "summary": "The real estate sector emerged as the best-performing asset class in Pakistan in the outgoing year (2026), outperforming equities, fixed-income instruments and precious metals, as higher interest rates, tax relief on property transactions and returning savings from the Gulf supported the market. According to a report b…",
+   "image": "https://i.brecorder.com/large/2026/12/261154042722d3b.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Pakistan’s strength lies in diversity: CDF",
    "url": "https://www.brecorder.com/news/40455376/pakistans-strength-lies-in-diversity-cdf",
    "source": "Business Recorder",
@@ -244,20 +245,6 @@
    "topics": [
     "Budget & spending",
     "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Real estate beats stocks, gold, and bonds to top Pakistan's asset classes in 2026: report",
-   "url": "https://www.brecorder.com/news/40455387/real-estate-beats-stocks-gold-and-bonds-to-top-pakistans-asset-classes-in-2026-report",
-   "source": "Business Recorder",
-   "published": "2026-12-26T06:18:19+00:00",
-   "summary": "The real estate sector emerged as the best-performing asset class in Pakistan in the outgoing year (2026), outperforming equities, fixed-income instruments and precious metals, as higher interest rates, tax relief on property transactions and returning savings from the Gulf supported the market. According to a report b…",
-   "image": "https://i.brecorder.com/large/2026/12/261154042722d3b.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
    ],
    "relevant": true,
    "domestic": false
@@ -703,19 +690,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan moves to export another 200,000 tons of sugar",
-   "url": "https://arynews.tv/pakistan-moves-to-export-another-200000-tons-of-sugar",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan moves to export another 200,000 tons of sugar",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/01/Sugar-Sector-de-regulation-on-IMF-demand.jpg.jpeg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   }
  ]
