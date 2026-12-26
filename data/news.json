@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T21:52:48+00:00",
- "count": 42,
- "relevant_count": 17,
- "domestic_count": 6,
+ "generated": "2026-12-26T02:04:29+00:00",
+ "count": 52,
+ "relevant_count": 20,
+ "domestic_count": 15,
  "sources": {
   "Dawn": "ok (11)",
   "Business Recorder": "ok (17)",
@@ -10,6 +10,124 @@
   "ARY News": "ok (7)"
  },
  "stories": [
+  {
+   "title": "Made in Pakistan, delayed in Islamabad",
+   "url": "https://www.brecorder.com/news/40455333/made-in-pakistan-delayed-in-islamabad",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:31:31+00:00",
+   "summary": "EDITORIAL: Pakistan’s power sector has managed an expensive contradiction: more than USD4.2 billion worth of electrical equipment could potentially be manufactured at home, yet the policies needed to develop that opportunity remain caught in official delay. For a country perpetually struggling to protect its foreign-ex…",
+   "image": "https://i.brecorder.com/large/2026/08/181700022b81330.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "President inaugurates Hasan Suleman Memorial Hospital in Malir",
+   "url": "https://www.brecorder.com/news/40455325/president-inaugurates-hasan-suleman-memorial-hospital-in-malir",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:25:04+00:00",
+   "summary": "KARACHI: President Asif Ali Zardari inaugurated the 312-bed Hasan Suleman Memorial Hospital in Malir Friday, describing it as an important initiative to bring specialised medical treatment, emergency care and diagnostic services closer to underserved communities. He said families facing serious illnesses should be able…",
+   "image": "https://i.brecorder.com/large/2025/12/280211444f77f67.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Govt urged to adopt 10-year economic plan",
+   "url": "https://www.brecorder.com/news/40455381/govt-urged-to-adopt-10-year-economic-plan",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "ISLAMABAD: The Pakistan Business Council (PBC) has urged the government to adopt a consistent 10-year economic plan, reduce energy and taxation costs, accelerate privatisation and introduce wide-ranging structural reforms, warning that Pakistan risks losing its export competitiveness as regional economies, particularly…",
+   "image": "https://i.brecorder.com/large/2026/04/290648267281f1f.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PHMA calls for revival of dormant Textile Policy 2025-30",
+   "url": "https://www.brecorder.com/news/40455382/phma-calls-for-revival-of-dormant-textile-policy-2025-30",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "LAHORE: Pakistan’s hosiery, knitwear and garment exporters have urged the government to overhaul its trade strategy, warning that the European Union-India Free Trade Agreement (FTA) could cost the country orders. Industry leaders said foreign buyers were already engaging Indian suppliers in anticipation of India’s impr…",
+   "image": "https://i.brecorder.com/large/2025/11/6916670d7bf46.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Sindh flood-hit areas: Over 10.2m people benefited from World Bank’s project",
+   "url": "https://www.brecorder.com/news/40455383/sindh-flood-hit-areas-over-102m-people-benefited-from-world-banks-project",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "ISLAMABAD: More than 10.2 million people, including 4.9 million women, have benefited from rehabilitated infrastructure in flood-hit areas of Sindh under a World Bank-funded project, while reconstruction of remaining infrastructure is expected to be completed by March 2027. According to the World Bank’s document the Si…",
+   "image": "https://i.brecorder.com/large/2023/10/65306f5110ef3.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PD rejects reports of increased load management",
+   "url": "https://www.brecorder.com/news/40455384/pd-rejects-reports-of-increased-load-management",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "ISLAMABAD: The Power Division on Friday termed reports about an increase in load management across the country over the next two to three months as baseless, fabricated and speculative. According to the spokesperson of Power Division, electricity supply across the country is continuing in accordance with a pre-planned …",
+   "image": "https://i.brecorder.com/large/2026/04/26011008e6faf84.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "KTBA urges FBR to ensure CRM system links complaints with IRIS",
+   "url": "https://www.brecorder.com/news/40455385/ktba-urges-fbr-to-ensure-crm-system-links-complaints-with-iris",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "KARACHI: The Karachi Tax Bar Association (KTBA) has urged the Federal Board of Revenue (FBR) to ensure its planned Customer Relationship Management (CRM) system links complaints across IRIS, FBR and PRAL, preserving original filing dates and records when transferred. In a letter to FBR Chairman Rashid Mahmood Langrial,…",
+   "image": "https://i.brecorder.com/large/2024/02/65bc2cf333fe3.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Reducing industrial electricity tariffs: PM orders PD to negotiate financing on the best possible terms",
+   "url": "https://www.brecorder.com/news/40455386/reducing-industrial-electricity-tariffs-pm-orders-pd-to-negotiate-financing-on-the-best-possible-terms",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif has directed the Power Division to negotiate with commercial banks for securing financing on the best possible terms to facilitate a reduction in industrial electricity tariffs and make Pakistani industry regionally competitive, sources in Finance Ministry told Business Recorder…",
+   "image": "https://i.brecorder.com/large/2025/12/6930c0bd1f0c4.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Data Darbar project to be inaugurated today",
+   "url": "https://www.brecorder.com/news/40455342/data-darbar-project-to-be-inaugurated-today",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:27+00:00",
+   "summary": "LAHORE: The Data Darbar Expansion Project will be formally inaugurated on December 27, following a final review of infrastructure readiness, civic cleanliness and security arrangements. In this connection, Deputy Commissioner Lahore Captain Muhammad Ali Ijaz (R) and DIG Operations Faisal Kamran co-chaired a meeting on …",
+   "image": "https://i.brecorder.com/large/2026/07/2701114294b5cec.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "SME borrowers jump by 81pc in two years",
    "url": "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
@@ -90,6 +208,32 @@
    "domestic": true
   },
   {
+   "title": "Pakistan’s strength lies in diversity: CDF",
+   "url": "https://www.brecorder.com/news/40455376/pakistans-strength-lies-in-diversity-cdf",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "RAWALPINDI: Chief of Army Staff (COAS) and Chief of Defence Forces (CDF) Field Marshal Syed Asim Munir has emphasized the importance of interfaith harmony, mutual respect and national cohesion, saying Pakistan’s strength lies in its diversity and shared constitutional values, irrespective of religion and ethnicity. Fie…",
+   "image": "https://i.brecorder.com/large/2026/12/26043019eea5b7e.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Kyrgyzstan curbs economic activity and power use to tackle fuel ‘crisis’",
+   "url": "https://www.brecorder.com/news/40455379/kyrgyzstan-curbs-economic-activity-and-power-use-to-tackle-fuel-crisis",
+   "source": "Business Recorder",
+   "published": "2026-12-26T00:16:28+00:00",
+   "summary": "BISHKEK: Kyrgyzstan’s President Sadyr Japarov on Friday proposed curbs on economic activity to ease what he called a crisis in the Central Asian country’s electricity supply as winter weather increases demand and fuel supply across the region has come under strain. In a post on Facebook, Japarov said he had instructed …",
+   "image": "https://i.brecorder.com/large/2026/12/2602104080a729d.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "UAE markets subdued as US interest rate expectations weigh",
    "url": "https://www.brecorder.com/news/40455312/uae-markets-subdued-as-us-interest-rate-expectations-weigh",
    "source": "Business Recorder",
@@ -126,19 +270,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Japan agrees record $10bn in US troop hosting payment",
-   "url": "https://www.brecorder.com/news/40455288/japan-agrees-record-10bn-in-us-troop-hosting-payment",
-   "source": "Business Recorder",
-   "published": "2026-12-25T05:58:39+00:00",
-   "summary": "TOKYO: Japan will increase its contribution to the cost of hosting US troops by more than 50% to a record 1.66 trillion yen ($10.25 billion) over five years, the government said on Friday. Japan’s contribution, known as “host nation support”, will cover the fiscal years 2027 to 2031, up from around 1.1 trillion yen ove…",
-   "image": "https://i.brecorder.com/large/2026/12/251057083b90a99.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
