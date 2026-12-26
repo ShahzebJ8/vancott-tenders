@@ -1,15 +1,29 @@
 {
- "generated": "2026-12-26T15:12:01+00:00",
- "count": 52,
- "relevant_count": 20,
- "domestic_count": 15,
+ "generated": "2026-12-26T19:37:08+00:00",
+ "count": 50,
+ "relevant_count": 19,
+ "domestic_count": 14,
  "sources": {
-  "Dawn": "ok (13)",
+  "Dawn": "ok (14)",
   "Business Recorder": "ok (16)",
   "The Express Tribune": "ok (6)",
-  "ARY News": "ok (6)"
+  "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Costly electricity, flour reverse weekly inflation's declining trend",
+   "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
+   "source": "Dawn",
+   "published": "2026-12-26T16:44:09+00:00",
+   "summary": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and electricity, official data showed. The SPI, which is used to gauge inflation on a wee…",
+   "image": "https://i.dawn.com/large/2026/06/30210352ac4f5d1.webp",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Sindh flood-hit areas: over 10.2mn people benefited from World Bank’s project",
    "url": "https://www.brecorder.com/news/40455383/sindh-flood-hit-areas-over-102mn-people-benefited-from-world-banks-project",
@@ -21,19 +35,6 @@
     "Construction & projects"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Reducing industrial electricity tariffs: PM orders PD to negotiate financing on the best possible terms",
-   "url": "https://www.brecorder.com/news/40455386/reducing-industrial-electricity-tariffs-pm-orders-pd-to-negotiate-financing-on-the-best-possible-terms",
-   "source": "Business Recorder",
-   "published": "2026-12-26T07:03:15+00:00",
-   "summary": "ISLAMABAD: Prime Minister Shehbaz Sharif has directed the Power Division to negotiate with commercial banks for securing financing on the best possible terms to facilitate a reduction in industrial electricity tariffs and make Pakistani industry regionally competitive, sources in Finance Ministry told Business Recorder…",
-   "image": "https://i.brecorder.com/large/2025/12/6930c0bd1f0c4.jpg",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
    "domestic": true
   },
   {
@@ -97,19 +98,6 @@
    "published": "2026-12-26T02:40:09+00:00",
    "summary": "ISLAMABAD: Pakistan’s trade deficit with seven Middle Eastern countries narrowed by 20.67pc to $5.08 billion in the first five months of FY27 from $6.405bn in the corresponding period last year, driven largely by a contraction in imports. However, the trade deficit widened by 18.01pc to $1.33bn in November from a year …",
    "image": "https://i.dawn.com/large/2026/12/2603234390b2344.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "President inaugurates Hasan Suleman Memorial Hospital in Malir",
-   "url": "https://www.brecorder.com/news/40455325/president-inaugurates-hasan-suleman-memorial-hospital-in-malir",
-   "source": "Business Recorder",
-   "published": "2026-12-26T00:25:04+00:00",
-   "summary": "KARACHI: President Asif Ali Zardari inaugurated the 312-bed Hasan Suleman Memorial Hospital in Malir Friday, describing it as an important initiative to bring specialised medical treatment, emergency care and diagnostic services closer to underserved communities. He said families facing serious illnesses should be able…",
-   "image": "https://i.brecorder.com/large/2025/12/280211444f77f67.webp",
    "topics": [
     "Economy"
    ],
@@ -673,19 +661,6 @@
    "published": null,
    "summary": "Pakistan’s energy sector circular debt reaches Rs5,306bn, says IMF",
    "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/09/IMF-1.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan assures IMF no new tax amnesty and special concessions",
-   "url": "https://arynews.tv/pakistan-assures-imf-no-new-tax-amnesty-and-special-concessions",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan assures IMF no new tax amnesty and special concessions",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/05/IMF-seeks-higher-taxes-on-solar-panels.jpg.jpeg",
    "topics": [
     "Budget & spending"
    ],
