@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-27T09:49:59+00:00",
- "count": 40,
- "relevant_count": 15,
+ "generated": "2026-12-27T16:50:56+00:00",
+ "count": 41,
+ "relevant_count": 16,
  "domestic_count": 12,
  "sources": {
-  "Dawn": "ok (14)",
+  "Dawn": "ok (16)",
   "Business Recorder": "ok (13)",
   "The Express Tribune": "ok (5)",
   "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Commission proposes post-privatisation reforms to alleviate power distribution issues",
+   "url": "https://www.dawn.com/news/2054165/commission-proposes-post-privatisation-reforms-to-alleviate-power-distribution-issues",
+   "source": "Dawn",
+   "published": "2026-12-27T15:59:17+00:00",
+   "summary": "ISLAMABAD: Ahead of the privatisation of three power distribution companies (Discos) before the end of fiscal year 2026-27, the Privatisation Commission on Sunday unveiled details of the proposed post-privatisation regulatory framework, which aims to transform the country’s ailing power distribution sector. The governm…",
+   "image": "https://i.dawn.com/large/2024/10/1509473246c2c18.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "Customs foils attempt to smuggle foreign currency worth over Rs40m at Islamabad airport",
    "url": "https://www.dawn.com/news/2054106/customs-foils-attempt-to-smuggle-foreign-currency-worth-over-rs40m-at-islamabad-airport",
@@ -47,20 +60,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Punjab plans interest-free loans to boost small businesses",
-   "url": "https://www.brecorder.com/news/40455428/punjab-plans-interest-free-loans-to-boost-small-businesses",
-   "source": "Business Recorder",
-   "published": "2026-12-26T21:08:36+00:00",
-   "summary": "LAHORE: The Punjab government is preparing a five-year strategy to strengthen small and medium enterprises (SMEs), focusing on easier access to finance, industrial infrastructure, skills development and export promotion, with a proposed interest-free loan scheme to support businesses across the province. The proposed P…",
-   "image": "https://i.brecorder.com/large/2024/03/12144633aa6fa3c.jpg",
-   "topics": [
-    "Construction & projects",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -170,6 +169,32 @@
    "domestic": true
   },
   {
+   "title": "Iran prioritises military spending as war squeezes finances",
+   "url": "https://www.brecorder.com/news/40455502/iran-prioritises-military-spending-as-war-squeezes-finances",
+   "source": "Business Recorder",
+   "published": "2026-12-27T12:29:34+00:00",
+   "summary": "DUBAI: Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian said on Sunday, despite mounting financial pressure from the war with the United States. “Allocations for strengthening the defence structure have increased to 12.9% of the public b…",
+   "image": "https://i.brecorder.com/large/2026/08/240143351da2e32.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
+   "url": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
+   "source": "Dawn",
+   "published": "2026-12-27T10:07:11+00:00",
+   "summary": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public auction of the entire quantity of LPG, anno­u…",
+   "image": "https://i.dawn.com/large/2026/01/180943372accd9d.webp",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Israeli shelling damages water pumping station in southern Syria",
    "url": "https://www.brecorder.com/news/40455498/israeli-shelling-damages-water-pumping-station-in-southern-syria",
    "source": "Business Recorder",
@@ -189,19 +214,6 @@
    "published": "2026-12-27T02:24:19+00:00",
    "summary": null,
    "image": "https://i.dawn.com/large/2026/01/120721069cc4cdd.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "FBR officials apprised of problems faced by HSATI",
-   "url": "https://www.brecorder.com/news/40455427/fbr-officials-apprised-of-problems-faced-by-hsati",
-   "source": "Business Recorder",
-   "published": "2026-12-26T21:08:36+00:00",
-   "summary": "HYDERABAD: A delegation of the Hyderabad SITE Association of Trade and Industry (HSATI), led by Chairman Zubair Ahmed Ghangra, met with FBR officials to discuss the implementation of digital invoicing and practical difficulties faced by the industrial community. On this occasion, Chairman Zubair Ahmed Ghangra said that…",
-   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
    "topics": [
     "Budget & spending"
    ],
