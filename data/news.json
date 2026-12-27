@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-26T23:25:06+00:00",
- "count": 46,
+ "generated": "2026-12-27T02:47:24+00:00",
+ "count": 47,
  "relevant_count": 18,
- "domestic_count": 13,
+ "domestic_count": 14,
  "sources": {
-  "Dawn": "ok (14)",
+  "Dawn": "ok (15)",
   "Business Recorder": "ok (16)",
   "The Express Tribune": "ok (6)",
   "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Auto parts, vehicles imports surge in July-Nov",
+   "url": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
+   "source": "Dawn",
+   "published": "2026-12-27T00:44:03+00:00",
+   "summary": "KARACHI: Imports of parts and accessories by assemblers, as well as the arrival of new and used cars, increased by 19 per cent and 44pc year on year (YoY), respectively, during July-November FY27, indicating that purchases of both locally assembled and imported vehicles are likely to continue in the coming months despi…",
+   "image": "https://i.dawn.com/large/2026/09/240730572a9417d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Punjab plans interest-free loans to boost small businesses",
    "url": "https://www.brecorder.com/news/40455428/punjab-plans-interest-free-loans-to-boost-small-businesses",
@@ -183,6 +196,19 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "Less than 2pc of salaried taxpayers foot over 45pc of income tax bill: IMF report",
+   "url": "https://www.dawn.com/news/2054095/less-than-2pc-of-salaried-taxpayers-foot-over-45pc-of-income-tax-bill-imf-report",
+   "source": "Dawn",
+   "published": "2026-12-27T02:24:19+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/01/120721069cc4cdd.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
   },
   {
    "title": "FBR officials apprised of problems faced by HSATI",
@@ -532,19 +558,6 @@
    "topics": [
     "Budget & spending",
     "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "IHC asks FBR to monitor industrial production lines only",
-   "url": "https://www.dawn.com/news/2053211/ihc-asks-fbr-to-monitor-industrial-production-lines-only",
-   "source": "Dawn",
-   "published": "2026-12-23T04:37:07+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2025/04/161745207e855e7.jpg",
-   "topics": [
-    "Budget & spending"
    ],
    "relevant": true,
    "domestic": false
