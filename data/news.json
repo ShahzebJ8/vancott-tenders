@@ -1,15 +1,41 @@
 {
- "generated": "2026-12-27T02:47:24+00:00",
- "count": 47,
- "relevant_count": 18,
- "domestic_count": 14,
+ "generated": "2026-12-27T09:49:59+00:00",
+ "count": 40,
+ "relevant_count": 15,
+ "domestic_count": 12,
  "sources": {
-  "Dawn": "ok (15)",
-  "Business Recorder": "ok (16)",
-  "The Express Tribune": "ok (6)",
+  "Dawn": "ok (14)",
+  "Business Recorder": "ok (13)",
+  "The Express Tribune": "ok (5)",
   "ARY News": "ok (5)"
  },
  "stories": [
+  {
+   "title": "Customs foils attempt to smuggle foreign currency worth over Rs40m at Islamabad airport",
+   "url": "https://www.dawn.com/news/2054106/customs-foils-attempt-to-smuggle-foreign-currency-worth-over-rs40m-at-islamabad-airport",
+   "source": "Dawn",
+   "published": "2026-12-27T03:13:45+00:00",
+   "summary": null,
+   "image": "https://i.dawn.com/large/2026/06/1908221783b2084.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "DPM Dar reviews wheat stock positions",
+   "url": "https://www.dawn.com/news/2054052/dpm-dar-reviews-wheat-stock-positions",
+   "source": "Dawn",
+   "published": "2026-12-27T03:13:11+00:00",
+   "summary": "ISLAMABAD: Deputy Prime Minister and Forei­gn Minister Ishaq Dar chaired a follow-up meeting of the Steering Committee on Wheat Import for 2026-27 on Saturday. The committee held detailed deliberations on prevailing stock positions and nationwide supply, with particular focus on provincial requirements. To ensure adequ…",
+   "image": "https://i.dawn.com/large/2024/05/664ab3a3c0056.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Auto parts, vehicles imports surge in July-Nov",
    "url": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
@@ -35,46 +61,6 @@
     "Economy"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Minister directs timely completion of uplift projects",
-   "url": "https://www.brecorder.com/news/40455434/minister-directs-timely-completion-of-uplift-projects",
-   "source": "Business Recorder",
-   "published": "2026-12-26T21:08:36+00:00",
-   "summary": "LAHORE: Punjab Local Government Minister Zeeshan Rafiq has directed authorities to ensure the timely completion of all development schemes under the Punjab Development Programme (PDP). Chairing a review meeting on Saturday, the Minister evaluated the progress of schemes spanning 51 urban centres across the province, in…",
-   "image": "https://i.brecorder.com/large/2026/09/2603451791c1d76.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Third Schedule: FPCCI urges FBR to include solar panels, inverters",
-   "url": "https://www.brecorder.com/news/40455455/third-schedule-fpcci-urges-fbr-to-include-solar-panels-inverters",
-   "source": "Business Recorder",
-   "published": "2026-12-26T21:08:36+00:00",
-   "summary": "ISLAMABAD: The Federation of Pakistan Chambers of Commerce and Industry (FPCCI) has urged the Federal Board of Revenue (FBR) to include solar panels and inverters in the Third Schedule of the Sales Tax Act, 1990, proposing a 130 percent retail price valuation mechanism that it claims could generate an additional Rs20.9…",
-   "image": "https://i.brecorder.com/large/2026/03/28023005d7b62e9.webp",
-   "topics": [
-    "Budget & spending",
-    "Energy & power"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Dar directs uninterrupted supply of imported wheat",
-   "url": "https://www.brecorder.com/news/40455458/dar-directs-uninterrupted-supply-of-imported-wheat",
-   "source": "Business Recorder",
-   "published": "2026-12-26T21:08:36+00:00",
-   "summary": "ISLAMABAD: The federal government has decided to import additional wheat stocks for 2026–27 to ensure uninterrupted supplies across the country, including Azad Jammu and Kashmir (AJK) and Gilgit-Baltistan (GB), amid a review of existing reserves, provincial requirements and projected national demand. Deputy Prime Minis…",
-   "image": "https://i.brecorder.com/large/2026/01/01191857cc42a18.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": true
   },
   {
@@ -171,20 +157,6 @@
    "domestic": true
   },
   {
-   "title": "Pakistan risks losing $2.8bn in EU exports without GSP+: FPCCI",
-   "url": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci",
-   "source": "Dawn",
-   "published": "2026-12-23T04:03:50+00:00",
-   "summary": "• Textiles, clothing account for 95pc of projected losses • FBR to start upgrading faceless customs system in January KARACHI: Federation of Pakistan Chambers of Commerce and Industry (FPCCI) President Atif Ikram Sheikh has warned that Pakistan could lose about $2.8 billion a year in exports to the European Union if it…",
-   "image": "https://i.dawn.com/large/2026/08/0607280213994aa.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "Pakistan ‘accelerates’ privatisation of Karachi, Lahore and Islamabad airports",
    "url": "https://arynews.tv/pakistan-accelerates-privatisation-of-karachi-lahore-and-islamabad-airports",
    "source": "ARY News",
@@ -196,6 +168,19 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "Israeli shelling damages water pumping station in southern Syria",
+   "url": "https://www.brecorder.com/news/40455498/israeli-shelling-damages-water-pumping-station-in-southern-syria",
+   "source": "Business Recorder",
+   "published": "2026-12-27T09:49:20+00:00",
+   "summary": "DAMASCUS: Israeli artillery shelling damaged a water pumping station in Syria’s southern Quneitra province on Sunday, putting it ​out of service and cutting electricity to three nearby communities, ‌Syria’s energy ministry said. The al-Asbah station, which supplies drinking water to around 15,000 people, had been rehab…",
+   "image": "https://i.brecorder.com/large/2025/09/22010147aeb1741.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "Less than 2pc of salaried taxpayers foot over 45pc of income tax bill: IMF report",
@@ -224,6 +209,46 @@
    "domestic": false
   },
   {
+   "title": "FBR set to miss target by Rs3.5tr",
+   "url": "https://tribune.com.pk/story/2647538/fbr-set-to-miss-target-by-rs35tr",
+   "source": "The Express Tribune",
+   "published": "2026-12-26T15:28:24+00:00",
+   "summary": "Collection may fall below 10% of GDP against aspirational Rs18.1tr",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Trade curbs on India questioned",
+   "url": "https://tribune.com.pk/story/2647540/trade-curbs-on-india-questioned",
+   "source": "The Express Tribune",
+   "published": "2026-12-26T15:28:24+00:00",
+   "summary": "Businesses cite 5.6m kg sodium metabisulfite imports via Thailand from Aditya Birla",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Tokyo residents sue data centre developer",
+   "url": "https://tribune.com.pk/story/2647546/tokyo-residents-sue-data-centre-developer",
+   "source": "The Express Tribune",
+   "published": "2026-12-26T15:28:24+00:00",
+   "summary": "Seek halt to construction, say it violates right to peaceful living",
+   "image": null,
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
    "url": "https://www.dawn.com/news/2053889/over-three-quarters-of-psdp-projects-hit-by-delays-planning-ministry-tells-national-assembly",
    "source": "Dawn",
@@ -234,32 +259,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Modest recovery seen in 2027",
-   "url": "https://tribune.com.pk/story/2647449/modest-recovery-seen-in-2027",
-   "source": "The Express Tribune",
-   "published": "2026-12-25T15:43:06+00:00",
-   "summary": "KCCI sees room for industrial growth if costs and infrastructure are addressed",
-   "image": null,
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "PSX extends losing streak amid thin liquidity",
-   "url": "https://tribune.com.pk/story/2647452/psx-extends-losing-streak-amid-thin-liquidity",
-   "source": "The Express Tribune",
-   "published": "2026-12-25T15:43:06+00:00",
-   "summary": "Year-end caution drags KSE-100 index down by 1.1%",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -367,37 +366,11 @@
    "domestic": false
   },
   {
-   "title": "PSX ends lower ahead of long weekend",
-   "url": "https://tribune.com.pk/story/2647296/psx-ends-lower-ahead-of-long-weekend",
-   "source": "The Express Tribune",
-   "published": "2026-12-24T15:42:54+00:00",
-   "summary": "KSE-100 index extends losses in subdued trading",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "US-China trade truce lifts global stocks",
    "url": "https://tribune.com.pk/story/2647294/us-china-trade-truce-lifts-global-stocks",
    "source": "The Express Tribune",
    "published": "2026-12-24T15:42:53+00:00",
    "summary": "Sticky US inflation fuels rate-hike bets, pushing dollar towards its sharpest annual gain in four years",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Businesses seek clarity on bank dollar rates",
-   "url": "https://tribune.com.pk/story/2647292/businesses-seek-clarity-on-bank-dollar-rates",
-   "source": "The Express Tribune",
-   "published": "2026-12-24T15:42:53+00:00",
-   "summary": "Say complaints warrant examination but assessment must consider transaction type, applicable charges",
    "image": null,
    "topics": [
     "Economy"
@@ -484,45 +457,6 @@
    "domestic": false
   },
   {
-   "title": "Indian rupee finds near-term floor at 93; oil pause offers relief",
-   "url": "https://www.brecorder.com/news/40455153/indian-rupee-finds-near-term-floor-at-93-oil-pause-offers-relief",
-   "source": "Business Recorder",
-   "published": "2026-12-24T06:49:13+00:00",
-   "summary": "MUMBAI: The Indian rupee is likely to open largely unchanged on Thursday , with support around 93 per dollar and a pause in oil’s rally helping the currency weather recent depreciation pressure. The Indian rupee is expected to open in a range of 92.82 to 92.86 per dollar, according to traders, after settling at 92.8450…",
-   "image": "https://i.brecorder.com/large/2026/11/270758541ca9304.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Soybeans firm, on track for third weekly gain; wheat eases",
-   "url": "https://www.brecorder.com/news/40455149/soybeans-firm-on-track-for-third-weekly-gain-wheat-eases",
-   "source": "Business Recorder",
-   "published": "2026-12-24T06:22:31+00:00",
-   "summary": "SINGAPORE: Chicago soybeans rose for a second straight session on Thursday , with the market set for a third week of gains as strong export demand for US cargoes and worries over hot weather in top exporter Brazil drove prices higher. Wheat eased on expectations of higher exports from the Black Sea region. The most-act…",
-   "image": "https://i.brecorder.com/large/2026/03/23111459b1378f1.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Yuan set for biggest jump in a month on US-China trade truce extension",
-   "url": "https://www.brecorder.com/news/40455146/yuan-set-for-biggest-jump-in-a-month-on-us-china-trade-truce-extension",
-   "source": "Business Recorder",
-   "published": "2026-12-24T06:15:52+00:00",
-   "summary": "SHANGHAI: China’s yuan firmed to a one-week high against the dollar on Thursday and was on course for its biggest daily jump in a month, underpinned by an extension of the US-China trade truce and a strong official midpoint rate. The onshore yuan firmed 0.25% to its highest level since December 14, opening at 6.7000 pe…",
-   "image": "https://i.brecorder.com/large/2026/03/050846573115d11.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "IMF says Middle East war has slowed Pakistan's economic recovery, calls for pursuing structural reforms",
    "url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
    "source": "Dawn",
@@ -531,33 +465,6 @@
    "image": "https://i.dawn.com/large/2021/08/612458685b135.jpg",
    "topics": [
     "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "FBR chairman vows to remove regulatory, procedural hurdles",
-   "url": "https://www.dawn.com/news/2053428/fbr-chairman-vows-to-remove-regulatory-procedural-hurdles",
-   "source": "Dawn",
-   "published": "2026-12-24T02:34:07+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2025/06/12110733e3fbaea.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "IMF says governance reforms offer biggest GDP gains for Pakistan",
-   "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan",
-   "source": "Dawn",
-   "published": "2026-12-23T04:56:08+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/10/01073946c7b4952.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
    ],
    "relevant": true,
    "domestic": false
