@@ -1,15 +1,41 @@
 {
- "generated": "2026-12-28T08:43:31+00:00",
- "count": 37,
- "relevant_count": 16,
- "domestic_count": 10,
+ "generated": "2026-12-28T19:46:56+00:00",
+ "count": 40,
+ "relevant_count": 12,
+ "domestic_count": 12,
  "sources": {
   "Dawn": "ok (17)",
   "Business Recorder": "ok (9)",
-  "The Express Tribune": "ok (4)",
+  "The Express Tribune": "ok (5)",
   "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning",
+   "url": "https://www.dawn.com/news/2054370/ecc-approves-rs129bn-grant-to-clear-power-sector-circular-debt-rs15bn-to-promote-digital-learning",
+   "source": "Dawn",
+   "published": "2026-12-28T14:24:44+00:00",
+   "summary": "ISLAMABAD: The Economic Coordination Committee (ECC) of the Cabinet on Monday approved Rs129 billion for the clearance of circular debt in the power sector and Rs1.5bn for promoting digital learning among students across the country. The meeting, presided over by Finance Minister Muhammad Aurangzeb, approved a technica…",
+   "image": "https://i.dawn.com/large/2026/12/28190317ac0f791.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Rupee records gain against US dollar",
+   "url": "https://www.brecorder.com/news/40455649/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-28T13:45:13+00:00",
+   "summary": "The Pakistani rupee strengthened against the US dollar in the inter-bank market on Monday. At close, the local currency settled at 276.10, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/xl6wdmdivo #sbpexchangerate pic.twitter.com/l7i9pAkO14 — SBP (@StateBank_Pak) Decembe…",
+   "image": "https://i.brecorder.com/large/2026/12/020743429edcfe5.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Regu­latory fram­ework after Discos privatisation proposed",
    "url": "https://www.dawn.com/news/2054295/regulatory-framework-after-discos-privatisation-proposed",
@@ -143,6 +169,84 @@
    "domestic": true
   },
   {
+   "title": "ECC approves Rs129bn to clear power sector circular debt, Rs1.5bn for digital learning",
+   "url": "https://www.brecorder.com/news/40455665/ecc-approves-rs129bn-to-clear-power-sector-circular-debt-rs15bn-for-digital-learning",
+   "source": "Business Recorder",
+   "published": "2026-12-28T16:57:59+00:00",
+   "summary": "The Economic Coordination Committee (ECC) of the Cabinet on Monday approved a Technical Supplementary Grant (TSG) of Rs129 billion, primarily aimed at clearing the existing stock of circular debt in the power sector. The decision was taken during a meeting of the ECC chaired by Federal Minister for Finance and Revenue …",
+   "image": "https://i.brecorder.com/large/2026/12/2819270582b2fe7.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold, dollars, and Pakistan's external resilience",
+   "url": "https://www.brecorder.com/news/40455669/gold-dollars-and-pakistans-external-resilience",
+   "source": "Business Recorder",
+   "published": "2026-12-28T16:13:36+00:00",
+   "summary": "As 2026 draws to a close, the behaviour of gold presents an interesting economic contradiction. Despite an unresolved conflict in the Middle East, elevated energy prices and persistent inflationary pressures, the precious metal remains approximately 35% below its January peak of nearly $5,600 an ounce. Gold was trading…",
+   "image": "https://i.brecorder.com/large/2026/07/08192907fbb2a19.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "US stocks lower after Trump announces Cuba strikes",
+   "url": "https://www.brecorder.com/news/40455667/us-stocks-lower-after-trump-announces-cuba-strikes",
+   "source": "Business Recorder",
+   "published": "2026-12-28T15:09:44+00:00",
+   "summary": "NEW YORK: Wall Street stocks opened lower Monday after President Donald Trump announced military strikes on Cuba and criticized a congressional bill tightening chip exports to China. Trump described a “precision strike” on Cuba’s “offensive drone and missile program” in a move widely criticized by US allies. Trump also…",
+   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: equities settles nearly 500 points lower",
+   "url": "https://www.brecorder.com/news/40455607/psx-equities-settles-nearly-500-points-lower",
+   "source": "Business Recorder",
+   "published": "2026-12-28T13:30:12+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Monday, with the benchmark KSE-100 Index initially gaining ground before coming under sustained selling pressure during the second half of the session to close in negative territory. The benchmark index opened on a positive trajectory, climbing t…",
+   "image": "https://i.brecorder.com/large/2026/12/23100123186d384.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "China's November net gold imports via Hong Kong fall 17.8% m/m",
+   "url": "https://www.brecorder.com/news/40455654/chinas-november-net-gold-imports-via-hong-kong-fall-178-mm",
+   "source": "Business Recorder",
+   "published": "2026-12-28T12:08:07+00:00",
+   "summary": "China’s net gold imports via Hong Kong in November fell 17.8% from October, Hong Kong Census and Statistics Department data showed on Monday. The world’s top gold consumer imported a net 62.66 metric tons in November, compared with 76.194 tons in October, the data showed. China’s total gold imports via Hong Kong were 7…",
+   "image": "https://i.brecorder.com/large/2026/07/220109151ce72bc.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Upbeat dollar drags Indian rupee to one-month low, forward premiums slide",
+   "url": "https://www.brecorder.com/news/40455642/upbeat-dollar-drags-indian-rupee-to-one-month-low-forward-premiums-slide",
+   "source": "Business Recorder",
+   "published": "2026-12-28T10:47:29+00:00",
+   "summary": "MUMBAI: The Indian rupee fell sharply on Monday to hit its weakest level in over a month as risk-off sentiment boosted the dollar while month-end corporate demand for the greenback also exerted pressure. The Indian rupee closed at 93.4950 per dollar, down 0.6% from the previous session – its sharpest single-day fall si…",
+   "image": "https://i.brecorder.com/large/2026/11/260753201ca9304.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "China's yuan dips as US chip export bill weighs on sentiment",
    "url": "https://www.brecorder.com/news/40455625/chinas-yuan-dips-as-us-chip-export-bill-weighs-on-sentiment",
    "source": "Business Recorder",
@@ -169,32 +273,6 @@
    "domestic": false
   },
   {
-   "title": "US court temporarily blocks border wall opposed by Native Americans",
-   "url": "https://www.brecorder.com/news/40455613/us-court-temporarily-blocks-border-wall-opposed-by-native-americans",
-   "source": "Business Recorder",
-   "published": "2026-12-28T06:52:56+00:00",
-   "summary": "WASHINGTON: A divided federal appeals court panel this weekend temporarily blocked the Trump administration from ​beginning construction of a border, wall on Native American ‌land in the southwestern United States, a court order showed. The decision by the US Court of Appeals for the District of Columbia ​is an initial…",
-   "image": "https://i.brecorder.com/large/2026/12/281151028888756.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Brent futures edge lower as hopes of US-Iran talks offset tanker attacks",
-   "url": "https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks",
-   "source": "Business Recorder",
-   "published": "2026-12-28T06:36:35+00:00",
-   "summary": "NEW DELHI/BEIJING: Brent futures lost ground on Monday , as investors weighed hopes of a diplomatic ‌breakthrough between the US and Iran against renewed attacks on oil infrastructure and tankers in the Middle East. Brent futures were down 13 cents, or 0.14% at $90.67 a barrel at 0510 GMT. But US West Texas Intermediat…",
-   "image": "https://i.brecorder.com/large/2026/12/2312575786afb4f.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Gold drops 1% as Fed rate-hike bets, firm dollar weigh",
    "url": "https://www.brecorder.com/news/40455588/gold-drops-1-as-fed-rate-hike-bets-firm-dollar-weigh",
    "source": "Business Recorder",
@@ -208,12 +286,12 @@
    "domestic": false
   },
   {
-   "title": "PSX: equities observe buying in early trade",
-   "url": "https://www.brecorder.com/news/40455607/psx-equities-observe-buying-in-early-trade",
-   "source": "Business Recorder",
-   "published": "2026-12-28T05:10:26+00:00",
-   "summary": "A volatile session was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 250 points during the opening minutes of trading on Monday. At 10am, the benchmark index hovered at 167,481.59, up 254.94 points or 0.15%. Buying was observed in key sectors, including automobile assemble…",
-   "image": "https://i.brecorder.com/large/2026/12/23100123186d384.webp",
+   "title": "PSX sheds 487 points amid subdued trading",
+   "url": "https://tribune.com.pk/story/2647816/psx-turns-volatile-sheds-118-points",
+   "source": "The Express Tribune",
+   "published": "2026-12-28T03:58:27+00:00",
+   "summary": "KSE-100 settles at 166,739 points after early gains fade as lack of fresh triggers keeps investors cautious",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -353,51 +431,12 @@
    "domestic": false
   },
   {
-   "title": "UAE markets subdued as US interest rate expectations weigh",
-   "url": "https://www.brecorder.com/news/40455312/uae-markets-subdued-as-us-interest-rate-expectations-weigh",
-   "source": "Business Recorder",
-   "published": "2026-12-25T14:31:07+00:00",
-   "summary": "United Arab Emirates stock markets were subdued on Friday after US inflation data on Wednesday raised the prospect of higher interest rates in January. Traders are largely pricing in a quarter-point rate increase at the US Federal Reserve’s January meeting, CME’s FedWatch Tool shows. US monetary policy shifts tend to i…",
-   "image": "https://i.brecorder.com/large/2023/10/6520abbe6ce6e.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Asian markets mixed as US-China trade truce offsets chip tensions",
-   "url": "https://www.brecorder.com/news/40455296/asian-markets-mixed-as-us-china-trade-truce-offsets-chip-tensions",
-   "source": "Business Recorder",
-   "published": "2026-12-25T06:46:51+00:00",
-   "summary": "TOKYO: Asian markets were mixed Friday as investors weighed an extension of the US-China trade detente against renewed tensions over semiconductor chip exports, with Christmas holidays keeping trade volumes thin. The caution came despite gains on Wall Street overnight after Washington and Beijing agreed to extend their…",
-   "image": "https://i.brecorder.com/large/2026/12/2308050644b1f1e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "World Bank-affiliated think tank questions IMF call to lower income tax threshold",
    "url": "https://www.dawn.com/news/2053689/world-bank-affiliated-think-tank-questions-imf-call-to-lower-income-tax-threshold",
    "source": "Dawn",
    "published": "2026-12-25T03:25:15+00:00",
    "summary": null,
    "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "FBR orders quarterly scrutiny of steel melters and composite units to ensure compliance",
-   "url": "https://www.dawn.com/news/2053686/fbr-orders-quarterly-scrutiny-of-steel-melters-and-composite-units-to-ensure-compliance",
-   "source": "Dawn",
-   "published": "2026-12-25T03:15:15+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/12/250814182021b3e.webp",
    "topics": [
     "Budget & spending"
    ],
@@ -424,6 +463,19 @@
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock ends lower as KSE-100 falls over 400 points",
+   "url": "https://arynews.tv/psx-stock-ends-lower-as-kse-100-falls-over-400-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock ends lower as KSE-100 falls over 400 points",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks-1.jpg",
    "topics": [
     "Economy"
    ],
@@ -480,19 +532,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan’s energy sector circular debt reaches Rs5,306bn, says IMF",
-   "url": "https://arynews.tv/pakistans-energy-sector-circular-debt-reaches-rs5306bn-says-imf",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan’s energy sector circular debt reaches Rs5,306bn, says IMF",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/09/IMF-1.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   }
  ]

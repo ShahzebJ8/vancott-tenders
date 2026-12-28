@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T08:43:25+00:00",
- "count": 1105,
+ "generated": "2026-12-28T19:46:50+00:00",
+ "count": 1106,
  "with_value": 1050,
- "with_winner": 416,
+ "with_winner": 417,
  "smd_count": 0,
  "price_history": [
   {
@@ -11896,6 +11896,25 @@
    "matched_terms": []
   },
   {
+   "contract_no": "PCN-9034528707",
+   "reference": null,
+   "title": "Ministry of IT and TeleCommunication Hiring of Specialized Consultancy Services for Jira/Atlassian Solutions",
+   "organisation": "Pakistan Digital Authority (PDA) Islamabad",
+   "office": "Pakistan Digital Authority (PDA) Islamabad",
+   "winner": "Systems Limited",
+   "value_text": "Rs. 11 < Rs. 50 Million",
+   "value_pkr": null,
+   "value_band": "< Rs. 50 Million",
+   "awarded": null,
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/contracts/contract-details/PCN-9034528707",
+   "doc_url": "https://epms.ppra.gov.pk/pdf?file=Y29udHJhY3RfZG9jdW1lbnRzL0ppcmFfU2lnbmVkX2NvbnRyYWN0LnBkZg==",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
    "contract_no": "PCN-8628774065",
    "reference": "ISL//053/2026, ISL//054/2026, ISL//055/2026, ISL//055/2026,",
    "title": "Sui Northern Gas Pipelines Limited (SNGPL) ASSORTED SIZES OF TUBLES TYRES National Tender: TS0000012703E",
@@ -21037,6 +21056,149 @@
  ],
  "evaluations": [
   {
+   "evaluation_no": "EVL00000006449",
+   "tender_no": "TS0000018470E",
+   "reference": "T-Rehab-02",
+   "title": "REHABILITATION OF ST-16 AND OTHER ALLIED EQUIPMENT OF 747 MW COMBINED CYCLE POWER PLANT GUDDU Services Ministry of Energy (Power Division)",
+   "organisation": "Ministry of Energy (Power Division) Genco Holding Company Limited (GHCL) Kashmore - Pakistan",
+   "bid_count": 1,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-28",
+   "city": null,
+   "province": null,
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006449",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006448",
+   "tender_no": "TS0000018198E",
+   "reference": "FCS/MDR/TE/039/26",
+   "title": "Web Sling pipe lifting belt Equipments",
+   "organisation": "Sui Northern Gas Pipelines Limited (SNGPL) SNGPL Karak - Pakistan",
+   "bid_count": 8,
+   "lowest": [
+    "Aftab Trader",
+    "Fazal",
+    "GM & Sons",
+    "Multeelinx",
+    "Primehub",
+    "Shahnawaz Chattha",
+    "PK Trader",
+    "MS Trade Evolution"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-28",
+   "city": null,
+   "province": null,
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006448",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006447",
+   "tender_no": "TS0000011314E",
+   "reference": "P80242",
+   "title": "TENDER FOR EXISTING DCOUMENT MANAGEMENT SYSTEM (DMS) EASY SOFTWARE SUPPORT & LICENSE RENEWAL AT NIT HEAD OFFICE, KARACHI Services",
+   "organisation": "Ministry of Finance National Investment Trust (NIT) Karachi - Pakistan",
+   "bid_count": 1,
+   "lowest": [
+    "SHIRAZI TRADING COMPANY PVT. LTD"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-28",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006447",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006446",
+   "tender_no": "TS0000012594E",
+   "reference": "&#34;T-4199-FA(REQ-0726-1-00016) SUPPLY OF KLUBER OIL SYNTHESO GH 6-220",
+   "title": "SUPPLY OF KLUBER OIL SYNTHESO Mechanical/Machinery",
+   "organisation": "Pakistan Security Printing Corporaion (PSPC) Pakistan Security Printing Corporation (PSPC) Islamabad - Pakistan",
+   "bid_count": 2,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-28",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006446",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006442",
+   "tender_no": "TS0000015098E",
+   "reference": "46/2026-27",
+   "title": "TENDER FOR CONST. OF 2X2 DUCT LINE WITH MANHOLES FROM MARGALLAH AVENUE CHOWK TO STAFF GUEST HOUSE (PART-VI) TO BE GOT EXECUTED ACCORDING TO WAPDA/IESCO SDI/SPECIFICATION UNDER THE JURISDICTION OF CONST. DIVISION IESCO ISLAMABAD (T. NO. 46/2026-27) Civil Works",
+   "organisation": "Islamabad Electric Supply Company (IESCO) Islamabad Electric Supply Company (IESCO) Islamabad - Pakistan",
+   "bid_count": 3,
+   "lowest": [
+    "M. J. & Sons Rawalpindi"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-28",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006442",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006441",
+   "tender_no": "TS0000008999E",
+   "reference": "1/3970/26-27/NAB-L",
+   "title": "Hiring of Photocopy Services Services",
+   "organisation": "National Accountability Bureau (NAB) NAB Complex Lahore - Pakistan",
+   "bid_count": 1,
+   "lowest": [
+    "Wazarat Entrepreneurs Private Limited National Accountability Bureau (NAB)"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-28",
+   "city": "Lahore",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006441",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006440",
+   "tender_no": "TS0000081704E",
+   "reference": "P223881",
+   "title": "Rehabilitation and Renovation Of House No. 33-I, Street No. 10, Sector F-6/3, Islamabad (Official Residence Of The Foreign Secretary) Civil Works",
+   "organisation": "Ministry of Foreign Affairs Communication Security Section Islamabad - Pakistan",
+   "bid_count": 7,
+   "lowest": [
+    "CREATIVE TECHNOLOGIES"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-28",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006440",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
    "evaluation_no": "EVL00000006439",
    "tender_no": "TS0000081820E",
    "reference": "P227865",
@@ -21760,6 +21922,26 @@
    "matched_terms": []
   },
   {
+   "evaluation_no": "EVL00000006397",
+   "tender_no": "TS0000015779E",
+   "reference": "T132514",
+   "title": "STG-12/2026-27 Electrical Items",
+   "organisation": "Ministry of Energy (Power Division) Chief Engineer (Dev) PMU QESCO Quetta - Pakistan",
+   "bid_count": 2,
+   "lowest": [
+    "Shahid Engineering & Developers"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-24",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006397",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
    "evaluation_no": "EVL00000006396",
    "tender_no": "TS0000014138E",
    "reference": "SSGC/SC/NR/EPADS2/14303",
@@ -21775,6 +21957,26 @@
    "city": "Karachi",
    "province": "Sindh",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006396",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006395",
+   "tender_no": "TS0000015793E",
+   "reference": "T132385",
+   "title": "Tender No. STG-02/2026-27 Electrical Items",
+   "organisation": "Ministry of Energy (Power Division) Chief Engineer (Dev) PMU QESCO Quetta - Pakistan",
+   "bid_count": 3,
+   "lowest": [
+    "EMCO Industreis (Pvt) Ltd Lahore"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-24",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006395",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -23716,6 +23918,24 @@
    "city": "Karachi",
    "province": "Sindh",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006289",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006288",
+   "tender_no": "TS0000029376E",
+   "reference": "P197247",
+   "title": "Procurement of Group Term Assurance for the Employees of State Bank of Pakistan and SBP Banking Services Corporation Services State Bank of Pakistan (SBP)",
+   "organisation": "State Bank of Pakistan (SBP) SBP Banking Services Corporation (SBP-BSC) Head Office, Karachi Karachi - Pakistan",
+   "bid_count": 2,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-22",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006288",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -27013,6 +27233,26 @@
    "matched_terms": []
   },
   {
+   "evaluation_no": "EVL00000006108",
+   "tender_no": "TS0000081651E",
+   "reference": "P217209",
+   "title": "Purchase of Stationery Stationery",
+   "organisation": "Ministry of Finance Accountant General Pakistan Revenue (AGPR) (SO) Quetta Quetta - Pakistan",
+   "bid_count": 2,
+   "lowest": [
+    "Liaqat Paper & Stationery, RB Enterprises"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-16",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006108",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
    "evaluation_no": "EVL00000006107",
    "tender_no": "TS0000014901E",
    "reference": "SLIC/RE/JS/ISB/RWP/GUJ/014/07/2026",
@@ -27224,6 +27464,26 @@
    "city": null,
    "province": null,
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006097",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006096",
+   "tender_no": "TS0000016507E",
+   "reference": "DG-FO-NGCP-MN-01-2026-27",
+   "title": "PROCUREMENT OF POWER ANALYZER FOR GRID STATIONS UNDER DIRECTOR GENERAL FIELD OPERATIONS NGCP NORTH MULTAN Equipments",
+   "organisation": "National Grid Company of Pakistan Limited NGC NGC Multan - Pakistan",
+   "bid_count": 5,
+   "lowest": [
+    "Bismillah Enterprises National Grid Company of Pakistan Limited NGC"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-16",
+   "city": "Multan",
+   "province": "Punjab",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006096",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -30023,6 +30283,24 @@
    "city": "Islamabad",
    "province": "Islamabad",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005947",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005946",
+   "tender_no": "TS0000017339E",
+   "reference": "P159846",
+   "title": "Procurement of Services of a Consultancy firm for Conducting Compensation and Benefits Survey of State Bank of Pakistan & SBP Banking Services Corporation Miscellaneous State Bank of Pakistan (SBP)",
+   "organisation": "State Bank of Pakistan (SBP) SBP Banking Services Corporation (SBP-BSC) Head Office, Karachi Karachi - Pakistan",
+   "bid_count": 2,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Technical Evaluation",
+   "advertised": "2026-12-09",
+   "city": "Karachi",
+   "province": "Sindh",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005946",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -38805,6 +39083,46 @@
    "matched_terms": []
   },
   {
+   "evaluation_no": "EVL00000005464",
+   "tender_no": "TS0000014830E",
+   "reference": "P132478",
+   "title": "STG-10/2026-27 Electrical Items",
+   "organisation": "Ministry of Energy (Power Division) Chief Engineer (Dev) PMU QESCO Quetta - Pakistan",
+   "bid_count": 2,
+   "lowest": [
+    "sana Engineering Company Quetta"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-25",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005464",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005463",
+   "tender_no": "TS0000014829E",
+   "reference": "P132469",
+   "title": "STG-09/2026-27 Electrical Items",
+   "organisation": "Ministry of Energy (Power Division) Chief Engineer (Dev) PMU QESCO Quetta - Pakistan",
+   "bid_count": 1,
+   "lowest": [
+    "Spleen Manufacturing Pvt. Ltd Company (Private Limited)"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-25",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005463",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
    "evaluation_no": "EVL00000005462",
    "tender_no": "TS0000018151E",
    "reference": "D11583",
@@ -38820,6 +39138,26 @@
    "city": "Lahore",
    "province": "Punjab",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005462",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000005461",
+   "tender_no": "TS0000014828E",
+   "reference": "P132460",
+   "title": "STG-08/2026-27 Electrical Items",
+   "organisation": "Ministry of Energy (Power Division) Chief Engineer (Dev) PMU QESCO Quetta - Pakistan",
+   "bid_count": 1,
+   "lowest": [
+    "F.N Power"
+   ],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-11-25",
+   "city": "Quetta",
+   "province": "Balochistan",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000005461",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -59686,326 +60024,6 @@
    "city": "Rawalpindi",
    "province": "Punjab",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004372",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004371",
-   "tender_no": "TS0000014756E",
-   "reference": "Civil Works Division LESCO",
-   "title": "Civil Works Division LESCO Tender No.03 (2026-27) Info and Comm Tech",
-   "organisation": "Ministry of Energy (Power Division) Deputy Manager Civil Works Division Lahore Electric Supply Company (LESCO) Lahore - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "Rabeel Enterprises"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Lahore",
-   "province": "Punjab",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004371",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004370",
-   "tender_no": "TS0000012697E",
-   "reference": "TENDER NOTICE NO. PO/CPD/HRD/37/2026",
-   "title": "HIRING SERVICE OF SECP APPROVED/ AUTHORIZED INSTITUTES FOR THE CERTIFICATION OF AGEN’S FOUNDATION COURSE Services",
-   "organisation": "State Life Insurance Corporation of Pakistan State Life Insurance Corporation of Pakistan Karachi - Pakistan",
-   "bid_count": 1,
-   "lowest": [
-    "Pakistan Insurance Institute State Life Insurance Corporation of Pakistan"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004370",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004369",
-   "tender_no": "TS0000011928E",
-   "reference": "LCMG/PROC/LHR/66",
-   "title": "8. MAJOR RENOVATION & REFURBISHMENT WORKS OF NBP IBB QAMAR SIALVI ROAD BRANCH (1976) GUJRAT FEDC REGION Civil Works",
-   "organisation": "National Bank of Pakistan (NBP) NBP Karachi - Pakistan",
-   "bid_count": 5,
-   "lowest": [
-    "Haider & Son's"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004369",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004368",
-   "tender_no": "TS0000012762E",
-   "reference": "P103210",
-   "title": "MAJOR RENOVATION WORKS OF NBP MAIN BRANCH, NAROWAL, R.O SIALKOT Civil Works",
-   "organisation": "National Bank of Pakistan (NBP) NBP Karachi - Pakistan",
-   "bid_count": 3,
-   "lowest": [
-    "Malik Enterprises"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004368",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004367",
-   "tender_no": "TS0000012778E",
-   "reference": "P99523",
-   "title": "MAJOR RENOVATION WORKS OF NBP BHARAT BRANCH, R.O SIALKOT Civil Works",
-   "organisation": "National Bank of Pakistan (NBP) NBP Karachi - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "Malik Enterprises"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004367",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004364",
-   "tender_no": "TS0000013188E",
-   "reference": "P108004",
-   "title": "TENDER FOR PROCUREMENT OF DRINKING WATER COOLER, WATER TANK AND FILTERATION SYSTEM AT PNSC (OUTSIDE THE MASJID AREA AND WEST WHARF WORKSHOP) Miscellaneous",
-   "organisation": "Pakistan National Shipping Corporation (PNSC) PNSC Karachi - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "Zarrar & Co, Pakistan National Shipping Corporation (PNSC)"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004364",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004363",
-   "tender_no": "TS0000012777E",
-   "reference": "P106471",
-   "title": "MAJOR RENOVATION WORKS OF NBP NULLI BRANCH, R.O MIANWALI Civil Works",
-   "organisation": "National Bank of Pakistan (NBP) NBP Karachi - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "US BUILDERS & ESTATE"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004363",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004362",
-   "tender_no": "TS0000014487E",
-   "reference": "SLIC/H&#38;AI/PESH/HR&#38;ADMIN/70/2026",
-   "title": "Food and Catering Services Food Items",
-   "organisation": "State Life Insurance Corporation of Pakistan Health &#38; Accident Insurance State Life Peshawar Zone Peshawar - Pakistan",
-   "bid_count": 3,
-   "lowest": [
-    "A-Razzaq Stationers"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Peshawar",
-   "province": "Khyber Pakhtunkhwa",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004362",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004361",
-   "tender_no": "TS0000012791E",
-   "reference": "T-4216/26/MK &#34;PROCUREMENT OF DIOCTYL PHTALATE AH&#34;",
-   "title": "T-4216/26/MK \"PROCUREMENT OF DIOCTYL PHTALATE AH\" Miscellaneous",
-   "organisation": "Pakistan Security Printing Corporaion (PSPC) Pakistan Security Printing Corporation (PSPC) Islamabad - Pakistan",
-   "bid_count": 1,
-   "lowest": [
-    "Naveed Chemicals Pakistan Security Printing Corporaion (PSPC)"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Islamabad",
-   "province": "Islamabad",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004361",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004360",
-   "tender_no": "TS0000013420E",
-   "reference": "T-2055 3-Phase AMR TOD Meters (whole current)",
-   "title": "T-2055 3-Phase AMR TOD Meters (whole current) Electrical Items",
-   "organisation": "Ministry of Energy (Power Division) Quetta Electric Supply Company Quetta - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "Intelligent Metering System (Pvt) Limited"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Quetta",
-   "province": "Balochistan",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004360",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004359",
-   "tender_no": "TS0000013197E",
-   "reference": "T-2051 AAC WASP Conductor",
-   "title": "T-2051 AAC WASP Conductor Electrical Items",
-   "organisation": "Ministry of Energy (Power Division) Quetta Electric Supply Company Quetta - Pakistan",
-   "bid_count": 1,
-   "lowest": [
-    "Cable Tech (Pvt) Limited"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Quetta",
-   "province": "Balochistan",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004359",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004358",
-   "tender_no": "TS0000013182E",
-   "reference": "T-2048 LT Steel Structure 30&#39;.6 Ft",
-   "title": "T-2048 LT Steel Structure 30'.6 Ft Electrical Items",
-   "organisation": "Ministry of Energy (Power Division) Quetta Electric Supply Company Quetta - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "K S Traders"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Quetta",
-   "province": "Balochistan",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004358",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004357",
-   "tender_no": "TS0000012624E",
-   "reference": "P-113242/T3-02/2026",
-   "title": "Major Overhauling of propulsion engine make (Cummins 6 BT) installed on board GRP-VII Mechanical/Machinery",
-   "organisation": "Ministry of Maritime Affairs Karachi Port Trust Karachi - Pakistan",
-   "bid_count": 2,
-   "lowest": [
-    "Dreams Unlimited"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004357",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004356",
-   "tender_no": "TS0000012628E",
-   "reference": "P-110308/E-02/2026",
-   "title": "Major overhauling of standby Diesel Generator Engine make (Deutz 325-KVA) for electrical power energy needs at KPT premises Mechanical/Machinery",
-   "organisation": "Ministry of Maritime Affairs Karachi Port Trust Karachi - Pakistan",
-   "bid_count": 3,
-   "lowest": [],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004356",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004354",
-   "tender_no": "TS0000012631E",
-   "reference": "P-112771/E-01/2026",
-   "title": "Excavation and laying of underground 240 mm2, 4-core armoured cable from K.E. transformer to Ghans Bandar Substation of power factor panel at East Wharf Mechanical/Machinery",
-   "organisation": "Ministry of Maritime Affairs Karachi Port Trust Karachi - Pakistan",
-   "bid_count": 3,
-   "lowest": [
-    "DECENT ELECTRIC SERVICS"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004354",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004353",
-   "tender_no": "TS0000011879E",
-   "reference": "05/LZC/FIELD/2026",
-   "title": "FURNITURE ITEMS AND AIR CONDITIONERS Furniture/Fixture",
-   "organisation": "State Life Insurance Corporation of Pakistan HRA&#38;P, Lahore Zone Central Lahore - Pakistan",
-   "bid_count": 8,
-   "lowest": [
-    "Elegant Manpower Services",
-    "Sattar Traders",
-    "Usman Traders State Life Insurance Corporation of Pakistan"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-19",
-   "city": "Lahore",
-   "province": "Punjab",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004353",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
