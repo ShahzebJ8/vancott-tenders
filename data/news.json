@@ -1,35 +1,22 @@
 {
- "generated": "2026-12-27T21:18:46+00:00",
- "count": 41,
- "relevant_count": 16,
- "domestic_count": 12,
+ "generated": "2026-12-28T01:32:52+00:00",
+ "count": 29,
+ "relevant_count": 7,
+ "domestic_count": 6,
  "sources": {
-  "Dawn": "ok (16)",
+  "Dawn": "error: RuntimeError",
   "Business Recorder": "ok (13)",
   "The Express Tribune": "ok (5)",
   "ARY News": "ok (5)"
  },
  "stories": [
   {
-   "title": "Commission proposes post-privatisation reforms to alleviate power distribution issues",
-   "url": "https://www.dawn.com/news/2054165/commission-proposes-post-privatisation-reforms-to-alleviate-power-distribution-issues",
-   "source": "Dawn",
-   "published": "2026-12-27T15:59:17+00:00",
-   "summary": "ISLAMABAD: Ahead of the privatisation of three power distribution companies (Discos) before the end of fiscal year 2026-27, the Privatisation Commission on Sunday unveiled details of the proposed post-privatisation regulatory framework, which aims to transform the country’s ailing power distribution sector. The governm…",
-   "image": "https://i.dawn.com/large/2024/10/1509473246c2c18.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Customs foils attempt to smuggle foreign currency worth over Rs40m at Islamabad airport",
-   "url": "https://www.dawn.com/news/2054106/customs-foils-attempt-to-smuggle-foreign-currency-worth-over-rs40m-at-islamabad-airport",
-   "source": "Dawn",
-   "published": "2026-12-27T03:13:45+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/06/1908221783b2084.webp",
+   "title": "Slow progress on hydropower project: Senior official expresses his displeasure",
+   "url": "https://www.brecorder.com/news/40455524/slow-progress-on-hydropower-project-senior-official-expresses-his-displeasure",
+   "source": "Business Recorder",
+   "published": "2026-12-28T00:03:56+00:00",
+   "summary": "PESHAWAR: The Khyber Pakhtunkhwa Secretary of Energy &Power, Mohammad Zubair Khan, has expressed serious displeasure over the slow progress of the 69 MW Lawi Hydropower Project in District Chitral. The official directed the Pakhtunkhwa Energy Development Organization (PEDO) to accelerate construction activities and ens…",
+   "image": "https://i.brecorder.com/large/2025/12/0406224792485d1.webp",
    "topics": [
     "Construction & projects"
    ],
@@ -37,96 +24,29 @@
    "domestic": true
   },
   {
-   "title": "DPM Dar reviews wheat stock positions",
-   "url": "https://www.dawn.com/news/2054052/dpm-dar-reviews-wheat-stock-positions",
-   "source": "Dawn",
-   "published": "2026-12-27T03:13:11+00:00",
-   "summary": "ISLAMABAD: Deputy Prime Minister and Forei­gn Minister Ishaq Dar chaired a follow-up meeting of the Steering Committee on Wheat Import for 2026-27 on Saturday. The committee held detailed deliberations on prevailing stock positions and nationwide supply, with particular focus on provincial requirements. To ensure adequ…",
-   "image": "https://i.dawn.com/large/2024/05/664ab3a3c0056.jpg",
+   "title": "Adopting strategy for solving problems facing Karachi inevitable: PDP",
+   "url": "https://www.brecorder.com/news/40455530/adopting-strategy-for-solving-problems-facing-karachi-inevitable-pdp",
+   "source": "Business Recorder",
+   "published": "2026-12-28T00:03:56+00:00",
+   "summary": "KARACHI: Pasban Democratic Party Chairman Altaf Shakoor has stated that all relevant institutions must work under an integrated strategy to solve Karachi’s long-standing urban issues. Problems like water scarcity, drainage, urban flooding, garbage piles, and unsafe constructions cannot be resolved through the actions o…",
+   "image": "https://i.brecorder.com/large/2025/06/684352d798ba1.jpg",
    "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Auto parts, vehicles imports surge in July-Nov",
-   "url": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
-   "source": "Dawn",
-   "published": "2026-12-27T00:44:03+00:00",
-   "summary": "KARACHI: Imports of parts and accessories by assemblers, as well as the arrival of new and used cars, increased by 19 per cent and 44pc year on year (YoY), respectively, during July-November FY27, indicating that purchases of both locally assembled and imported vehicles are likely to continue in the coming months despi…",
-   "image": "https://i.dawn.com/large/2026/09/240730572a9417d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Costly electricity, flour reverse weekly inflation's declining trend",
-   "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
-   "source": "Dawn",
-   "published": "2026-12-26T16:44:09+00:00",
-   "summary": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and electricity, official data showed. The SPI, which is used to gauge inflation on a wee…",
-   "image": "https://i.dawn.com/large/2026/06/30210352ac4f5d1.webp",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Flour millers shock consumers with fresh hikes",
-   "url": "https://www.dawn.com/news/2053858/flour-millers-shock-consumers-with-fresh-hikes",
-   "source": "Dawn",
-   "published": "2026-12-26T02:40:09+00:00",
-   "summary": "KARACHI: Despite wheat imports from October onwards, flour mills continued to shock consumers with fresh price hikes across all varieties. Prices of flour No. 2.5, maida (super fine flour) and fine flour have been raised to Rs172, Rs200 and Rs206, a rise of Rs10-20 per kg. As retailers are already selling No. 2.5 and f…",
-   "image": "https://i.dawn.com/large/2026/10/10034047eaa5392.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "PSX extends losses for third straight week amid regional tensions",
-   "url": "https://www.dawn.com/news/2053853/psx-extends-losses-for-third-straight-week-amid-regional-tensions",
-   "source": "Dawn",
-   "published": "2026-12-26T02:40:09+00:00",
-   "summary": "KARACHI: The Pakistan Stock Exchange (PSX) remained under pressure for a third consecutive week, as deteriorating regional security conditions, a lack of positive triggers and fresh International Monetary Fund (IMF) benchmarks kept investor sentiment subdued. Under commitments made to the IMF, which paved the way for t…",
-   "image": "https://i.dawn.com/large/2026/04/050846012869c0f.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
+    "Construction & projects"
    ],
    "relevant": true,
    "domestic": true
   },
   {
-   "title": "Trade gap with seven Mideast countries narrows",
-   "url": "https://www.dawn.com/news/2053855/trade-gap-with-seven-mideast-countries-narrows",
-   "source": "Dawn",
-   "published": "2026-12-26T02:40:09+00:00",
-   "summary": "ISLAMABAD: Pakistan’s trade deficit with seven Middle Eastern countries narrowed by 20.67pc to $5.08 billion in the first five months of FY27 from $6.405bn in the corresponding period last year, driven largely by a contraction in imports. However, the trade deficit widened by 18.01pc to $1.33bn in November from a year …",
-   "image": "https://i.dawn.com/large/2026/12/2603234390b2344.webp",
+   "title": "QistBazaar Expo concludes",
+   "url": "https://www.brecorder.com/news/40455535/qistbazaar-expo-concludes",
+   "source": "Business Recorder",
+   "published": "2026-12-28T00:03:56+00:00",
+   "summary": "KARACHI: QistBazaar Expo 2026 brought together more than 25 local and international brands at the Karachi Expo Centre, offering products through installment payment plans. The three-day event, featured a range of products, including home appliances, smartphones, laptops, motorcycles, electric vehicles and solar solutio…",
+   "image": "https://i.brecorder.com/large/2023/04/64320bec5b382.jpg",
    "topics": [
-    "Economy"
+    "Energy & power"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "SME borrowers jump by 81pc in two years",
-   "url": "https://www.dawn.com/news/2053616/sme-borrowers-jump-by-81pc-in-two-years",
-   "source": "Dawn",
-   "published": "2026-12-24T23:57:00+00:00",
-   "summary": "KARACHI: The number of SME borrowers surged by 81 per cent over the past two fiscal years, while the non-performing loan (NPL) ratio fell to 12pc from 18pc. This was revealed in the report titled “Banking Sector Insights and Statistics 2026”, released by A. F. Ferguson and Co (PwC Pakistan) on Thursday. “SME and agricu…",
-   "image": "https://i.dawn.com/large/2026/12/25081937f94bb03.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -169,53 +89,40 @@
    "domestic": true
   },
   {
-   "title": "Iran prioritises military spending as war squeezes finances",
-   "url": "https://www.brecorder.com/news/40455502/iran-prioritises-military-spending-as-war-squeezes-finances",
+   "title": "The stock market’s next act",
+   "url": "https://www.brecorder.com/news/40455542/the-stock-markets-next-act",
    "source": "Business Recorder",
-   "published": "2026-12-27T12:29:34+00:00",
-   "summary": "DUBAI: Iran plans to devote almost 13% of its public budget to bolstering its military capabilities next year, President Masoud Pezeshkian said on Sunday, despite mounting financial pressure from the war with the United States. “Allocations for strengthening the defence structure have increased to 12.9% of the public b…",
-   "image": "https://i.brecorder.com/large/2026/08/240143351da2e32.webp",
+   "published": "2026-12-28T01:30:53+00:00",
+   "summary": "After three extraordinary years, Pakistan’s equity market is heading into 2027 with a rather different set of challenges. The KSE-100 gained 54.5 percent in 2023, 84.3 percent in 2024 and another 51.2 percent in 2025. The current year, however, has been less rewarding. Despite touching an all-time high of 189,167 in Ja…",
+   "image": "https://i.brecorder.com/large/2025/12/22094645abfa97a.webp",
    "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
-   "url": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
-   "source": "Dawn",
-   "published": "2026-12-27T10:07:11+00:00",
-   "summary": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public auction of the entire quantity of LPG, anno­u…",
-   "image": "https://i.dawn.com/large/2026/01/180943372accd9d.webp",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Israeli shelling damages water pumping station in southern Syria",
-   "url": "https://www.brecorder.com/news/40455498/israeli-shelling-damages-water-pumping-station-in-southern-syria",
-   "source": "Business Recorder",
-   "published": "2026-12-27T09:49:20+00:00",
-   "summary": "DAMASCUS: Israeli artillery shelling damaged a water pumping station in Syria’s southern Quneitra province on Sunday, putting it ​out of service and cutting electricity to three nearby communities, ‌Syria’s energy ministry said. The al-Asbah station, which supplies drinking water to around 15,000 people, had been rehab…",
-   "image": "https://i.brecorder.com/large/2025/09/22010147aeb1741.webp",
-   "topics": [
-    "Energy & power"
+    "Economy"
    ],
    "relevant": false,
    "domestic": false
   },
   {
-   "title": "Less than 2pc of salaried taxpayers foot over 45pc of income tax bill: IMF report",
-   "url": "https://www.dawn.com/news/2054095/less-than-2pc-of-salaried-taxpayers-foot-over-45pc-of-income-tax-bill-imf-report",
-   "source": "Dawn",
-   "published": "2026-12-27T02:24:19+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/01/120721069cc4cdd.webp",
+   "title": "Seafood exports to China rise 21pc in Jan-Nov 2026",
+   "url": "https://www.brecorder.com/news/40455545/seafood-exports-to-china-rise-21pc-in-jan-nov-2026",
+   "source": "Business Recorder",
+   "published": "2026-12-28T00:09:16+00:00",
+   "summary": "BEIJING: Pakistan’s seafood exports to China reached USD 241.19 million during the first 11 months of 2026, up 20.91 percent from USD 199.48 million a year earlier, according to the General Administration of Customs of China (GACC). Exports of unspecified frozen fish reached USD 67.54 million, up 18.13 percent year on …",
+   "image": "https://i.brecorder.com/large/2026/05/161621127f41f61.webp",
    "topics": [
-    "Budget & spending"
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Ahsan arrives in Dhaka",
+   "url": "https://www.brecorder.com/news/40455520/ahsan-arrives-in-dhaka",
+   "source": "Business Recorder",
+   "published": "2026-12-28T00:03:56+00:00",
+   "summary": "DHAKA: Federal Minister for Planning, Development and Special Initiatives Professor Ahsan Iqbal arrived here on Sunday on a three-day official visit to Bangladesh. Upon arrival at Hazrat Shahjalal International Airport, the minister was received by an Additional Secretary of Bangladesh’s Ministry of Foreign Affairs and…",
+   "image": "https://i.brecorder.com/large/2022/08/2716135056c9658.jpg",
+   "topics": [
+    "Construction & projects"
    ],
    "relevant": true,
    "domestic": false
@@ -256,19 +163,6 @@
    "image": null,
    "topics": [
     "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Over three-quarters of PSDP projects hit by delays, planning ministry tells National Assembly",
-   "url": "https://www.dawn.com/news/2053889/over-three-quarters-of-psdp-projects-hit-by-delays-planning-ministry-tells-national-assembly",
-   "source": "Dawn",
-   "published": "2026-12-26T02:41:10+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/12/2607402273a6814.webp",
-   "topics": [
-    "Budget & spending"
    ],
    "relevant": true,
    "domestic": false
@@ -336,45 +230,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "World Bank-affiliated think tank questions IMF call to lower income tax threshold",
-   "url": "https://www.dawn.com/news/2053689/world-bank-affiliated-think-tank-questions-imf-call-to-lower-income-tax-threshold",
-   "source": "Dawn",
-   "published": "2026-12-25T03:25:15+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "FBR orders quarterly scrutiny of steel melters and composite units to ensure compliance",
-   "url": "https://www.dawn.com/news/2053686/fbr-orders-quarterly-scrutiny-of-steel-melters-and-composite-units-to-ensure-compliance",
-   "source": "Dawn",
-   "published": "2026-12-25T03:15:15+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/12/250814182021b3e.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "13 trading companies likely to bid for Trad­ing Cor­poration of Pakis­tan's international wheat tender",
-   "url": "https://www.dawn.com/news/2053683/13-trading-companies-likely-to-bid-for-trading-corporation-of-pakistans-international-wheat-tender",
-   "source": "Dawn",
-   "published": "2026-12-25T03:03:32+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2023/03/2708223304289c8.jpg",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
@@ -466,19 +321,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "IMF says Middle East war has slowed Pakistan's economic recovery, calls for pursuing structural reforms",
-   "url": "https://www.dawn.com/news/2053426/imf-says-middle-east-war-has-slowed-pakistans-economic-recovery-calls-for-pursuing-structural-reforms",
-   "source": "Dawn",
-   "published": "2026-12-24T05:38:22+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2021/08/612458685b135.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
