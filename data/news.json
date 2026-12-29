@@ -1,15 +1,68 @@
 {
- "generated": "2026-12-29T10:26:50+00:00",
- "count": 36,
- "relevant_count": 11,
- "domestic_count": 12,
+ "generated": "2026-12-29T18:16:47+00:00",
+ "count": 40,
+ "relevant_count": 12,
+ "domestic_count": 13,
  "sources": {
-  "Dawn": "ok (16)",
+  "Dawn": "ok (15)",
   "Business Recorder": "ok (11)",
   "The Express Tribune": "ok (3)",
-  "ARY News": "ok (6)"
+  "ARY News": "ok (7)"
  },
  "stories": [
+  {
+   "title": "Pakistan, ADB sign $165mn loan agreements",
+   "url": "https://www.brecorder.com/news/40455868/pakistan-adb-sign-165mn-loan-agreements",
+   "source": "Business Recorder",
+   "published": "2026-12-29T16:31:19+00:00",
+   "summary": "Pakistan and the Asian Development Bank (ADB) on Tuesday signed two loan agreements worth USD 165 million to improve water supply, sanitation services and urban infrastructure in Sindh. The agreements include a USD 150 million concessional loan for Phase-I of the Sindh Transformational Accelerated Rural Water Supply, S…",
+   "image": "https://i.brecorder.com/large/2026/12/292130545422786.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Rupee registers gain against US dollar",
+   "url": "https://www.brecorder.com/news/40455843/intra-day-update-rupee-records-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-29T15:35:48+00:00",
+   "summary": "The Pakistani rupee strengthened against the US dollar, appreciating 0.01% in the inter-bank market on Tuesday. At close, the local currency settled at 276.07, a gain of Re0.03, against the greenback. On Monday , the local unit closed at 276.10. Interbank closing #ExchangeRate for today https://t.co/CNwmWbwNsH #sbpexch…",
+   "image": "https://i.brecorder.com/large/2026/12/29084618a10b38e.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Govt announces power relief package for industries in bid to boost exports",
+   "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
+   "source": "Dawn",
+   "published": "2026-12-29T14:59:26+00:00",
+   "summary": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027. Addressing a ceremony in Islamabad organised for the package, the premier said, “Starting January, for industries across all of Pakistan, wh…",
+   "image": "https://i.dawn.com/large/2026/12/29195710dd525d1.webp",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Banks to remain closed for public dealing on January 1",
+   "url": "https://www.brecorder.com/news/40455857/banks-to-remain-closed-for-public-dealing-on-january-1",
+   "source": "Business Recorder",
+   "published": "2026-12-29T14:17:19+00:00",
+   "summary": "The State Bank of Pakistan (SBP) will remain closed for public dealing on Friday, January 1, 2027, on account of a bank holiday, the central bank announced on Tuesday. “All banks/DFIs/MFBs shall, therefore, remain closed for public dealing on the aforementioned date,” the SBP said in a statement. However, all employees…",
+   "image": "https://i.brecorder.com/large/2026/12/29191609be6af2a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Costly food squeezes Pakistani consumers in 2026",
    "url": "https://www.dawn.com/news/2054468/costly-food-squeezes-pakistani-consumers-in-2026",
@@ -63,19 +116,6 @@
    "domestic": true
   },
   {
-   "title": "Rupee records gain against US dollar",
-   "url": "https://www.brecorder.com/news/40455649/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-28T13:45:13+00:00",
-   "summary": "The Pakistani rupee strengthened against the US dollar in the inter-bank market on Monday. At close, the local currency settled at 276.10, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/xl6wdmdivo #sbpexchangerate pic.twitter.com/l7i9pAkO14 — SBP (@StateBank_Pak) Decembe…",
-   "image": "https://i.brecorder.com/large/2026/12/020743429edcfe5.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Regu­latory fram­ework after Discos privatisation proposed",
    "url": "https://www.dawn.com/news/2054295/regulatory-framework-after-discos-privatisation-proposed",
    "source": "Dawn",
@@ -97,19 +137,6 @@
    "image": "https://i.dawn.com/large/2024/10/1509473246c2c18.jpg",
    "topics": [
     "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Customs foils attempt to smuggle foreign currency worth over Rs40m at Islamabad airport",
-   "url": "https://www.dawn.com/news/2054106/customs-foils-attempt-to-smuggle-foreign-currency-worth-over-rs40m-at-islamabad-airport",
-   "source": "Dawn",
-   "published": "2026-12-27T03:13:45+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/06/1908221783b2084.webp",
-   "topics": [
-    "Construction & projects"
    ],
    "relevant": true,
    "domestic": true
@@ -141,20 +168,6 @@
    "domestic": true
   },
   {
-   "title": "Costly electricity, flour reverse weekly inflation's declining trend",
-   "url": "https://www.dawn.com/news/2053942/costly-electricity-flour-reverse-weekly-inflations-declining-trend",
-   "source": "Dawn",
-   "published": "2026-12-26T16:44:09+00:00",
-   "summary": "ISLAMABAD: Short-term inflation, measured by the Sensitive Price Index (SPI), accelerated to 9.29 per cent year-on-year in the week ending Dec 24 from 8.78pc in the preceding week , driven primarily by higher prices of wheat flour and electricity, official data showed. The SPI, which is used to gauge inflation on a wee…",
-   "image": "https://i.dawn.com/large/2026/06/30210352ac4f5d1.webp",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Pakistan ‘accelerates’ privatisation of Karachi, Lahore and Islamabad airports",
    "url": "https://arynews.tv/pakistan-accelerates-privatisation-of-karachi-lahore-and-islamabad-airports",
    "source": "ARY News",
@@ -166,6 +179,72 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "JazzCash rolls out mobile app upgrade to further strengthen security",
+   "url": "https://www.brecorder.com/news/40455872/jazzcash-rolls-out-mobile-app-upgrade-to-further-strengthen-security",
+   "source": "Business Recorder",
+   "published": "2026-12-29T18:08:20+00:00",
+   "summary": "JazzCash has rolled out an upgraded version of its mobile application as part of its commitment to strengthen platform security and enhance protection for customer accounts. The upgrade builds on the company’s broader investment in modernising its technology infrastructure, including its cloud-native architecture, enha…",
+   "image": "https://i.brecorder.com/large/2026/08/2510500030329be.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan to cut industrial power tariff to Rs25.20 per unit from January",
+   "url": "https://www.brecorder.com/news/40455845/pakistan-to-cut-industrial-power-tariff-to-rs2520-per-unit-from-january",
+   "source": "Business Recorder",
+   "published": "2026-12-29T15:27:54+00:00",
+   "summary": "Pakistan will reduce electricity tariffs for industrial consumers to 9 cents, or Rs25.20 per unit, from January 2027, Prime Minister Shehbaz Sharif said on Tuesday, as the government seeks to lower production costs and boost exports. The industrial electricity package will take effect next month and is aimed at increas…",
+   "image": "https://i.ytimg.com/vi/-OACT1IzgW4/maxresdefault.jpg",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks",
+   "url": "https://www.brecorder.com/news/40455855/most-gulf-bourses-rise-despite-us-iran-tensions-shipping-attacks",
+   "source": "Business Recorder",
+   "published": "2026-12-29T14:07:12+00:00",
+   "summary": "Most Gulf stock markets closed higher on Tuesday, despite the US-Iran standoff, renewed attacks on key shipping routes and fresh clashes between Saudi Arabia and Houthis. Iran on Monday ruled out negotiations with the US, while the US military said it had destroyed an Iranian sea drone suspected of trying to mine the S…",
+   "image": "https://i.brecorder.com/large/2023/10/6520abbe6ce6e.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: KSE-100 closes higher after surrendering bulk of intra-day gains",
+   "url": "https://www.brecorder.com/news/40455797/psx-kse-100-closes-higher-after-surrendering-bulk-of-intra-day-gains",
+   "source": "Business Recorder",
+   "published": "2026-12-29T13:25:48+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Tuesday, with the benchmark KSE-100 Index initially gaining momentum but surrendering a significant portion of its intra-day gains towards the close. The benchmark index climbed to an intra-day high of 167,884.45 points, supported by buying activ…",
+   "image": "https://i.brecorder.com/large/2026/12/29100948049def4.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India rupee hits over one-month low, recovers to end little changed",
+   "url": "https://www.brecorder.com/news/40455833/india-rupee-hits-over-one-month-low-recovers-to-end-little-changed",
+   "source": "Business Recorder",
+   "published": "2026-12-29T10:57:49+00:00",
+   "summary": "MUMBAI: The Indian rupee dipped to its weakest level in over a month on Tuesday, weighed by a spurt in corporate flows and an uptick in oil prices, while intermittent dollar sales by state-run lenders kept a lid on losses. The Indian rupee closed at 93.5725 per dollar, barely changed from its close at 93.4950 in the pr…",
+   "image": "https://i.brecorder.com/large/2026/11/260753201ca9304.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "Yuan firms to two-week high on strong fix",
@@ -208,14 +287,14 @@
    "domestic": false
   },
   {
-   "title": "PSX: buying at equities, KSE-100 up nearly 1,100 points",
-   "url": "https://www.brecorder.com/news/40455797/psx-buying-at-equities-kse-100-up-nearly-1100-points",
-   "source": "Business Recorder",
-   "published": "2026-12-29T06:44:31+00:00",
-   "summary": "Buying interest was observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining nearly 1,100 points during the trading session on Tuesday. At 11:40am, the benchmark index hovered at 167,813.34, up 1,074.06 points or 0.64%. “We expect the market to remain range-bound today, with investors lik…",
-   "image": "https://i.brecorder.com/large/2026/12/29100948049def4.webp",
+   "title": "All industries to get electricity at Rs25.2 per unit from January: PM Shehbaz",
+   "url": "https://tribune.com.pk/story/2648003/all-industries-to-get-electricity-at-rs252-per-unit-from-january-pm-shehbaz",
+   "source": "The Express Tribune",
+   "published": "2026-12-29T07:26:21+00:00",
+   "summary": "Says government has addressed industry's demand for competitive power tariff to boost production",
+   "image": null,
    "topics": [
-    "Economy"
+    "Energy & power"
    ],
    "relevant": false,
    "domestic": false
@@ -275,19 +354,6 @@
    "domestic": false
   },
   {
-   "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
-   "url": "https://www.brecorder.com/news/40455780/dollar-stands-strong-as-strikes-on-cuba-lift-safe-haven-demand-yen-lingers",
-   "source": "Business Recorder",
-   "published": "2026-12-29T03:50:07+00:00",
-   "summary": "TOKYO: The dollar stood strong and the yen languished near a five-month low on Tuesday as US strikes on Cuba added to geopolitical tensions that have supported demand for safe-haven assets. The greenback held near a 21-month high against major currencies to be on course for its best year since 2022, ​holding its ground…",
-   "image": "https://i.brecorder.com/large/2026/12/29084618a10b38e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Stakeholders propose crypto tax codes for businesses' virtual asset and blockchain work",
    "url": "https://www.dawn.com/news/2054529/stakeholders-propose-crypto-tax-codes-for-businesses-virtual-asset-and-blockchain-work",
    "source": "Dawn",
@@ -301,38 +367,12 @@
    "domestic": false
   },
   {
-   "title": "Power sector debt tops Rs1.7tr",
-   "url": "https://tribune.com.pk/story/2647869/power-sector-debt-tops-rs17tr",
-   "source": "The Express Tribune",
-   "published": "2026-12-28T16:05:12+00:00",
-   "summary": "Distribution firms add Rs226b in Q1 as bill under-recovery is biggest driver",
-   "image": null,
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Gold loses Rs3,600 amid global selloff",
    "url": "https://tribune.com.pk/story/2647876/gold-loses-rs3600-amid-global-selloff",
    "source": "The Express Tribune",
    "published": "2026-12-28T16:05:12+00:00",
    "summary": "Safe haven drops as dollar strengthens globally; rupee inches up",
    "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "US stocks lower after Trump announces Cuba strikes",
-   "url": "https://www.brecorder.com/news/40455667/us-stocks-lower-after-trump-announces-cuba-strikes",
-   "source": "Business Recorder",
-   "published": "2026-12-28T15:09:44+00:00",
-   "summary": "NEW YORK: Wall Street stocks opened lower Monday after President Donald Trump announced military strikes on Cuba and criticized a congressional bill tightening chip exports to China. Trump described a “precision strike” on Cuba’s “offensive drone and missile program” in a move widely criticized by US allies. Trump also…",
-   "image": "https://i.brecorder.com/large/2021/11/6183e85501f42.jpg",
    "topics": [
     "Economy"
    ],
@@ -412,6 +452,19 @@
    "published": "2026-11-30T16:43:19+00:00",
    "summary": "Minister says the initiative was expected to generate $45.4 million in additional export revenue",
    "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock ends higher as KSE-100 index gains over 300 points",
+   "url": "https://arynews.tv/psx-stock-ends-higher-as-kse-100-index-gains-over-300-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock ends higher as KSE-100 index gains over 300 points",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/09/FotoJet-39.jpg",
    "topics": [
     "Economy"
    ],
