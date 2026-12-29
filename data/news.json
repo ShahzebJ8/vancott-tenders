@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-28T19:46:56+00:00",
- "count": 40,
- "relevant_count": 12,
- "domestic_count": 12,
+ "generated": "2026-12-29T02:49:12+00:00",
+ "count": 44,
+ "relevant_count": 16,
+ "domestic_count": 16,
  "sources": {
   "Dawn": "ok (17)",
   "Business Recorder": "ok (9)",
@@ -10,6 +10,58 @@
   "ARY News": "ok (6)"
  },
  "stories": [
+  {
+   "title": "Over 67pc work on Islamabad Expressway Road completed",
+   "url": "https://www.brecorder.com/news/40455715/over-67pc-work-on-islamabad-expressway-road-completed",
+   "source": "Business Recorder",
+   "published": "2026-12-29T00:12:13+00:00",
+   "summary": "ISLAMABAD: More than 67 percent of construction work on the Islamabad Expressway Service Road (East), stretching approximately 8.5 kilometres from Faizabad to Gulberg, has been completed, according to the Capital Development Authority (CDA). The project comprises a three-lane dual carriageway, with construction continu…",
+   "image": "https://i.brecorder.com/large/2026/12/29011137eb164fd.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "KWSC upgrades nine pumping stations, installs 75,000 manhole covers",
+   "url": "https://www.brecorder.com/news/40455735/kwsc-upgrades-nine-pumping-stations-installs-75000-manhole-covers",
+   "source": "Business Recorder",
+   "published": "2026-12-29T00:12:13+00:00",
+   "summary": "KARACHI: The Karachi Water and Sewerage Corporation completed many infrastructure development projects in 2026, focusing on improving the city’s water supply and sewerage systems, upgrading pumping facilities and strengthening public safety. The projects included the rehabilitation and modernisation of nine pumping sta…",
+   "image": "https://i.brecorder.com/large/2026/12/13043048310f8bb.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "CS orders removal of M-9 encroachments",
+   "url": "https://www.brecorder.com/news/40455736/cs-orders-removal-of-m-9-encroachments",
+   "source": "Business Recorder",
+   "published": "2026-12-29T00:12:13+00:00",
+   "summary": "KARACHI: Sindh Chief Secretary Asif Hyder Shah has ordered the removal of encroachments along the M-9 Motorway and directed Karachi authorities to prepare a comprehensive traffic management plan, with particular focus on roads connecting the megacity to its ports. Chairing a meeting on motorway and traffic management o…",
+   "image": "https://i.brecorder.com/large/2026/08/2400335807c4522.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Murree Brewery’s petition: LHC dismisses appeal of E&T dept",
+   "url": "https://www.brecorder.com/news/40455757/murree-brewerys-petition-lhc-dismisses-appeal-of-eampt-dept",
+   "source": "Business Recorder",
+   "published": "2026-12-29T00:12:13+00:00",
+   "summary": "LAHORE: The Lahore High Court has dismissed an appeal of the Excise and Taxation Department through its secretary challenging the verdict of a single bench of the august court which accepted the petition of Murree Brewery Company Limited. The court remarked that single bench had rightly set aside the notification of th…",
+   "image": "https://i.brecorder.com/large/2025/03/21053449589461f.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning",
    "url": "https://www.dawn.com/news/2054370/ecc-approves-rs129bn-grant-to-clear-power-sector-circular-debt-rs15bn-to-promote-digital-learning",
@@ -169,27 +221,40 @@
    "domestic": true
   },
   {
-   "title": "ECC approves Rs129bn to clear power sector circular debt, Rs1.5bn for digital learning",
-   "url": "https://www.brecorder.com/news/40455665/ecc-approves-rs129bn-to-clear-power-sector-circular-debt-rs15bn-for-digital-learning",
+   "title": "Russian oil exports beyond China, India remain limited in 2026",
+   "url": "https://www.brecorder.com/news/40455720/russian-oil-exports-beyond-china-india-remain-limited-in-2026",
    "source": "Business Recorder",
-   "published": "2026-12-28T16:57:59+00:00",
-   "summary": "The Economic Coordination Committee (ECC) of the Cabinet on Monday approved a Technical Supplementary Grant (TSG) of Rs129 billion, primarily aimed at clearing the existing stock of circular debt in the power sector. The decision was taken during a meeting of the ECC chaired by Federal Minister for Finance and Revenue …",
-   "image": "https://i.brecorder.com/large/2026/12/2819270582b2fe7.webp",
+   "published": "2026-12-29T00:12:13+00:00",
+   "summary": "RUSSIA: Russian crude oil exports to markets outside its two biggest buyers, China and India, remained limited in 2026 as strong demand from Beijing and New Delhi and legal and financing hurdles constrained shipments, traders said and LSEG data showed . China and India are on track for record Russian oil imports this y…",
+   "image": "https://i.brecorder.com/large/2025/06/684b2f3e313c2.gif",
    "topics": [
-    "Energy & power"
+    "Economy"
    ],
    "relevant": false,
    "domestic": false
   },
   {
-   "title": "Gold, dollars, and Pakistan's external resilience",
-   "url": "https://www.brecorder.com/news/40455669/gold-dollars-and-pakistans-external-resilience",
+   "title": "Japan’s Nov oil imports rise as US shipments surge",
+   "url": "https://www.brecorder.com/news/40455726/japans-nov-oil-imports-rise-as-us-shipments-surge",
    "source": "Business Recorder",
-   "published": "2026-12-28T16:13:36+00:00",
-   "summary": "As 2026 draws to a close, the behaviour of gold presents an interesting economic contradiction. Despite an unresolved conflict in the Middle East, elevated energy prices and persistent inflationary pressures, the precious metal remains approximately 35% below its January peak of nearly $5,600 an ounce. Gold was trading…",
-   "image": "https://i.brecorder.com/large/2026/07/08192907fbb2a19.webp",
+   "published": "2026-12-29T00:12:13+00:00",
+   "summary": "TOKYO: Japan’s crude oil imports rose for a second straight month in November from a year earlier, up 5.3 percent to 2.56 million barrels per day (12.2 million kilolitres), with US shipments more than quadrupling, the trade ministry said on Monday. The Middle East accounted for just 76.0 percent of Japan’s crude import…",
+   "image": "https://i.brecorder.com/large/2024/07/1618593616b1538.jpg",
    "topics": [
     "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "HCSTSI welcomes cut in industrial power tariffs",
+   "url": "https://www.brecorder.com/news/40455740/hcstsi-welcomes-cut-in-industrial-power-tariffs",
+   "source": "Business Recorder",
+   "published": "2026-12-29T00:12:13+00:00",
+   "summary": "HYDERANAD: President Hyderabad Chamber of Small Traders & Small Industry, Nadeem Ahmed Siddiqui, Senior Vice President Muhammad Fahad Mian and Vice President Irfan Arbiani, in a joint statement, welcomed the initiatives taken by Prime Minister of Pakistan Mian Muhammad Shehbaz Sharif and his directions to reduce indust…",
+   "image": "https://i.brecorder.com/large/2024/04/66147d6ee80de.jpg",
+   "topics": [
+    "Energy & power"
    ],
    "relevant": false,
    "domestic": false
@@ -214,19 +279,6 @@
    "published": "2026-12-28T13:30:12+00:00",
    "summary": "The Pakistan Stock Exchange (PSX) witnessed a volatile trading session on Monday, with the benchmark KSE-100 Index initially gaining ground before coming under sustained selling pressure during the second half of the session to close in negative territory. The benchmark index opened on a positive trajectory, climbing t…",
    "image": "https://i.brecorder.com/large/2026/12/23100123186d384.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "China's November net gold imports via Hong Kong fall 17.8% m/m",
-   "url": "https://www.brecorder.com/news/40455654/chinas-november-net-gold-imports-via-hong-kong-fall-178-mm",
-   "source": "Business Recorder",
-   "published": "2026-12-28T12:08:07+00:00",
-   "summary": "China’s net gold imports via Hong Kong in November fell 17.8% from October, Hong Kong Census and Statistics Department data showed on Monday. The world’s top gold consumer imported a net 62.66 metric tons in November, compared with 76.194 tons in October, the data showed. China’s total gold imports via Hong Kong were 7…",
-   "image": "https://i.brecorder.com/large/2026/07/220109151ce72bc.webp",
    "topics": [
     "Economy"
    ],
