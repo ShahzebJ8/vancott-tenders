@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T23:55:13+00:00",
- "count": 48,
- "relevant_count": 19,
- "domestic_count": 24,
+ "generated": "2026-12-30T04:47:57+00:00",
+ "count": 31,
+ "relevant_count": 10,
+ "domestic_count": 11,
  "sources": {
-  "Dawn": "ok (14)",
-  "Business Recorder": "ok (10)",
+  "Dawn": "error: RuntimeError",
+  "Business Recorder": "ok (12)",
   "The Express Tribune": "ok (3)",
   "ARY News": "ok (7)"
  },
@@ -128,183 +128,12 @@
    "domestic": true
   },
   {
-   "title": "Power tariff: PM announces 50pc cut to boost industrial output",
-   "url": "https://www.brecorder.com/news/40455949/power-tariff-pm-announces-50pc-cut-to-boost-industrial-output",
-   "source": "Business Recorder",
-   "published": "2026-12-29T21:16:42+00:00",
-   "summary": "ISLAMABAD: In a move aimed at boosting industrial production, exports and employment, Prime Minister Shehbaz Sharif on Tuesday announced an almost 50 percent reduction in electricity tariffs for industries across the country, reducing the rate from Rs49.19 to Rs25.20 per unit from January 2027. Addressing a ceremony to…",
-   "image": "https://i.brecorder.com/large/2024/01/65b18d039ee4f.jpg",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Credit history: SBP revises retention periods",
-   "url": "https://www.brecorder.com/news/40455950/credit-history-sbp-revises-retention-periods",
-   "source": "Business Recorder",
-   "published": "2026-12-29T21:16:42+00:00",
-   "summary": "KARACHI: The State Bank of Pakistan (SBP) has revised the retention periods for credit history records maintained by Electronic Credit Information Bureau (eCIB), introducing changes aimed at rationalizing credit information requirements and encouraging borrowers to settle outstanding written-off liabilities. The revise…",
-   "image": "https://i.brecorder.com/large/2025/08/689d1b60279b7.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Solar facilities in 16 cantonment areas: Nepra seeks comments from stakeholders & public",
-   "url": "https://www.brecorder.com/news/40455951/solar-facilities-in-16-cantonment-areas-nepra-seeks-comments-from-stakeholders-amp-public",
-   "source": "Business Recorder",
-   "published": "2026-12-29T21:16:42+00:00",
-   "summary": "ISLAMABAD: National Electric Power Regulatory Authority (NEPRA) has invited comments from stakeholders and the general public on an application submitted by Foundation Solar Energy (Private) Limited (FSEPL) seeking grant of concurrence for setting up 12.132 megawatts (MW) of solar power generation facilities at 16 cant…",
-   "image": "https://i.brecorder.com/large/2023/03/6405366ab3cb7.jpg",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "IT rules amended: Crypto, e-money added to reporting framework",
-   "url": "https://www.brecorder.com/news/40455952/it-rules-amended-crypto-e-money-added-to-reporting-framework",
-   "source": "Business Recorder",
-   "published": "2026-12-29T21:16:42+00:00",
-   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has incorporated crypto-assets, electronic money products and central bank digital currencies into the framework for financial account reporting under the Common Reporting Standard (CRS), effective from January 1, 2027. The FBR has issued SRO 2428(I)/2026 on Tuesday to intr…",
-   "image": "https://i.brecorder.com/large/2022/06/62acc3d5acf8f.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Two loan agreements worth USD165m signed with ADB",
-   "url": "https://www.brecorder.com/news/40455954/two-loan-agreements-worth-usd165m-signed-with-adb",
-   "source": "Business Recorder",
-   "published": "2026-12-29T21:16:42+00:00",
-   "summary": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) have signed two loan agreements worth a total of USD165 million for the Sindh Transformational Accelerated Rural Water Supply, Sanitation and Hygiene Services Project (STARWASH) and the Urban Infrastructure Project Readiness Financing (PRF). Federal Secretary for…",
-   "image": "https://i.brecorder.com/large/2026/11/11141110f300ae8.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
    "title": "Rupee registers gain against US dollar",
    "url": "https://www.brecorder.com/news/40455843/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
    "published": "2026-12-29T15:35:48+00:00",
    "summary": "The Pakistani rupee strengthened against the US dollar, appreciating 0.01% in the inter-bank market on Tuesday. At close, the local currency settled at 276.07, a gain of Re0.03, against the greenback. On Monday , the local unit closed at 276.10. Interbank closing #ExchangeRate for today https://t.co/CNwmWbwNsH #sbpexch…",
    "image": "https://i.brecorder.com/large/2026/12/29084618a10b38e.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Govt announces power relief package for industries in bid to boost exports",
-   "url": "https://www.dawn.com/news/2054565/govt-announces-power-relief-package-for-industries-in-bid-to-boost-exports",
-   "source": "Dawn",
-   "published": "2026-12-29T14:59:26+00:00",
-   "summary": "Prime Minister Shehbaz Sharif on Tuesday announced a power relief package for industries across the country, reducing the electricity tariff to Rs25.20 per unit from January 2027. Addressing a ceremony in Islamabad organised for the package, the premier said, “Starting January, for industries across all of Pakistan, wh…",
-   "image": "https://i.dawn.com/large/2026/12/29195710dd525d1.webp",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Costly food squeezes Pakistani consumers in 2026",
-   "url": "https://www.dawn.com/news/2054468/costly-food-squeezes-pakistani-consumers-in-2026",
-   "source": "Dawn",
-   "published": "2026-12-29T03:11:26+00:00",
-   "summary": "KARACHI: Food prices showed a mixed trend in 2026, but wheat and wheat flour remained a heavy burden on consumers despite a 4.3 per cent increase in wheat production to 29.61 million tonnes and continued grain imports, which have yet to bring any relief. The Sensitive Price Index showed consumers are paying Rs2,520-4,0…",
-   "image": "https://i.dawn.com/large/2026/04/1805154230c057b.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Pakistan-made MG vehicles head to Bangladesh",
-   "url": "https://www.dawn.com/news/2054462/pakistan-made-mg-vehicles-head-to-bangladesh",
-   "source": "Dawn",
-   "published": "2026-12-29T02:53:34+00:00",
-   "summary": "KARACHI: MG JW Au­­tomobile Pakistan (Pvt) Ltd has dispatched its first consignment to Bangla­d­esh, formally beginning exports of Pakistan-manufactured vehicles to the neighbouring market. The initial consignment was sent to facilitate vehicle homologation in Bangladesh, an important regulatory step before commercial …",
-   "image": "https://i.dawn.com/large/2026/09/240730572a9417d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Political uncertainty weighs as PSX volume dips",
-   "url": "https://www.dawn.com/news/2054461/political-uncertainty-weighs-as-psx-volume-dips",
-   "source": "Dawn",
-   "published": "2026-12-29T02:50:53+00:00",
-   "summary": "KARACHI: Regional security concerns and political uncertainty kept investor sentiment subdued on Monday, as the Pakistan Stock Exchange (PSX) continued to lack positive triggers. The benchmark KSE-100 index fell below 167,000, with volumes remaining meagre. The decline came amid a heated debate over the proposed creati…",
-   "image": "https://i.dawn.com/large/2026/04/050846012869c0f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "ECC approves Rs129bn grant to clear power sector circular debt, Rs1.5bn to promote digital learning",
-   "url": "https://www.dawn.com/news/2054370/ecc-approves-rs129bn-grant-to-clear-power-sector-circular-debt-rs15bn-to-promote-digital-learning",
-   "source": "Dawn",
-   "published": "2026-12-28T14:24:44+00:00",
-   "summary": "ISLAMABAD: The Economic Coordination Committee (ECC) of the Cabinet on Monday approved Rs129 billion for the clearance of circular debt in the power sector and Rs1.5bn for promoting digital learning among students across the country. The meeting, presided over by Finance Minister Muhammad Aurangzeb, approved a technica…",
-   "image": "https://i.dawn.com/large/2026/12/28190317ac0f791.webp",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Regu­latory fram­ework after Discos privatisation proposed",
-   "url": "https://www.dawn.com/news/2054295/regulatory-framework-after-discos-privatisation-proposed",
-   "source": "Dawn",
-   "published": "2026-12-27T23:42:09+00:00",
-   "summary": "ISLAMABAD: Ahead of the priva­tisation of three power distribution compa­nies (Discos) before the end of fiscal year 2026-27, the Privatisation Com­mi­ssion on Sunday unv­eiled details of a proposed post-priv­atisation regu­latory fram­ework aimed at tran­s­fo­rming the coun­try’s ail­ing power distri­bution sector. Th…",
-   "image": "https://i.dawn.com/large/2026/12/25080925e1a9421.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Commission proposes post-privatisation reforms to alleviate power distribution issues",
-   "url": "https://www.dawn.com/news/2054165/commission-proposes-post-privatisation-reforms-to-alleviate-power-distribution-issues",
-   "source": "Dawn",
-   "published": "2026-12-27T15:59:17+00:00",
-   "summary": "ISLAMABAD: Ahead of the privatisation of three power distribution companies (Discos) before the end of fiscal year 2026-27, the Privatisation Commission on Sunday unveiled details of the proposed post-privatisation regulatory framework, which aims to transform the country’s ailing power distribution sector. The governm…",
-   "image": "https://i.dawn.com/large/2024/10/1509473246c2c18.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Auto parts, vehicles imports surge in July-Nov",
-   "url": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
-   "source": "Dawn",
-   "published": "2026-12-27T00:44:03+00:00",
-   "summary": "KARACHI: Imports of parts and accessories by assemblers, as well as the arrival of new and used cars, increased by 19 per cent and 44pc year on year (YoY), respectively, during July-November FY27, indicating that purchases of both locally assembled and imported vehicles are likely to continue in the coming months despi…",
-   "image": "https://i.dawn.com/large/2026/09/240730572a9417d.webp",
    "topics": [
     "Economy"
    ],
@@ -323,6 +152,58 @@
    ],
    "relevant": true,
    "domestic": true
+  },
+  {
+   "title": "Indian rupee poised for muted start; traders eye equity-linked, corporate flows",
+   "url": "https://www.brecorder.com/news/40455984/indian-rupee-poised-for-muted-start-traders-eye-equity-linked-corporate-flows",
+   "source": "Business Recorder",
+   "published": "2026-12-30T03:20:00+00:00",
+   "summary": "MUMBAI: The Indian rupee is expected to open little changed on Wednesday with traders gauging the impact of foreign equity inflows ​and corporate demand for dollars in thinned-out trading near the end ‌of the year. The Indian rupee is expected to open in a 93.55 to 93.60 range, per traders, having settled at 93.5675 to…",
+   "image": "https://i.brecorder.com/large/2026/12/3008182836399be.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Gold hovers near more than one-month low ahead of Fed minutes",
+   "url": "https://www.brecorder.com/news/40455983/gold-hovers-near-more-than-one-month-low-ahead-of-fed-minutes",
+   "source": "Business Recorder",
+   "published": "2026-12-30T03:17:39+00:00",
+   "summary": "Gold prices steadied after hitting a ‌more than one-month low on Wednesday , as investors awaited minutes of the Federal Reserve’s latest policy meeting due later in the day for clues on the US interest rate outlook. Spot gold ​was little changed at $3,553.71 per ounce by 0151 GMT, after touching its lowest ​level sinc…",
+   "image": "https://i.brecorder.com/large/2026/12/3008161737322b4.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Dollar perched near 22-month high ahead of Fed minutes",
+   "url": "https://www.brecorder.com/news/40455981/dollar-perched-near-22-month-high-ahead-of-fed-minutes",
+   "source": "Business Recorder",
+   "published": "2026-12-30T03:10:22+00:00",
+   "summary": "SINGAPORE: The US dollar held near a 22-month high on Wednesday , set for its biggest annual gain in over ​a decade as traders braced for minutes of the Federal Reserve’s last meeting, while the yen was rooted near five-month lows, ‌stoking intervention worries. The greenback’s strength has been underpinned by expectat…",
+   "image": "https://i.brecorder.com/large/2026/12/30080827cadc251.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
+   "url": "https://www.brecorder.com/news/40455980/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes",
+   "source": "Business Recorder",
+   "published": "2026-12-30T03:07:36+00:00",
+   "summary": "SINGAPORE: Asian share markets fell on Wednesday , led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of the ​artificial intelligence trade. Adding to the dour mood were comments from US President Donald Trump, who said that Washington’s patience with Cu…",
+   "image": "https://i.brecorder.com/large/2026/12/290851135ff3826.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
   },
   {
    "title": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks",
@@ -431,46 +312,6 @@
    "domestic": false
   },
   {
-   "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say",
-   "url": "https://www.brecorder.com/news/40455786/union-bank-of-india-eyes-1-billion-infrastructure-bond-sale-bankers-say",
-   "source": "Business Recorder",
-   "published": "2026-12-29T04:07:30+00:00",
-   "summary": "MUMBAI: State-run lender Union Bank of India is set to return to the infrastructure-bond market as ​early as next month, in what would be ‌its second large debt sale in as many months, two merchant bankers said on Tuesday. The bank is likely to raise about 100 ​billion rupees ($1.07 billion) through 10-year infrastruct…",
-   "image": "https://i.brecorder.com/large/2026/12/2909052945c74da.webp",
-   "topics": [
-    "Construction & projects",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Gold ticks up as dollar rally pauses",
-   "url": "https://www.brecorder.com/news/40455784/gold-ticks-up-as-dollar-rally-pauses",
-   "source": "Business Recorder",
-   "published": "2026-12-29T04:01:51+00:00",
-   "summary": "Gold prices edged higher on Tuesday as a rally in the ‌dollar stalled, while investors awaited minutes of the Federal Reserve’s latest policy meeting for clues on the US interest rate outlook. Spot gold was up 0.3% at $3,602.22 per ounce, as of 0203 GMT, after ​a more than 1% drop on Monday, while US gold futures for F…",
-   "image": "https://i.brecorder.com/large/2026/12/29090006ca5ce0a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Stakeholders propose crypto tax codes for businesses' virtual asset and blockchain work",
-   "url": "https://www.dawn.com/news/2054529/stakeholders-propose-crypto-tax-codes-for-businesses-virtual-asset-and-blockchain-work",
-   "source": "Dawn",
-   "published": "2026-12-29T03:13:54+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2025/11/170808089f4434b.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
    "title": "Gold loses Rs3,600 amid global selloff",
    "url": "https://tribune.com.pk/story/2647876/gold-loses-rs3600-amid-global-selloff",
    "source": "The Express Tribune",
@@ -481,72 +322,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "The IMF love affair — till debt do us part",
-   "url": "https://www.dawn.com/news/2054284/the-imf-love-affair-till-debt-do-us-part",
-   "source": "Dawn",
-   "published": "2026-12-28T03:42:52+00:00",
-   "summary": "The Pakistan-IMF relationship remains a vexatious issue in our national economic dialogue. Both parties have come together 24 times since 1965. Till debt do us part. Our economists have said enough about the technical aspects—fiscal and trade deficits, interest and exchange rates, GDP growth, tax reforms etc. Let us ta…",
-   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Daytime power issue solved, what about the nights?",
-   "url": "https://www.dawn.com/news/2054272/daytime-power-issue-solved-what-about-the-nights",
-   "source": "Dawn",
-   "published": "2026-12-28T03:32:01+00:00",
-   "summary": "That a conflict elsewhere can decide whether the country keeps its gas on is the lesson Pakistan’s energy planners learnt in 2026, something they should have learnt in 2022. Pakistan wasn’t alone in this. When the Iran war choked off the Strait of Hormuz earlier this year, energy importers across Asia felt the shock. B…",
-   "image": "https://i.dawn.com/large/2026/12/280324191eac7b0.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP chief says Pakistan's economy now better placed to sustain growth",
-   "url": "https://www.dawn.com/news/2054316/sbp-chief-says-pakistans-economy-now-better-placed-to-sustain-growth",
-   "source": "Dawn",
-   "published": "2026-12-28T02:25:16+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2025/10/15073249b883cc2.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "'Transparent' LPG bidding process to begin next month, petroleum minister says",
-   "url": "https://www.dawn.com/news/2054141/transparent-lpg-bidding-process-to-begin-next-month-petroleum-minister-says",
-   "source": "Dawn",
-   "published": "2026-12-27T10:07:11+00:00",
-   "summary": "The bid­­d­ing process for liquefied petro­leum gas (LPG) would begin in January, Petroleum Minister Ali Pervaiz Malik told the media on Sunday. Earlier this month, Prime Minister Shehbaz Sharif directed the petroleum ministry to restart the process for a transparent public auction of the entire quantity of LPG, anno­u…",
-   "image": "https://i.dawn.com/large/2026/01/180943372accd9d.webp",
-   "topics": [
-    "Procurement"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Less than 2pc of salaried taxpayers foot over 45pc of income tax bill: IMF report",
-   "url": "https://www.dawn.com/news/2054095/less-than-2pc-of-salaried-taxpayers-foot-over-45pc-of-income-tax-bill-imf-report",
-   "source": "Dawn",
-   "published": "2026-12-27T02:24:19+00:00",
-   "summary": null,
-   "image": "https://i.dawn.com/large/2026/01/120721069cc4cdd.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T23:55:08+00:00",
+ "generated": "2026-12-30T04:47:35+00:00",
  "count": 1116,
  "with_value": 1060,
  "with_winner": 422,
@@ -21471,6 +21471,24 @@
    "city": "Karachi",
    "province": "Sindh",
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006470",
+   "is_smd": false,
+   "smd_score": 0,
+   "matched_terms": []
+  },
+  {
+   "evaluation_no": "EVL00000006469",
+   "tender_no": "TS0000082369E",
+   "reference": "P237669",
+   "title": "Procurement of Laptops and Headphones Equipments",
+   "organisation": "Ministry of Planning, Development & Special Initiatives Pakistan Institute of Development Economics (PIDE) Islamabad - Pakistan",
+   "bid_count": 1,
+   "lowest": [],
+   "sector": null,
+   "evaluation_type": "Final Evaluation",
+   "advertised": "2026-12-29",
+   "city": "Islamabad",
+   "province": "Islamabad",
+   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000006469",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
@@ -60179,26 +60197,6 @@
    "city": null,
    "province": null,
    "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004404",
-   "is_smd": false,
-   "smd_score": 0,
-   "matched_terms": []
-  },
-  {
-   "evaluation_no": "EVL00000004403",
-   "tender_no": "TS0000011927E",
-   "reference": "LCMG/PROC/LHR/65",
-   "title": "7. MAJOR RENOVATION & REFURBISHMENT WORKS OF NBP IBB CHAKLALA SCHEME III BRANCH (2047) RAWALPINDI FEDC REGION Civil Works",
-   "organisation": "National Bank of Pakistan (NBP) NBP Karachi - Pakistan",
-   "bid_count": 10,
-   "lowest": [
-    "Bhatti Enterprises & Co"
-   ],
-   "sector": null,
-   "evaluation_type": "Final Evaluation",
-   "advertised": "2026-10-20",
-   "city": "Karachi",
-   "province": "Sindh",
-   "url": "https://epms.ppra.gov.pk/public/evaluations/evaluation-details/EVL00000004403",
    "is_smd": false,
    "smd_score": 0,
    "matched_terms": []
