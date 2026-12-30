@@ -1,33 +1,34 @@
 {
- "generated": "2026-12-30T12:35:08+00:00",
- "count": 43,
- "relevant_count": 7,
- "domestic_count": 11,
+ "generated": "2026-12-30T19:55:56+00:00",
+ "count": 47,
+ "relevant_count": 11,
+ "domestic_count": 12,
  "sources": {
   "Dawn": "ok (13)",
-  "Business Recorder": "ok (12)",
-  "The Express Tribune": "ok (6)",
-  "ARY News": "ok (8)"
+  "Business Recorder": "ok (13)",
+  "The Express Tribune": "ok (8)",
+  "ARY News": "ok (9)"
  },
  "stories": [
   {
-   "title": "Rupee registers gain against US dollar",
-   "url": "https://www.brecorder.com/news/40455999/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-30T11:49:05+00:00",
-   "summary": "The Pakistani rupee strengthened against the US dollar in the inter-bank market on Wednesday. At close, the local currency settled at 276.06, a gain of Re0.01, against the greenback. On Tuesday , the local unit closed at 276.07. Internationally, the US dollar held near a 22-month high on Wednesday, set for its biggest …",
-   "image": "https://i.brecorder.com/large/2026/12/30112734af4732a.webp",
+   "title": "Headline inflation projected to reach up to 10.5pc in December",
+   "url": "https://www.dawn.com/news/2054810/headline-inflation-projected-to-reach-up-to-105pc-in-december",
+   "source": "Dawn",
+   "published": "2026-12-30T18:15:29+00:00",
+   "summary": "ISLAMABAD: Despite a substantial decline in international oil prices, the government on Wednesday projected inflation up to 10.5 per cent this month amid slowing industrial growth, shrinking fiscal surpluses and a widening merchandise trade deficit. In its Monthly Economic Update and Outlook for December , the finance …",
+   "image": "https://i.dawn.com/large/2026/12/302307574f1ffcd.webp",
    "topics": [
+    "Budget & spending",
     "Economy"
    ],
-   "relevant": false,
+   "relevant": true,
    "domestic": true
   },
   {
    "title": "Central bank says customers’ funds, bank deposits remain safe amid reports of cyberattacks",
    "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks",
    "source": "Dawn",
-   "published": "2026-12-30T10:31:58+00:00",
+   "published": "2026-12-30T17:57:53+00:00",
    "summary": "The State Bank of Pakistan (SBP) on Wednesday reassured the public that customers’ funds and deposits remained safe, saying banks and payment service providers (PSPs) were taking precautionary measures to strengthen the security of their systems amid a global surge in cyberattacks. The SBP said on Wednesday that there …",
    "image": "https://i.dawn.com/large/2026/09/14095952b2b4eac.webp",
    "topics": [
@@ -37,12 +38,25 @@
    "domestic": true
   },
   {
-   "title": "SBP says deposits safe amid cyberattack surge",
-   "url": "https://www.brecorder.com/news/40456004/sbp-says-deposits-safe-amid-cyberattack-surge",
+   "title": "Rupee registers gain against US dollar",
+   "url": "https://www.brecorder.com/news/40455999/intra-day-update-rupee-records-gain-against-us-dollar",
    "source": "Business Recorder",
-   "published": "2026-12-30T08:05:39+00:00",
-   "summary": "The State Bank of Pakistan (SBP) said on Wednesday that customers’ funds remain safe, and banks may temporarily suspend some digital services as a precaution amid a global surge in cyberattacks on financial institutions. “There is a global surge in cyber-attacks targeting organisations across all sectors, including fin…",
-   "image": "https://i.brecorder.com/large/2026/12/30114953364977d.webp",
+   "published": "2026-12-30T15:47:35+00:00",
+   "summary": "The Pakistani rupee strengthened against the US dollar in the inter-bank market on Wednesday. At close, the local currency settled at 276.06, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/dvIv2179Wn #sbpexchangerate pic.twitter.com/Yad2yPzoko — SBP (@StateBank_Pak) Dece…",
+   "image": "https://i.brecorder.com/large/2026/12/30112734af4732a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Not a single penny lost in over a dozen cyberattacks on banks, says SBP deputy governor",
+   "url": "https://tribune.com.pk/story/2648156/not-a-single-penny-lost-in-over-a-dozen-cyberattacks-on-banks-says-sbp-deputy-governor",
+   "source": "The Express Tribune",
+   "published": "2026-12-30T10:38:05+00:00",
+   "summary": "Says more than a dozen cyberattacks targeted Pakistani banks in 12 days",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -154,10 +168,75 @@
    "domestic": true
   },
   {
-   "title": "PSX: volatility at bourse, KSE-100 settles flat",
-   "url": "https://www.brecorder.com/news/40455986/psx-volatility-at-bourse-kse-100-settles-flat",
+   "title": "Strategic plan finalised to counter growing cyber threats: IT ministry",
+   "url": "https://www.brecorder.com/news/40455987/strategic-plan-finalised-to-counter-growing-cyber-threats-it-ministry",
    "source": "Business Recorder",
-   "published": "2026-12-30T11:17:03+00:00",
+   "published": "2026-12-30T16:05:39+00:00",
+   "summary": "Pakistan has stepped up efforts to strengthen its national cybersecurity architecture, with the newly constituted Cybersecurity Task Force finalising a strategic plan to improve cyber threat detection, protect critical national infrastructure, and enhance the country’s ability to respond to increasingly sophisticated c…",
+   "image": "https://i.brecorder.com/large/2026/12/301011122f50338.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "India's Jio Financial Services reports cyber incident at payments bank unit",
+   "url": "https://www.brecorder.com/news/40456041/indias-jio-financial-services-reports-cyber-incident-at-payments-bank-unit",
+   "source": "Business Recorder",
+   "published": "2026-12-30T15:20:12+00:00",
+   "summary": "Jio Financial Services said on Wednesday a cyber incident had been detected in a vendor system used by its subsidiary, Jio Payments Bank. The company said the incident does not have any material impact. The incident was identified on December 19 and the affected system was shut down within 32 minutes, following which c…",
+   "image": "https://i.brecorder.com/large/2026/07/16192259927498c.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
+   "url": "https://www.brecorder.com/news/40456034/gulf-bourses-gain-as-investors-shrug-off-shipping-risks-geopolitics",
+   "source": "Business Recorder",
+   "published": "2026-12-30T13:50:18+00:00",
+   "summary": "Most Gulf stock markets ended higher on Wednesday, though gains were limited as investors weighed the latest Houthi strikes on Saudi Arabia and risks to regional shipping. Saudi Arabia’s benchmark index rose 0.2%, led by a 1% rise in Al Rajhi Bank and a 0.2% increase in oil major Saudi Aramco. An unidentified projectil…",
+   "image": "https://i.brecorder.com/large/2025/11/1713592327141f0.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Yearender: Pakistan's IPO market breaks records in 2026. Here are the 10 biggest listings",
+   "url": "https://www.brecorder.com/news/40455155/yearender-pakistans-ipo-market-breaks-records-in-2026-here-are-the-10-biggest-listings",
+   "source": "Business Recorder",
+   "published": "2026-12-30T13:40:48+00:00",
+   "summary": "The outgoing 2026 proved to be one of the best years for initial public offerings (IPOs) at the Pakistan Stock Exchange (PSX), as the equities market witnessed a record revival with 14 companies and funds raising Rs27.2 billion through listings on the bourse. The number of IPOs more than doubled from seven offerings in…",
+   "image": "https://i.brecorder.com/large/2026/12/24121745a5c6874.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PM vows zero tolerance for tax evasion, orders digital monitoring of production",
+   "url": "https://www.dawn.com/news/2054778/pm-vows-zero-tolerance-for-tax-evasion-orders-digital-monitoring-of-production",
+   "source": "Dawn",
+   "published": "2026-12-30T13:20:44+00:00",
+   "summary": "Prime Minister Shehbaz Sharif on Wednesday pledged to maintain a zero-tolerance policy against tax evasion, directing that the digital monitoring system of production in key economic sectors be completed and made operational. The development came as the prime minister had directed the Federal Board of Revenue (FBR) to …",
+   "image": "https://i.dawn.com/large/2026/12/30164740660c7f3.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX: KSE-100 Index closes flat after volatile trading",
+   "url": "https://www.brecorder.com/news/40455986/psx-kse-100-index-closes-flat-after-volatile-trading",
+   "source": "Business Recorder",
+   "published": "2026-12-30T13:13:22+00:00",
    "summary": "The Pakistan Stock Exchange (PSX) witnessed a largely bearish session on Wednesday, with the benchmark KSE-100 Index closing almost flat, as early selling pressure and subsequent bouts of volatility offset intermittent buying interest throughout the session. The benchmark index initially traded at higher levels, touchi…",
    "image": "https://i.brecorder.com/large/2026/12/30095706186d384.webp",
    "topics": [
@@ -214,19 +293,6 @@
    "image": "https://i.brecorder.com/large/2026/12/30150629ba9be62.webp",
    "topics": [
     "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Newly elected FPCCI President S.M. Tanveer pays tribute to the Prime Minister for the historic reduction in industrial electricity tariffs, bringing the rate to Rs 25.20 per unit",
-   "url": "https://www.brecorder.com/news/40456015/newly-elected-fpcci-president-sm-tanveer-pays-tribute-to-the-prime-minister-for-the-historic-reduction-in-industrial-electricity-tariffs-bringing-the-rate-to-rs-2520-per-unit",
-   "source": "Business Recorder",
-   "published": "2026-12-30T08:49:17+00:00",
-   "summary": "S.M. Tanveer, the newly elected President of the Federation of Pakistan Chambers of Commerce and Industry (FPCCI), has warmly welcomed the historic announcement by Prime Minister Mian Muhammad Shehbaz Sharif to reduce industrial electricity tariffs across the country to Rs 25.20 per unit (approximately 9 US cents), eff…",
-   "image": "https://i.brecorder.com/large/2026/12/30134858f429b93.webp",
-   "topics": [
-    "Energy & power"
    ],
    "relevant": false,
    "domestic": false
@@ -350,12 +416,12 @@
    "domestic": false
   },
   {
-   "title": "Asia shares stumble, dollar steady ahead of Fed minutes",
-   "url": "https://www.brecorder.com/news/40455980/asia-shares-stumble-dollar-steady-ahead-of-fed-minutes",
-   "source": "Business Recorder",
-   "published": "2026-12-30T03:07:36+00:00",
-   "summary": "SINGAPORE: Asian share markets fell on Wednesday , led by weakness in technology stocks as a spate of cyberattacks around the world stoked concerns over the durability of the ​artificial intelligence trade. Adding to the dour mood were comments from US President Donald Trump, who said that Washington’s patience with Cu…",
-   "image": "https://i.brecorder.com/large/2026/12/290851135ff3826.webp",
+   "title": "SBP says banks may halt digital services amid cyber threats, assures customers' funds remain safe",
+   "url": "https://tribune.com.pk/story/2648103/pm-shehbaz-forms-cybersecurity-task-force-amid-rising-ai-enabled-cyber-threats",
+   "source": "The Express Tribune",
+   "published": "2026-12-30T01:26:34+00:00",
+   "summary": "PM forms a cybersecurity task force as authorities warn of growing AI-enabled attacks targeting financial institutions",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -416,33 +482,6 @@
    "domestic": false
   },
   {
-   "title": "The IMF love affair — till debt do us part",
-   "url": "https://www.dawn.com/news/2054284/the-imf-love-affair-till-debt-do-us-part",
-   "source": "Dawn",
-   "published": "2026-12-28T03:42:52+00:00",
-   "summary": "The Pakistan-IMF relationship remains a vexatious issue in our national economic dialogue. Both parties have come together 24 times since 1965. Till debt do us part. Our economists have said enough about the technical aspects—fiscal and trade deficits, interest and exchange rates, GDP growth, tax reforms etc. Let us ta…",
-   "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Daytime power issue solved, what about the nights?",
-   "url": "https://www.dawn.com/news/2054272/daytime-power-issue-solved-what-about-the-nights",
-   "source": "Dawn",
-   "published": "2026-12-28T03:32:01+00:00",
-   "summary": "That a conflict elsewhere can decide whether the country keeps its gas on is the lesson Pakistan’s energy planners learnt in 2026, something they should have learnt in 2022. Pakistan wasn’t alone in this. When the Iran war choked off the Strait of Hormuz earlier this year, energy importers across Asia felt the shock. B…",
-   "image": "https://i.dawn.com/large/2026/12/280324191eac7b0.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "SBP chief says Pakistan's economy now better placed to sustain growth",
    "url": "https://www.dawn.com/news/2054316/sbp-chief-says-pakistans-economy-now-better-placed-to-sustain-growth",
    "source": "Dawn",
@@ -466,6 +505,19 @@
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PM Shehbaz orders recovery of Rs.75 billion in withholding tax fraud",
+   "url": "https://arynews.tv/pm-shehbaz-orders-recovery-of-rs-75-billion-in-withholding-tax-fraud",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PM Shehbaz orders recovery of Rs.75 billion in withholding tax fraud",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-4-6.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
