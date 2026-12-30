@@ -1,22 +1,192 @@
 {
- "generated": "2026-12-29T18:16:47+00:00",
- "count": 40,
- "relevant_count": 12,
- "domestic_count": 13,
+ "generated": "2026-12-29T23:55:13+00:00",
+ "count": 48,
+ "relevant_count": 19,
+ "domestic_count": 24,
  "sources": {
-  "Dawn": "ok (15)",
-  "Business Recorder": "ok (11)",
+  "Dawn": "ok (14)",
+  "Business Recorder": "ok (10)",
   "The Express Tribune": "ok (3)",
   "ARY News": "ok (7)"
  },
  "stories": [
   {
-   "title": "Pakistan, ADB sign $165mn loan agreements",
-   "url": "https://www.brecorder.com/news/40455868/pakistan-adb-sign-165mn-loan-agreements",
+   "title": "PAA issues new advisory to all airlines",
+   "url": "https://www.brecorder.com/news/40455923/paa-issues-new-advisory-to-all-airlines",
    "source": "Business Recorder",
-   "published": "2026-12-29T16:31:19+00:00",
-   "summary": "Pakistan and the Asian Development Bank (ADB) on Tuesday signed two loan agreements worth USD 165 million to improve water supply, sanitation services and urban infrastructure in Sindh. The agreements include a USD 150 million concessional loan for Phase-I of the Sindh Transformational Accelerated Rural Water Supply, S…",
-   "image": "https://i.brecorder.com/large/2026/12/292130545422786.webp",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "LAHORE: The Pakistan Airports Authority (PAA) has issued a new advisory to all airlines regarding operational restrictions at Allama Iqbal International Airport in Lahore due to upcoming construction work. According to the advisory, parking bays 9, 10, and 11 will remain closed for aircraft parking from January 1 to Ma…",
+   "image": "https://i.brecorder.com/large/2024/03/660472b34f849.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Development projects to continue without interruption: Mayor",
+   "url": "https://www.brecorder.com/news/40455931/development-projects-to-continue-without-interruption-mayor",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "KARACHI: Karachi Mayor Barrister Murtaza Wahab has pledged that development work across the city will continue without interruption. Karachi Metropolitan Corporation has accelerated projects to improve roads and municipal services. During a visit to Dawood Goth Road in Baldia Town on Monday to inspect ongoing developme…",
+   "image": "https://i.brecorder.com/large/2023/06/051642549d552c8.jpg",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "MG JW Automobile exports its first consignment to Bangladesh",
+   "url": "https://www.brecorder.com/news/40455932/mg-jw-automobile-exports-its-first-consignment-to-bangladesh",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "LAHORE: MG JW Automobile Pakistan (Pvt.) Limited has dispatched its first export consignment to Bangladesh, formally initiating the process of exporting Pakistan-manufactured vehicles to the neighbouring market. The initial consignment has been sent to facilitate the vehicle homologation process in Bangladesh, an impor…",
+   "image": "https://i.brecorder.com/large/2026/07/302038461daa5e5.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Govt urged to extend scope of T&T system",
+   "url": "https://www.brecorder.com/news/40455940/govt-urged-to-extend-scope-of-tampt-system",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: Sector experts have urged the government to adopt a unified national product traceability framework, extend the existing Track and Trace System (TTS) to additional industrial sectors, ensure transparent and competitive procurement, and introduce a multi-year implementation roadmap to restore investor confide…",
+   "image": "https://i.brecorder.com/large/2026/03/100624368c9a078.webp",
+   "topics": [
+    "Procurement"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "ICCI praises PM for presenting special power tariff package",
+   "url": "https://www.brecorder.com/news/40455943/icci-praises-pm-for-presenting-special-power-tariff-package",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: The business community of the federal capital on Tuesday welcomed Prime Minister (PM) Muhammad Shehbaz Sharif for announcing a special electricity tariff package under which industries across Pakistan will be provided electricity at Rs25.20 per unit from January 2027, terming it a landmark and business-frien…",
+   "image": "https://i.brecorder.com/large/2026/09/2001012798b8ec2.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Body reviews small traders’ tax scheme",
+   "url": "https://www.brecorder.com/news/40455944/body-reviews-small-traders-tax-scheme",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: Deputy Prime Minister and Foreign Minister (DPM/FM) Senator Mohammad Ishaq Dar on Tuesday chaired a meeting of the Political Committee on Engaging Small Traders. The committee was briefed on progress in the implementation of the Small Traders Tax Scheme, including practical measures to facilitate traders in …",
+   "image": "https://i.brecorder.com/large/2026/06/09004116166db7a.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "FBR to extend office hours tomorrow",
+   "url": "https://www.brecorder.com/news/40455945/fbr-to-extend-office-hours-tomorrow",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has directed all Large Taxpayers Offices (LTOs), Corporate Tax Offices (CTOs) and Regional Tax Offices (RTOs) to observe extended working hours until 10:00 pm on Thursday, December 31, 2026. According to an FBR circular issued on Thursday, all LTOs, CTOs and RTOs have been …",
+   "image": "https://i.brecorder.com/large/2024/09/66db9256496c9.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Punjab cracks down on overcharging; 151 arrested",
+   "url": "https://www.brecorder.com/news/40455947/punjab-cracks-down-on-overcharging-151-arrested",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "LAHORE: The Punjab government has intensified its province-wide crackdown on hoarding, overcharging and violations of price control laws, with 151 people arrested and 89 business establishments sealed during 431,103 inspections conducted across the province in one week. According to Secretary Food Safety and Consumer P…",
+   "image": "https://i.brecorder.com/large/2026/01/0300311321669d1.webp",
+   "topics": [
+    "Advertising & media"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Nasir Bagh underground parking plaza set to open soon",
+   "url": "https://www.brecorder.com/news/40455948/nasir-bagh-underground-parking-plaza-set-to-open-soon",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "LAHORE: With capacity for more than 256 cars and 500 motorcycles, the underground Nasir Bagh Parking Plaza is complete and set to open soon, said LDA Director General Tahir Farooq during an inspection of city infrastructure projects on Tuesday. During the visit, Farooq also inspected the underground Neela Gumbad parkin…",
+   "image": "https://i.brecorder.com/large/2026/06/030036327e79e52.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Power tariff: PM announces 50pc cut to boost industrial output",
+   "url": "https://www.brecorder.com/news/40455949/power-tariff-pm-announces-50pc-cut-to-boost-industrial-output",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: In a move aimed at boosting industrial production, exports and employment, Prime Minister Shehbaz Sharif on Tuesday announced an almost 50 percent reduction in electricity tariffs for industries across the country, reducing the rate from Rs49.19 to Rs25.20 per unit from January 2027. Addressing a ceremony to…",
+   "image": "https://i.brecorder.com/large/2024/01/65b18d039ee4f.jpg",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Credit history: SBP revises retention periods",
+   "url": "https://www.brecorder.com/news/40455950/credit-history-sbp-revises-retention-periods",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "KARACHI: The State Bank of Pakistan (SBP) has revised the retention periods for credit history records maintained by Electronic Credit Information Bureau (eCIB), introducing changes aimed at rationalizing credit information requirements and encouraging borrowers to settle outstanding written-off liabilities. The revise…",
+   "image": "https://i.brecorder.com/large/2025/08/689d1b60279b7.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Solar facilities in 16 cantonment areas: Nepra seeks comments from stakeholders & public",
+   "url": "https://www.brecorder.com/news/40455951/solar-facilities-in-16-cantonment-areas-nepra-seeks-comments-from-stakeholders-amp-public",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: National Electric Power Regulatory Authority (NEPRA) has invited comments from stakeholders and the general public on an application submitted by Foundation Solar Energy (Private) Limited (FSEPL) seeking grant of concurrence for setting up 12.132 megawatts (MW) of solar power generation facilities at 16 cant…",
+   "image": "https://i.brecorder.com/large/2023/03/6405366ab3cb7.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "IT rules amended: Crypto, e-money added to reporting framework",
+   "url": "https://www.brecorder.com/news/40455952/it-rules-amended-crypto-e-money-added-to-reporting-framework",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: The Federal Board of Revenue (FBR) has incorporated crypto-assets, electronic money products and central bank digital currencies into the framework for financial account reporting under the Common Reporting Standard (CRS), effective from January 1, 2027. The FBR has issued SRO 2428(I)/2026 on Tuesday to intr…",
+   "image": "https://i.brecorder.com/large/2022/06/62acc3d5acf8f.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Two loan agreements worth USD165m signed with ADB",
+   "url": "https://www.brecorder.com/news/40455954/two-loan-agreements-worth-usd165m-signed-with-adb",
+   "source": "Business Recorder",
+   "published": "2026-12-29T21:16:42+00:00",
+   "summary": "ISLAMABAD: Pakistan and the Asian Development Bank (ADB) have signed two loan agreements worth a total of USD165 million for the Sindh Transformational Accelerated Rural Water Supply, Sanitation and Hygiene Services Project (STARWASH) and the Urban Infrastructure Project Readiness Financing (PRF). Federal Secretary for…",
+   "image": "https://i.brecorder.com/large/2026/11/11141110f300ae8.webp",
    "topics": [
     "Construction & projects"
    ],
@@ -45,19 +215,6 @@
    "image": "https://i.dawn.com/large/2026/12/29195710dd525d1.webp",
    "topics": [
     "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Banks to remain closed for public dealing on January 1",
-   "url": "https://www.brecorder.com/news/40455857/banks-to-remain-closed-for-public-dealing-on-january-1",
-   "source": "Business Recorder",
-   "published": "2026-12-29T14:17:19+00:00",
-   "summary": "The State Bank of Pakistan (SBP) will remain closed for public dealing on Friday, January 1, 2027, on account of a bank holiday, the central bank announced on Tuesday. “All banks/DFIs/MFBs shall, therefore, remain closed for public dealing on the aforementioned date,” the SBP said in a statement. However, all employees…",
-   "image": "https://i.brecorder.com/large/2026/12/29191609be6af2a.webp",
-   "topics": [
     "Economy"
    ],
    "relevant": false,
@@ -142,19 +299,6 @@
    "domestic": true
   },
   {
-   "title": "DPM Dar reviews wheat stock positions",
-   "url": "https://www.dawn.com/news/2054052/dpm-dar-reviews-wheat-stock-positions",
-   "source": "Dawn",
-   "published": "2026-12-27T03:13:11+00:00",
-   "summary": "ISLAMABAD: Deputy Prime Minister and Forei­gn Minister Ishaq Dar chaired a follow-up meeting of the Steering Committee on Wheat Import for 2026-27 on Saturday. The committee held detailed deliberations on prevailing stock positions and nationwide supply, with particular focus on provincial requirements. To ensure adequ…",
-   "image": "https://i.dawn.com/large/2024/05/664ab3a3c0056.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "Auto parts, vehicles imports surge in July-Nov",
    "url": "https://www.dawn.com/news/2054057/auto-parts-vehicles-imports-surge-in-july-nov",
    "source": "Dawn",
@@ -179,33 +323,6 @@
    ],
    "relevant": true,
    "domestic": true
-  },
-  {
-   "title": "JazzCash rolls out mobile app upgrade to further strengthen security",
-   "url": "https://www.brecorder.com/news/40455872/jazzcash-rolls-out-mobile-app-upgrade-to-further-strengthen-security",
-   "source": "Business Recorder",
-   "published": "2026-12-29T18:08:20+00:00",
-   "summary": "JazzCash has rolled out an upgraded version of its mobile application as part of its commitment to strengthen platform security and enhance protection for customer accounts. The upgrade builds on the company’s broader investment in modernising its technology infrastructure, including its cloud-native architecture, enha…",
-   "image": "https://i.brecorder.com/large/2026/08/2510500030329be.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan to cut industrial power tariff to Rs25.20 per unit from January",
-   "url": "https://www.brecorder.com/news/40455845/pakistan-to-cut-industrial-power-tariff-to-rs2520-per-unit-from-january",
-   "source": "Business Recorder",
-   "published": "2026-12-29T15:27:54+00:00",
-   "summary": "Pakistan will reduce electricity tariffs for industrial consumers to 9 cents, or Rs25.20 per unit, from January 2027, Prime Minister Shehbaz Sharif said on Tuesday, as the government seeks to lower production costs and boost exports. The industrial electricity package will take effect next month and is aimed at increas…",
-   "image": "https://i.ytimg.com/vi/-OACT1IzgW4/maxresdefault.jpg",
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
   },
   {
    "title": "Most Gulf bourses rise despite U.S.-Iran tensions, shipping attacks",
@@ -334,19 +451,6 @@
    "published": "2026-12-29T04:01:51+00:00",
    "summary": "Gold prices edged higher on Tuesday as a rally in the ‌dollar stalled, while investors awaited minutes of the Federal Reserve’s latest policy meeting for clues on the US interest rate outlook. Spot gold was up 0.3% at $3,602.22 per ounce, as of 0203 GMT, after ​a more than 1% drop on Monday, while US gold futures for F…",
    "image": "https://i.brecorder.com/large/2026/12/29090006ca5ce0a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Indian rupee may deepen slide with year-end dollar bids, oil prices in focus",
-   "url": "https://www.brecorder.com/news/40455783/indian-rupee-may-deepen-slide-with-year-end-dollar-bids-oil-prices-in-focus",
-   "source": "Business Recorder",
-   "published": "2026-12-29T03:58:37+00:00",
-   "summary": "MUMBAI: The Indian rupee may open steady on Tuesday but could face another bout of weakness after slipping to its ​weakest level in over a month in the previous session, ‌hurt by a stronger dollar and year-end corporate flows. The Indian rupee is expected to open in the 93.45-93.55 range, per traders, after settling at…",
-   "image": "https://i.brecorder.com/large/2026/12/29085717b8fa7c5.webp",
    "topics": [
     "Economy"
    ],
