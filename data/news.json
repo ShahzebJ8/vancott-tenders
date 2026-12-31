@@ -1,15 +1,28 @@
 {
- "generated": "2026-12-31T16:00:59+00:00",
+ "generated": "2026-12-31T21:47:31+00:00",
  "count": 56,
  "relevant_count": 12,
- "domestic_count": 15,
+ "domestic_count": 16,
  "sources": {
   "Dawn": "ok (16)",
   "Business Recorder": "ok (13)",
-  "The Express Tribune": "ok (9)",
-  "ARY News": "ok (10)"
+  "The Express Tribune": "ok (10)",
+  "ARY News": "ok (9)"
  },
  "stories": [
+  {
+   "title": "Rupee posts marginal gain against US dollar",
+   "url": "https://www.brecorder.com/news/40456194/rupee-posts-marginal-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-31T16:01:51+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Thursday. At close, the local currency settled at 276.05, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/Z2zkAP79w1 #sbpexchangerate pic.twitter.com/Cf1OvbnWKl — SBP (@State…",
+   "image": "https://i.brecorder.com/large/2026/12/30112734af4732a.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "SBP-held forex reserves rise $144mn to $22.69bn",
    "url": "https://www.brecorder.com/news/40456200/sbp-held-forex-reserves-rise-144mn-to-2269bn",
@@ -29,7 +42,7 @@
    "source": "Business Recorder",
    "published": "2026-12-31T14:52:43+00:00",
    "summary": "Talented students across Pakistan are to get merit scholarships from a new Rs50 billion fund in the next financial year’s budget, Prime Minister Shehbaz Sharif said on Thursday, Radio Pakistan reported. Recipients could use the money at top universities at home, or at prestigious ones abroad if they win admission on me…",
-   "image": "https://i.brecorder.com/large/2026/12/31195045d8ae03e.webp",
+   "image": "https://i.ytimg.com/vi/7OF9zuR8ft4/maxresdefault.jpg",
    "topics": [
     "Budget & spending"
    ],
@@ -37,12 +50,12 @@
    "domestic": true
   },
   {
-   "title": "Rupee posts marginal gain against US dollar",
-   "url": "https://www.brecorder.com/news/40456194/rupee-posts-marginal-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-31T14:22:05+00:00",
-   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Thursday. At close, the local currency settled at 276.05, a gain of Re0.01, against the greenback. On Tuesday , the local unit closed at 276.06. Globally, a blistering rally for the dollar, driven by a hawkish Federal Rese…",
-   "image": "https://i.brecorder.com/large/2026/12/30112734af4732a.webp",
+   "title": "Chinese company writes to PM Shehbaz about bureaucratic obstacles to Gwadar exports",
+   "url": "https://tribune.com.pk/story/2648331/chinese-company-writes-to-pm-shehbaz-about-bureaucratic-obstacles-to-gwadar-exports",
+   "source": "The Express Tribune",
+   "published": "2026-12-31T14:06:51+00:00",
+   "summary": "Says it is willing to address any shortcomings, calls for fairness, transparency and evidence-based regulation",
+   "image": null,
    "topics": [
     "Economy"
    ],
@@ -251,11 +264,24 @@
    "source": "Dawn",
    "published": "2026-12-31T14:19:42+00:00",
    "summary": "Prime Minister Shehbaz Sharif on Thursday announced the allocation of Rs50 billion for merit-based educational scholarships in the upcoming fiscal year under the ‘Ban. He made the remarks while speaking at the inauguration of ‘ Bano Shaheen ’, an initiative of the Ministry of Planning, Development and Special Initiativ…",
-   "image": "https://i.dawn.com/large/2026/12/31170215992da9b.webp",
+   "image": "https://i.dawn.com/large/2026/12/31214302dd27b01.webp",
    "topics": [
     "Budget & spending"
    ],
    "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "SBP governor reiterates bank deposits remain safe despite cyberattacks",
+   "url": "https://tribune.com.pk/story/2648327/sbp-governor-reiterates-bank-deposits-remain-safe-despite-cyberattacks",
+   "source": "The Express Tribune",
+   "published": "2026-12-31T13:09:26+00:00",
+   "summary": "Says Pakistan does not need an advisory urging customers to keep cash at hand despite recent disruptions",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
@@ -494,20 +520,6 @@
    "domestic": false
   },
   {
-   "title": "Energy shocks jolt economy",
-   "url": "https://tribune.com.pk/story/2648190/energy-shocks-jolt-economy",
-   "source": "The Express Tribune",
-   "published": "2026-12-30T16:15:35+00:00",
-   "summary": "Middle East war sparks surge in oil, gas, electricity prices and inflation rate",
-   "image": null,
-   "topics": [
-    "Energy & power",
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Gold loses Rs5,900 as dollar strengthens",
    "url": "https://tribune.com.pk/story/2648194/gold-loses-rs5900-as-dollar-strengthens",
    "source": "The Express Tribune",
@@ -723,19 +735,6 @@
    "published": null,
    "summary": "PSX: Stock ends lower as KSE-100 falls over 400 points",
    "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/10/Stocks-1.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan’s rice exports to China reaches $147m in 2026",
-   "url": "https://arynews.tv/pakistans-rice-exports-to-china-reaches-147m-in-2026",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Pakistan’s rice exports to China reaches $147m in 2026",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-5-9.jpg",
    "topics": [
     "Economy"
    ],
