@@ -1,22 +1,48 @@
 {
- "generated": "2026-12-31T07:43:22+00:00",
- "count": 47,
- "relevant_count": 8,
- "domestic_count": 14,
+ "generated": "2026-12-31T16:00:59+00:00",
+ "count": 56,
+ "relevant_count": 12,
+ "domestic_count": 15,
  "sources": {
-  "Dawn": "ok (15)",
+  "Dawn": "ok (16)",
   "Business Recorder": "ok (13)",
   "The Express Tribune": "ok (9)",
-  "ARY News": "ok (8)"
+  "ARY News": "ok (10)"
  },
  "stories": [
   {
-   "title": "Chinese investor appeals to PM Shehbaz over halted Gwadar exports, seeks fair probe",
-   "url": "https://www.brecorder.com/news/40456165/chinese-investor-appeals-to-pm-shehbaz-over-halted-gwadar-exports-seeks-fair-probe",
+   "title": "SBP-held forex reserves rise $144mn to $22.69bn",
+   "url": "https://www.brecorder.com/news/40456200/sbp-held-forex-reserves-rise-144mn-to-2269bn",
    "source": "Business Recorder",
-   "published": "2026-12-31T07:40:57+00:00",
-   "summary": "A Chinese investor operating in Gwadar port, Balochistan, has appealed to Prime Minister Shehbaz Sharif to intervene after exports were halted for a second time this year by the food security ministry, warning the stoppage was causing heavy losses and threatening local livelihoods. In an open letter dated December 30, …",
-   "image": "https://i.brecorder.com/large/2026/12/31121944f5dc03f.webp",
+   "published": "2026-12-31T15:37:43+00:00",
+   "summary": "Foreign exchange reserves held by the State Bank of Pakistan (SBP) increased by $144 million to $22.69 billion during the week ended December 24, 2026, the central bank said on Thursday. The country’s total liquid foreign reserves stood at $27.77 billion, up from $27.63 billion a week earlier. According to the SBP’s la…",
+   "image": "https://i.brecorder.com/large/2026/12/3120373830bbf16.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Rs50bn merit scholarship fund to feature in next federal budget, says PM",
+   "url": "https://www.brecorder.com/news/40456198/rs50bn-merit-scholarship-fund-to-feature-in-next-federal-budget-says-pm",
+   "source": "Business Recorder",
+   "published": "2026-12-31T14:52:43+00:00",
+   "summary": "Talented students across Pakistan are to get merit scholarships from a new Rs50 billion fund in the next financial year’s budget, Prime Minister Shehbaz Sharif said on Thursday, Radio Pakistan reported. Recipients could use the money at top universities at home, or at prestigious ones abroad if they win admission on me…",
+   "image": "https://i.brecorder.com/large/2026/12/31195045d8ae03e.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "Rupee posts marginal gain against US dollar",
+   "url": "https://www.brecorder.com/news/40456194/rupee-posts-marginal-gain-against-us-dollar",
+   "source": "Business Recorder",
+   "published": "2026-12-31T14:22:05+00:00",
+   "summary": "The Pakistani rupee continued its marginal gain against the US dollar in the inter-bank market on Thursday. At close, the local currency settled at 276.05, a gain of Re0.01, against the greenback. On Tuesday , the local unit closed at 276.06. Globally, a blistering rally for the dollar, driven by a hawkish Federal Rese…",
+   "image": "https://i.brecorder.com/large/2026/12/30112734af4732a.webp",
    "topics": [
     "Economy"
    ],
@@ -103,19 +129,6 @@
    "domestic": true
   },
   {
-   "title": "Rupee registers gain against US dollar",
-   "url": "https://www.brecorder.com/news/40455999/intra-day-update-rupee-records-gain-against-us-dollar",
-   "source": "Business Recorder",
-   "published": "2026-12-30T15:47:35+00:00",
-   "summary": "The Pakistani rupee strengthened against the US dollar in the inter-bank market on Wednesday. At close, the local currency settled at 276.06, a gain of Re0.01, against the greenback. Interbank closing #ExchangeRate for today https://t.co/dvIv2179Wn #sbpexchangerate pic.twitter.com/Yad2yPzoko — SBP (@StateBank_Pak) Dece…",
-   "image": "https://i.brecorder.com/large/2026/12/30112734af4732a.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
    "title": "PSX closes marginally higher on value-hunting",
    "url": "https://www.dawn.com/news/2054672/psx-closes-marginally-higher-on-value-hunting",
    "source": "Dawn",
@@ -194,6 +207,163 @@
    "domestic": true
   },
   {
+   "title": "Trump removes South Africa, Rwanda from duty-free trade program",
+   "url": "https://www.brecorder.com/news/40456204/trump-removes-south-africa-rwanda-from-duty-free-trade-program",
+   "source": "Business Recorder",
+   "published": "2026-12-31T15:57:20+00:00",
+   "summary": "US President Donald Trump has signed a proclamation removing South Africa and Rwanda from a flagship duty-free trade program for sub-Saharan Africa, the White House said late on Wednesday, a move expected to affect exports from both countries. The removal, which takes effect on January 1, 2027, cuts off the biggest ben…",
+   "image": "https://i.brecorder.com/large/2026/05/24015535fb073eb.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Bitcoin likely to remain subdued next year after a painful 2026",
+   "url": "https://www.brecorder.com/news/40456203/bitcoin-likely-to-remain-subdued-next-year-after-a-painful-2026",
+   "source": "Business Recorder",
+   "published": "2026-12-31T15:52:03+00:00",
+   "summary": "After a bruising year for bitcoin, analysts and industry executives expect macroeconomic and cybersecurity risks to weigh on the world’s most widely held cryptocurrency in 2027. Bitcoin is down roughly 42% in 2026 and on track for its worst annual performance since 2022, hit by rising Federal Reserve interest rates, vo…",
+   "image": "https://i.brecorder.com/large/2026/09/01004811c065406.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+   "url": "https://www.brecorder.com/news/40456201/from-solar-power-to-alleged-spying-trump-strikes-threaten-china-cuba-ties",
+   "source": "Business Recorder",
+   "published": "2026-12-31T15:45:04+00:00",
+   "summary": "BEIJING: China has long touted a partnership with Cuba based on a shared socialist ideology and opposition to the US, reinforced with preferential financing and debt relief for Havana and an alleged intelligence presence on the island for Beijing. But the political and financial limits of what one former Chinese milita…",
+   "image": "https://i.brecorder.com/large/2026/12/31204428d7a220c.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PM Shehbaz says Rs50bn to be allocated for merit-based scholarships in next fiscal year",
+   "url": "https://www.dawn.com/news/2054989/pm-shehbaz-says-rs50bn-to-be-allocated-for-merit-based-scholarships-in-next-fiscal-year",
+   "source": "Dawn",
+   "published": "2026-12-31T14:19:42+00:00",
+   "summary": "Prime Minister Shehbaz Sharif on Thursday announced the allocation of Rs50 billion for merit-based educational scholarships in the upcoming fiscal year under the ‘Ban. He made the remarks while speaking at the inauguration of ‘ Bano Shaheen ’, an initiative of the Ministry of Planning, Development and Special Initiativ…",
+   "image": "https://i.dawn.com/large/2026/12/31170215992da9b.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX ends 2026's last session on positive note as KSE-100 gains nearly 1,200 points",
+   "url": "https://www.brecorder.com/news/40456144/psx-ends-2026s-last-session-on-positive-note-as-kse-100-gains-nearly-1200-points",
+   "source": "Business Recorder",
+   "published": "2026-12-31T13:07:33+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) witnessed a strong bullish session on Thursday, with the benchmark KSE-100 Index ending the year with a gain of nearly 1,200 points as buying activity intensified during the latter half of the trading session. The market started the session on a positive note, although trading remained…",
+   "image": "https://i.brecorder.com/large/2026/12/3109485237cf725.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "After three years of gains, PSX takes a breather in 2026",
+   "url": "https://www.brecorder.com/news/40455800/after-three-years-of-gains-psx-takes-a-breather-in-2026",
+   "source": "Business Recorder",
+   "published": "2026-12-31T12:56:49+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) spent much of 2026 consolidating some of the extraordinary gains accumulated over the preceding three years, as geopolitical tensions, rising oil prices, and monetary tightening triggered a sharp correction in equities, while corporate earnings managed to grow. The benchmark KSE-100 In…",
+   "image": "https://i.brecorder.com/large/2026/12/291135270300278.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Copper surges on Trump tariffs as more metal due to move to US",
+   "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us",
+   "source": "Business Recorder",
+   "published": "2026-12-31T12:50:56+00:00",
+   "summary": "LONDON: Copper prices jumped on Thursday after US President Donald Trump imposed tariffs on refined copper imports, with the US market outperforming as traders are expected to continue to ship more metal there. A 15% tariff on refined copper imports will start on January 1, which will double to 30% in 2028. US Comex co…",
+   "image": "https://i.brecorder.com/large/2026/10/291627080ec667d.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "India's April-November fiscal deficit at 63.2% of 2026-27 target",
+   "url": "https://www.brecorder.com/news/40456182/indias-april-november-fiscal-deficit-at-632-of-2026-27-target",
+   "source": "Business Recorder",
+   "published": "2026-12-31T11:07:47+00:00",
+   "summary": "NEW DELHI: India’s fiscal deficit for April to November was at 10.7 trillion rupees ($114.45 billion), or 63.2% of the target for the financial year ending March 2027, government data showed on Thursday. The deficit stood at 9.76 trillion rupees in the same period last year. India has set its fiscal deficit target for …",
+   "image": "https://i.brecorder.com/large/2026/05/22163040c6c31d9.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Sri Lanka's key inflation index up 9% on year in December",
+   "url": "https://www.brecorder.com/news/40456179/sri-lankas-key-inflation-index-up-9-on-year-in-december",
+   "source": "Business Recorder",
+   "published": "2026-12-31T11:00:45+00:00",
+   "summary": "Sri Lanka’s Colombo Consumer Price Index rose 9% year-on-year in December, easing from November’s rise of 9.4%, the Statistics Department said on Thursday as food prices eased during the festive season. The index, a leading indicator for broader national prices, tracks inflation in Sri Lanka’s commercial capital Colomb…",
+   "image": "https://i.brecorder.com/large/2026/06/30193156fd296cf.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee falls for ninth year as oil, outflows test RBI defences",
+   "url": "https://www.brecorder.com/news/40456178/indian-rupee-falls-for-ninth-year-as-oil-outflows-test-rbi-defences",
+   "source": "Business Recorder",
+   "published": "2026-12-31T10:57:19+00:00",
+   "summary": "MUMBAI: The Indian rupee ended a turbulent 2026 with a loss of about 4% against the dollar, despite recovering from record lows, as an energy shock and foreign capital exodus prompted extraordinary currency-supportive measures by the central bank. The Indian rupee closed stronger at 93.46 per dollar on Thursday, having…",
+   "image": "https://i.brecorder.com/large/2026/11/260753201ca9304.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Unity Foods: SECP calls shareholders’ meeting to elect new board",
+   "url": "https://www.brecorder.com/news/40456176/unity-foods-secp-calls-shareholders-meeting-to-elect-new-board",
+   "source": "Business Recorder",
+   "published": "2026-12-31T10:37:08+00:00",
+   "summary": "The Securities and Exchange Commission of Pakistan (SECP) has called an Extraordinary General Meeting (EOGM) of Unity Foods Limited to elect a new Board of Directors, the regulator said on Thursday. The regulatory action comes after the Pakistan Stock Exchange (PSX)-listed company remained without a fully constituted b…",
+   "image": "https://i.brecorder.com/large/2026/12/3115363908fdad0.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX gains 1,192 points, ends 2026 down 3.3%",
+   "url": "https://tribune.com.pk/story/2648300/psx-gains-1192-points-ends-2026-down-33",
+   "source": "The Express Tribune",
+   "published": "2026-12-31T07:02:29+00:00",
+   "summary": "Late rally fails to rescue KSE-100 from annual loss",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
    "url": "https://www.brecorder.com/news/40456152/chinas-yuan-poised-for-best-year-since-2020-as-exports-fx-inflows-fuel-gains",
    "source": "Business Recorder",
@@ -233,19 +403,6 @@
    "domestic": false
   },
   {
-   "title": "PSX: buying at equities, KSE-100 up over 400 points",
-   "url": "https://www.brecorder.com/news/40456144/psx-buying-at-equities-kse-100-up-over-400-points",
-   "source": "Business Recorder",
-   "published": "2026-12-31T04:49:36+00:00",
-   "summary": "Positive sentiments were observed at the Pakistan Stock Exchange (PSX), with the benchmark KSE-100 Index gaining over 400 points during the opening minutes of trading on Thursday. At 9:35am, the benchmark index hovered at 167,476.54, up 415.71 points or 0.25%. Buying interest was observed in key sectors, including auto…",
-   "image": "https://i.brecorder.com/large/2026/12/3109485237cf725.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Commercial banks to observe extended hours for tax collection on Thursday",
    "url": "https://www.dawn.com/news/2054954/commercial-banks-to-observe-extended-hours-for-tax-collection-on-thursday",
    "source": "Dawn",
@@ -256,19 +413,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
-   "url": "https://www.brecorder.com/news/40456142/trump-imposes-15-tariff-on-refined-copper-imports-from-january-1",
-   "source": "Business Recorder",
-   "published": "2026-12-31T03:33:00+00:00",
-   "summary": "President Donald Trump signed ​a proclamation on Wednesday that imposed ‌a 15% tariff on refined copper imports starting on January 1, 2027, which would rise to ​30% starting a year later. “I ​determine that it is necessary and ⁠appropriate to impose an import ​duty on refined copper of 15 percent ​starting on January …",
-   "image": "https://i.brecorder.com/large/2026/12/3108324125580f4.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
@@ -377,19 +521,6 @@
    "domestic": false
   },
   {
-   "title": "Gulf bourses gain as investors shrug off shipping risks, geopolitics",
-   "url": "https://www.brecorder.com/news/40456034/gulf-bourses-gain-as-investors-shrug-off-shipping-risks-geopolitics",
-   "source": "Business Recorder",
-   "published": "2026-12-30T13:50:18+00:00",
-   "summary": "Most Gulf stock markets ended higher on Wednesday, though gains were limited as investors weighed the latest Houthi strikes on Saudi Arabia and risks to regional shipping. Saudi Arabia’s benchmark index rose 0.2%, led by a 1% rise in Al Rajhi Bank and a 0.2% increase in oil major Saudi Aramco. An unidentified projectil…",
-   "image": "https://i.brecorder.com/large/2025/11/1713592327141f0.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "PM vows zero tolerance for tax evasion, orders digital monitoring of production",
    "url": "https://www.dawn.com/news/2054778/pm-vows-zero-tolerance-for-tax-evasion-orders-digital-monitoring-of-production",
    "source": "Dawn",
@@ -403,50 +534,11 @@
    "domestic": false
   },
   {
-   "title": "Indian rupee lingers near one-month low as dollar climbs, oil firms step up bids",
-   "url": "https://www.brecorder.com/news/40456023/indian-rupee-lingers-near-one-month-low-as-dollar-climbs-oil-firms-step-up-bids",
-   "source": "Business Recorder",
-   "published": "2026-12-30T11:04:22+00:00",
-   "summary": "MUMBAI: The Indian rupee ended weaker on Wednesday, lingering near its weakest level in over a month, as the dollar marched higher and demand for the greenback picked up as state-run oil firms stepped up purchases. The Indian rupee closed at 93.6750 per dollar, down 0.1% from its previous closing level. India’s central…",
-   "image": "https://i.brecorder.com/large/2026/11/260753201ca9304.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "South African rand steady as month-end data trickles in",
-   "url": "https://www.brecorder.com/news/40456009/south-african-rand-steady-as-month-end-data-trickles-in",
-   "source": "Business Recorder",
-   "published": "2026-12-30T08:23:17+00:00",
-   "summary": "JOHANNESBURG: The South African rand held steady in early trade on Wednesday ​as month-end economic data began to ‌trickle in while thin holiday trading kept market activity subdued. The rand last traded at ​17.8999 against the dollar , close to ​its previous close The risk-sensitive currency plunged ⁠to its weakest le…",
-   "image": "https://i.brecorder.com/large/2026/12/29125522d6dc852.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Pakistan set to climb to 20th-largest economy by 2050",
    "url": "https://tribune.com.pk/story/2648141/pakistan-set-to-climb-to-20th-largest-economy-by-2050",
    "source": "The Express Tribune",
    "published": "2026-12-30T06:16:55+00:00",
    "summary": "New BRICS+ Thinking projects rapid growth, hinging on productivity, rupee, and institutions",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP says banks may halt digital services amid cyber threats, assures customers' funds remain safe",
-   "url": "https://tribune.com.pk/story/2648103/pm-shehbaz-forms-cybersecurity-task-force-amid-rising-ai-enabled-cyber-threats",
-   "source": "The Express Tribune",
-   "published": "2026-12-30T01:26:34+00:00",
-   "summary": "PM forms a cybersecurity task force as authorities warn of growing AI-enabled attacks targeting financial institutions",
    "image": null,
    "topics": [
     "Economy"
@@ -518,6 +610,32 @@
     "Economy"
    ],
    "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock closes on positive note, KSE-100 index gains over 1,0001 points",
+   "url": "https://arynews.tv/psx-stock-closes-on-positive-note-kse-100-index-gains-over-10001-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock closes on positive note, KSE-100 index gains over 1,0001 points",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/Stock-1.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Petrol subsidy scheme likely to end from January 1; PM to decide on levy relief extension",
+   "url": "https://arynews.tv/petrol-subsidy-scheme-likely-to-end-from-january-1",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Petrol subsidy scheme likely to end from January 1; PM to decide on levy relief extension",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/Petrol-3-1.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
    "domestic": false
   },
   {
