@@ -1,15 +1,42 @@
 {
- "generated": "2027-01-01T10:04:21+00:00",
- "count": 49,
- "relevant_count": 14,
- "domestic_count": 11,
+ "generated": "2027-01-01T18:06:42+00:00",
+ "count": 48,
+ "relevant_count": 16,
+ "domestic_count": 13,
  "sources": {
-  "Dawn": "ok (14)",
-  "Business Recorder": "ok (12)",
+  "Dawn": "ok (15)",
+  "Business Recorder": "ok (11)",
   "The Express Tribune": "ok (10)",
   "ARY News": "ok (8)"
  },
  "stories": [
+  {
+   "title": "Inflation rises to 10pc in December on costly food, energy",
+   "url": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
+   "source": "Dawn",
+   "published": "2027-01-01T13:49:04+00:00",
+   "summary": "ISLAMABAD: Inflation rose to 10 per cent in December from 9.7pc a month earlier , as a sharp increase in wheat flour prices and higher electricity charges outweighed the impact of falling petroleum and vegetable prices, the Pakistan Bureau of Statistics said on Friday. The increase in inflation for the second consecuti…",
+   "image": "https://i.dawn.com/large/2022/08/261608058e97dbb.jpg",
+   "topics": [
+    "Energy & power",
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "PM Shehbaz orders twice-monthly reviews of national cybersecurity measures",
+   "url": "https://www.brecorder.com/news/40456352/pm-shehbaz-orders-twice-monthly-reviews-of-national-cybersecurity-measures",
+   "source": "Business Recorder",
+   "published": "2027-01-01T13:00:26+00:00",
+   "summary": "Prime Minister Shehbaz Sharif on Friday directed all ministries to submit reports on their cybersecurity measures and ordered regular security assessments of critical digital infrastructure to identify and address vulnerabilities in a timely manner. Chairing a high-level meeting on cybersecurity in Lahore, the prime mi…",
+   "image": "https://i.brecorder.com/large/2027/01/01175709b5e6b8c.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
   {
    "title": "PSX snaps three-year winning streak",
    "url": "https://www.dawn.com/news/2055080/psx-snaps-three-year-winning-streak",
@@ -155,10 +182,36 @@
    "domestic": true
   },
   {
+   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
+   "url": "https://www.brecorder.com/news/40456361/saudi-arabia-approves-67-billion-borrowing-plan-for-2027-as-economy-comes-under-pressure",
+   "source": "Business Recorder",
+   "published": "2027-01-01T16:10:09+00:00",
+   "summary": "Saudi Arabia’s finance minister has approved the kingdom’s 2027 borrowing plan, with financing needs of about 253 billion riyals ($67.42 billion), the state news agency said on Friday. The plan comes as attacks by Yemen’s Houthis put further pressure on the world’s top oil exporter’s economy, increasing security concer…",
+   "image": "https://i.brecorder.com/large/2024/02/65cd39f8f2a7a.gif",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: equities start 2027 higher despite volatile trade",
+   "url": "https://www.brecorder.com/news/40456305/psx-equities-start-2027-higher-despite-volatile-trade",
+   "source": "Business Recorder",
+   "published": "2027-01-01T14:08:17+00:00",
+   "summary": "The Pakistan Stock Exchange (PSX) closed the first trading session of the year in positive territory, with the benchmark KSE-100 Index closing with a gain of over 550 points. Trading remained volatile in the first half of the session, with the index oscillating between gains and losses before stabilising around mid-day…",
+   "image": "https://i.brecorder.com/large/2027/01/01100728274f59d.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "Pakistan CPI clocks in at 10% in December 2026",
    "url": "https://www.brecorder.com/news/40456308/pakistan-cpi-clocks-in-at-10-in-december-2026",
    "source": "Business Recorder",
-   "published": "2027-01-01T09:25:59+00:00",
+   "published": "2027-01-01T13:04:15+00:00",
    "summary": "Pakistan’s headline inflation clocked in at 10.0% on a year-on-year (YoY) basis in December 2026, up from 9.7% recorded in November , as shown by the Pakistan Bureau of Statistics (PBS) data on Friday. The consumer price index (CPI) was recorded at 5.6% in December 2025. On a month-on-month basis, it decreased by 0.2% …",
    "image": "https://i.brecorder.com/large/2027/01/01105939fd5fba7.webp",
    "topics": [
@@ -168,42 +221,70 @@
    "domestic": false
   },
   {
-   "title": "President Zardari, PM Shehbaz call for national unity, economic progress in 2027",
-   "url": "https://www.brecorder.com/news/40456328/president-zardari-pm-shehbaz-call-for-national-unity-economic-progress-in-2027",
+   "title": "India cuts windfall tax on diesel exports to zero",
+   "url": "https://www.brecorder.com/news/40456351/india-cuts-windfall-tax-on-diesel-exports-to-zero",
    "source": "Business Recorder",
-   "published": "2027-01-01T07:37:03+00:00",
-   "summary": "In their separate New Year messages, President Asif Ali Zardari and Prime Minister Shehbaz Sharif called on Friday for national unity and economic progress in 2027. Calling for national unity, President Zardari highlighted importance of dialogue and constitutional supremacy to help Pakistan overcome its challenges, add…",
-   "image": "https://i.brecorder.com/large/2026/04/15061105ab17c71.webp",
+   "published": "2027-01-01T12:05:25+00:00",
+   "summary": "NEW DELHI: India on Friday cut a windfall tax on diesel exports to zero from 0.5 rupees ($0.0053) a litre effective immediately, a government order said. India reviews its fuel export duties every fortnight and adjusts them in line with changes in global crude oil and petroleum product prices. In mid-December the windf…",
+   "image": "https://i.brecorder.com/large/2025/04/20003851c2f1574.jpg",
    "topics": [
+    "Budget & spending",
     "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "PSX: equities start 2027 on positive note, KSE-100 gains nearly 500 points",
-   "url": "https://www.brecorder.com/news/40456305/psx-equities-start-2027-on-positive-note-kse-100-gains-nearly-500-points",
-   "source": "Business Recorder",
-   "published": "2027-01-01T07:12:16+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) commenced its first trading session of the year on a positive note, with the benchmark KSE-100 Index gaining nearly 500 points during the first half of the trading session on Friday. At 12:04pm, the benchmark index hovered at 168,724.74, up 470.00 points or 0.28%. Buying was observed i…",
-   "image": "https://i.brecorder.com/large/2027/01/01100728274f59d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "AI-driven cyber threats expose Pakistan's banking sector vulnerabilities, expert warns",
-   "url": "https://www.brecorder.com/news/40456172/ai-driven-cyber-threats-expose-pakistans-banking-sector-vulnerabilities-expert-warns",
-   "source": "Business Recorder",
-   "published": "2027-01-01T07:02:06+00:00",
-   "summary": "Artificial Intelligence (AI)-driven cyber threats are exposing vulnerabilities in Pakistan’s banking infrastructure, including its dependence on foreign technology, legacy systems and third-party service providers, highlighting the need for stronger cybersecurity measures and coordinated defence mechanisms, a technolog…",
-   "image": "https://i.brecorder.com/large/2026/12/31141309e75d7fd.webp",
-   "topics": [
-    "Construction & projects"
    ],
    "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "India's forex reserves rise to $702.43 billion as of December 25",
+   "url": "https://www.brecorder.com/news/40456350/indias-forex-reserves-rise-to-70243-billion-as-of-december-25",
+   "source": "Business Recorder",
+   "published": "2027-01-01T12:02:01+00:00",
+   "summary": "BENGALURU: India’s foreign exchange reserves rose to $702.43 billion as of December 25, compared with $700.87 billion a week earlier, the Reserve Bank of India said on Friday. Changes in foreign currency assets, expressed in dollar terms, include the effect of appreciation or depreciation of other currencies held in it…",
+   "image": "https://i.brecorder.com/large/2023/08/111922355b237a5.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Indian rupee starts 2027 on the defensive, slips on oil and dollar worries",
+   "url": "https://www.brecorder.com/news/40456342/indian-rupee-starts-2027-on-the-defensive-slips-on-oil-and-dollar-worries",
+   "source": "Business Recorder",
+   "published": "2027-01-01T10:36:11+00:00",
+   "summary": "The Indian rupee closed slightly weaker on Friday, the first day of 2027, with traders pointing to higher oil prices and a broadly stronger dollar amid trading thinned out by holidays in most global markets. The Indian rupee closed at 93.55 per dollar, down 0.1% from its previous closing level. Oil prices had jumped 7%…",
+   "image": "https://i.brecorder.com/large/2026/12/29085717b8fa7c5.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan seafood exports jump 49% to $378mn by Dec 30",
+   "url": "https://www.brecorder.com/news/40456338/pakistan-seafood-exports-jump-49-to-378mn-by-dec-30",
+   "source": "Business Recorder",
+   "published": "2027-01-01T10:23:00+00:00",
+   "summary": "Pakistan’s seafood exports rose 49% to $378 million in the first half of the current fiscal year to December 30, 2026, as the government declared 2027 the marine fisheries export year , the maritime affairs minister said on Friday. Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry has declared 2027 t…",
+   "image": "https://i.brecorder.com/large/2027/01/0115225461d87f5.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "PSX begins new year on positive note, rallies 558 points",
+   "url": "https://tribune.com.pk/story/2648448/psx-begins-new-year-on-positive-note-rallies-558-points",
+   "source": "The Express Tribune",
+   "published": "2027-01-01T08:06:25+00:00",
+   "summary": "KSE-100 Index climbs towards 169,000 mark amid selective buying in heavyweight stocks",
+   "image": null,
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
    "domestic": false
   },
   {
@@ -226,32 +307,6 @@
    "published": "2027-01-01T06:34:50+00:00",
    "summary": "SEOUL: South Korea’s exports more than doubled in December from a year earlier, outpacing expectations, as AI investment drove chip sales to a record, ending 2026 with the best yearly performance in 53 years. Exports from Asia’s fourth-largest economy, a bellwether for global trade, rose in December 103.3% from a year …",
    "image": "https://i.brecorder.com/large/2026/11/0109552257d7371.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Blackout lifts just in time for Kyiv New Year party",
-   "url": "https://www.brecorder.com/news/40456317/blackout-lifts-just-in-time-for-kyiv-new-year-party",
-   "source": "Business Recorder",
-   "published": "2027-01-01T06:29:42+00:00",
-   "summary": "KYIV: The Vlasenko family was determined to hold a New Year party in war-torn Kyiv, particularly because two of the guests had returned to live in Kyiv after spending time abroad. But with Russian attacks causing power outages in the Ukrainian capital, the family could not be certain there would be enough electricity t…",
-   "image": "https://i.brecorder.com/large/2027/01/01112853857659c.webp",
-   "topics": [
-    "Energy & power"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Ghandhara Tyre halts motorcycle tyre production",
-   "url": "https://www.brecorder.com/news/40456315/ghandhara-tyre-halts-motorcycle-tyre-production",
-   "source": "Business Recorder",
-   "published": "2027-01-01T06:21:37+00:00",
-   "summary": "Ghandhara Tyre and Rubber Company Ltd has suspended motorcycle tyre manufacturing operations from January 1 to undertake revamping of its plant. The listed company disclosed the development in a stock exchange filing on Friday. “The company has decided to undertake the revamping of its motorcycle tyre manufacturing pla…",
-   "image": "https://i.brecorder.com/large/2025/10/68eeb6e3e9fa8.jpg",
    "topics": [
     "Economy"
    ],
@@ -324,19 +379,6 @@
    "domestic": false
   },
   {
-   "title": "Exports rise, SMEs under strain",
-   "url": "https://tribune.com.pk/story/2648351/exports-rise-smes-under-strain",
-   "source": "The Express Tribune",
-   "published": "2026-12-31T16:31:32+00:00",
-   "summary": "Repeated disruptions, high living costs dent ambitions of small textile units",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Exporters flag Rs11 gap in dollar rates",
    "url": "https://tribune.com.pk/story/2648355/exporters-flag-rs11-gap-in-dollar-rates",
    "source": "The Express Tribune",
@@ -389,19 +431,6 @@
    "domestic": false
   },
   {
-   "title": "PSX ends 2026's last session on positive note as KSE-100 gains nearly 1,200 points",
-   "url": "https://www.brecorder.com/news/40456144/psx-ends-2026s-last-session-on-positive-note-as-kse-100-gains-nearly-1200-points",
-   "source": "Business Recorder",
-   "published": "2026-12-31T13:07:33+00:00",
-   "summary": "The Pakistan Stock Exchange (PSX) witnessed a strong bullish session on Thursday, with the benchmark KSE-100 Index ending the year with a gain of nearly 1,200 points as buying activity intensified during the latter half of the trading session. The market started the session on a positive note, although trading remained…",
-   "image": "https://i.brecorder.com/large/2026/12/3109485237cf725.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "Copper surges on Trump tariffs as more metal due to move to US",
    "url": "https://www.brecorder.com/news/40456191/copper-surges-on-trump-tariffs-as-more-metal-due-to-move-to-us",
    "source": "Business Recorder",
@@ -421,45 +450,6 @@
    "published": "2026-12-31T10:57:19+00:00",
    "summary": "MUMBAI: The Indian rupee ended a turbulent 2026 with a loss of about 4% against the dollar, despite recovering from record lows, as an energy shock and foreign capital exodus prompted extraordinary currency-supportive measures by the central bank. The Indian rupee closed stronger at 93.46 per dollar on Thursday, having…",
    "image": "https://i.brecorder.com/large/2026/11/260753201ca9304.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "China's yuan poised for best year since 2020 as exports, FX inflows fuel gains",
-   "url": "https://www.brecorder.com/news/40456152/chinas-yuan-poised-for-best-year-since-2020-as-exports-fx-inflows-fuel-gains",
-   "source": "Business Recorder",
-   "published": "2026-12-31T05:46:23+00:00",
-   "summary": "SHANGHAI: China’s yuan slipped against the dollar on Thursday but was poised to post its second straight year of gains, marking its strongest yearly performance since 2020. The yuan’s strength this year has been underpinned by robust exports, a large trade surplus and continued conversion of foreign exchange receipts b…",
-   "image": "https://i.brecorder.com/large/2026/10/121115024b1bc5d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
-   "url": "https://www.brecorder.com/news/40456150/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating",
-   "source": "Business Recorder",
-   "published": "2026-12-31T05:37:27+00:00",
-   "summary": "SINGAPORE/NEW DELHI: Oil is set to emerge as the biggest gainer in commodities this year as the Iran war triggered a historic energy supply crisis, while precious metals suffered some of the steepest losses on rising interest rates and a stronger US dollar. The artificial intelligence boom and supply disruptions drove …",
-   "image": "https://i.brecorder.com/large/2026/12/31103455efc0567.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Copper surges over 9% on Trump tariffs, wiping out annual losses",
-   "url": "https://www.brecorder.com/news/40456145/copper-surges-over-9-on-trump-tariffs-wiping-out-annual-losses",
-   "source": "Business Recorder",
-   "published": "2026-12-31T05:14:56+00:00",
-   "summary": "London copper surged more than 9% on Thursday, while Shanghai copper hit its daily upper limit of 9% after US President Donald Trump announced tariffs on refined copper imports, wiping out annual losses on the last trading day of 2026. Benchmark three-month copper on the London Metal Exchange jumped 8.05% to $12,972 a …",
-   "image": "https://i.brecorder.com/large/2026/08/101106334f7529b.webp",
    "topics": [
     "Economy"
    ],
@@ -545,6 +535,45 @@
    "domestic": false
   },
   {
+   "title": "NEPRA proposes increase in basic electricity tariff for 2027",
+   "url": "https://arynews.tv/nepra-proposes-increase-in-basic-electricity-tariff-for-2027",
+   "source": "ARY News",
+   "published": null,
+   "summary": "NEPRA proposes increase in basic electricity tariff for 2027",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/08/NEPRA.jpg",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Pakistan declares 2027 marine fisheries export year, sets $650m target",
+   "url": "https://arynews.tv/pakistan-declares-2027-marine-fisheries-export-year-sets-650m-target",
+   "source": "ARY News",
+   "published": null,
+   "summary": "Pakistan declares 2027 marine fisheries export year, sets $650m target",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2027/01/fish-pak.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "PSX: Stock closes higher as KSE-100 gains over 500 points",
+   "url": "https://arynews.tv/psx-stock-closes-higher-as-kse-100-gains-over-500-points",
+   "source": "ARY News",
+   "published": null,
+   "summary": "PSX: Stock closes higher as KSE-100 gains over 500 points",
+   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/11/Stock-market.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
    "title": "FBR faces Rs490bn tax shortfall in first half; Banking tax collection drops by Rs143bn",
    "url": "https://arynews.tv/fbr-faces-rs490bn-tax-shortfall-in-first-half-banking-tax-collection-drops-by-rs143bn",
    "source": "ARY News",
@@ -603,45 +632,6 @@
    "published": null,
    "summary": "PSX: Stock closes marginally higher as KSE-100 index gains 9.55 points",
    "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/09/stock-market.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Gold prices slide in Pakistan as dollar strengthens globally",
-   "url": "https://arynews.tv/gold-prices-slide-in-pakistan-as-dollar-strengthens-globally",
-   "source": "ARY News",
-   "published": null,
-   "summary": "Gold prices slide in Pakistan as dollar strengthens globally",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2025/08/Gold-rates-decline-in-Pakistan.jpg.jpeg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP assures customers their deposits remain safe amid rising cyber threat",
-   "url": "https://arynews.tv/sbp-assures-customers-their-deposits-remain-safe-amid-rising-cyber-threat",
-   "source": "ARY News",
-   "published": null,
-   "summary": "SBP assures customers their deposits remain safe amid rising cyber threat",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/FotoJet-86.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "SBP announces bank holiday on January 1, 2027",
-   "url": "https://arynews.tv/sbp-announces-bank-holiday-on-january-1-2027",
-   "source": "ARY News",
-   "published": null,
-   "summary": "SBP announces bank holiday on January 1, 2027",
-   "image": "https://imgcdn.arynews.tv/zip-archives/wp-content/uploads/2026/12/State-Bank-of-Pakistan.jpg",
    "topics": [
     "Economy"
    ],
