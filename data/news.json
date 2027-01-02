@@ -1,15 +1,41 @@
 {
- "generated": "2027-01-02T04:53:33+00:00",
- "count": 53,
- "relevant_count": 18,
- "domestic_count": 19,
+ "generated": "2027-01-02T12:00:07+00:00",
+ "count": 49,
+ "relevant_count": 16,
+ "domestic_count": 15,
  "sources": {
-  "Dawn": "ok (15)",
+  "Dawn": "ok (16)",
   "Business Recorder": "ok (12)",
   "The Express Tribune": "ok (9)",
   "ARY News": "ok (8)"
  },
  "stories": [
+  {
+   "title": "Govt decides to keep power tariff unchanged for another year after Nepra okays 11-paisa hike",
+   "url": "https://www.dawn.com/news/2055520/govt-decides-to-keep-power-tariff-unchanged-for-another-year-after-nepra-okays-11-paisa-hike",
+   "source": "Dawn",
+   "published": "2027-01-02T10:58:55+00:00",
+   "summary": "ISLAMABAD: The federal government has decided to keep the existing electricity tariff unchanged at Rs33.38 per unit for another year after the power regulator determined an insignificant increase of 11 paisa per unit in the national uniform base tariff to meet revenue requirements of the power utilities. “The uniform a…",
+   "image": "https://i.dawn.com/large/2026/02/270813331fa2ba8.webp",
+   "topics": [
+    "Energy & power"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "SBP orders banks to ‘immediately compensate’ customers for cyberattack losses",
+   "url": "https://www.brecorder.com/news/40456461/sbp-orders-banks-to-immediately-compensate-customers-for-cyberattack-losses",
+   "source": "Business Recorder",
+   "published": "2027-01-02T10:37:28+00:00",
+   "summary": "The State Bank of Pakistan (SBP) has directed banks to immediately compensate customers for financial losses resulting from cyberattacks, provided there is no negligence on the customers’ part and they have taken the precautionary measures provided by the central bank. “If there is an incident involving a customer’s fu…",
+   "image": "https://i.brecorder.com/large/2027/01/021536576210087.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Record Rs1.069tr dividends despite market fall",
    "url": "https://www.dawn.com/news/2055328/record-rs1069tr-dividends-despite-market-fall",
@@ -51,95 +77,16 @@
    "domestic": true
   },
   {
-   "title": "Customs’ values of several imported chocolates revised",
-   "url": "https://www.brecorder.com/news/40456388/customs-values-of-several-imported-chocolates-revised",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has revised Customs values of 104 varieties of imported chocolates, including internationally recognised brands such as Mars, Snickers, Bounty, Twix, Cadbury, Galaxy, Ferrero Rocher, Lindt, Godiva and Toblerone, to align import valuations with prevailing…",
-   "image": "https://i.brecorder.com/large/2023/12/19134529e8eab72.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "CJP emphasises importance of bench-bar collaboration",
-   "url": "https://www.brecorder.com/news/40456390/cjp-emphasises-importance-of-bench-bar-collaboration",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "ISLAMABAD: Chief Justice of Pakistan (CJP) Justice Yahya Afridi emphasised the importance of sustained collaboration between the Bench and the Bar, noting that the active participation of the legal fraternity was essential for effectively implementing judicial reforms and making the justice delivery system more accessi…",
-   "image": "https://i.brecorder.com/large/2025/07/68800a8622603.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "ECP directs 437 lawmakers to submit asset statements",
-   "url": "https://www.brecorder.com/news/40456391/ecp-directs-437-lawmakers-to-submit-asset-statements",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "ISLAMABAD: The Election Commission of Pakistan (ECP) on Friday issued a list of 437 legislators who failed to submit to the electoral body their financial statements of the previous fiscal year, directing them to submit the required statements within a fortnight, warning to cancel their legislative memberships otherwis…",
-   "image": "https://i.brecorder.com/large/2023/12/656b98494cacb.jpg",
+   "title": "FBR notifies tax jurisdiction in Karachi",
+   "url": "https://tribune.com.pk/story/2648514/fbr-notifies-tax-jurisdiction-in-karachi",
+   "source": "The Express Tribune",
+   "published": "2027-01-01T16:24:38+00:00",
+   "summary": "51-page notification defines Corporate Tax Office-II powers and assigns textile zones",
+   "image": null,
    "topics": [
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "KTBA lauds proposed national framework for input-output ratios",
-   "url": "https://www.brecorder.com/news/40456392/ktba-lauds-proposed-national-framework-for-input-output-ratios",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "KARACHI: The Federal Board of Revenue (FBR) has been asked to fix apparent drafting inconsistencies and test new electronic procedures before finalising proposed rules on input-output ratios and duty drawback. In a letter, addressed to the Member Customs Policy, FBR, Karachi Tax Bar Association (KTBA) welcomed the prop…",
-   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "FTO unveils ambitious reform agenda for 2027",
-   "url": "https://www.brecorder.com/news/40456393/fto-unveils-ambitious-reform-agenda-for-2027",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "ISLAMABAD: The Federal Tax Ombudsman (FTO) Zafar Hijazi has unveiled an ambitious reform agenda for 2027, focusing on expeditious disposal of complaints, improved implementation of decisions, digital transformation, greater institutional transparency and enhanced facilitation for taxpayers. The vision was presented by …",
-   "image": "https://i.brecorder.com/large/2024/01/65b2bd7747158.jpg",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "CPEC 2.0 will transform Pakistan into ‘productive economy’: Ahsan",
-   "url": "https://www.brecorder.com/news/40456399/cpec-20-will-transform-pakistan-into-productive-economy-ahsan",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "ISLAMABAD: Federal Minister for Planning, Development and Special Initiatives Ahsan Iqbal said CPEC Phase-II would transform Pakistan into a globally competitive, productive, export-oriented and technology-driven economy through industrial cooperation, technological advancement and human resource development. The minis…",
-   "image": "https://i.brecorder.com/large/2026/04/30035450cd01791.webp",
-   "topics": [
-    "Construction & projects",
-    "Economy"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "PFVA praises successful kinnow shipment to Indonesia",
-   "url": "https://www.brecorder.com/news/40456401/pfva-praises-successful-kinnow-shipment-to-indonesia",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "KARACHI: Timely intervention by government institutions, coupled with coordinated efforts by the All Pakistan Fruit & Vegetable Exporters, Importers & Merchants Association (PFVA), terminal operators and shipping lines, has secured the timely export of 334 containers of Kinnow to Indonesia. The All Pakistan Fruit & Veg…",
-   "image": "https://i.brecorder.com/large/2025/12/692f4de587aa6.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": true
   },
   {
@@ -262,6 +209,32 @@
    "domestic": true
   },
   {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "url": "https://www.brecorder.com/news/40456446/renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices",
+   "source": "Business Recorder",
+   "published": "2027-01-02T05:40:34+00:00",
+   "summary": "SINGAPORE: US and Israeli airstrikes on Iran mark a major escalation in the 10-month-old war, putting fresh upward pressure on oil prices after their surge in 2026, with markets closely watching for any Iranian attacks on regional energy infrastructure. West Texas Intermediate crude futures jumped nearly 8% in weekend …",
+   "image": "https://i.brecorder.com/large/2026/08/110513251acce08.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Dubai airport says some flights are delayed or cancelled",
+   "url": "https://www.brecorder.com/news/40456443/dubai-airport-says-some-flights-are-delayed-or-cancelled",
+   "source": "Business Recorder",
+   "published": "2027-01-02T05:19:45+00:00",
+   "summary": "CAIRO: Dubai International Airport said early on Saturday that some flights had been delayed or cancelled following the temporary partial closure of the United Arab Emirates’ airspace“amid evolving regional developments“. The US and Israel launched airstrikes on Iran on Friday, marking a major resumption of military ho…",
+   "image": "https://i.brecorder.com/large/2026/03/0719232914f377f.webp",
+   "topics": [
+    "Construction & projects"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
    "title": "Pakistan’s inflation in 2026: when cost of living refused to come down",
    "url": "https://www.brecorder.com/news/40456359/pakistans-inflation-in-2026-when-cost-of-living-refused-to-come-down",
    "source": "Business Recorder",
@@ -288,15 +261,41 @@
    "domestic": false
   },
   {
-   "title": "EU ban on Russian LNG imports comes into effect",
-   "url": "https://www.brecorder.com/news/40456408/eu-ban-on-russian-lng-imports-comes-into-effect",
-   "source": "Business Recorder",
-   "published": "2027-01-02T00:37:10+00:00",
-   "summary": "BRUSSELS: The European Union ended imports of Russian liquefied natural gas (LNG) on Friday, as it moves to fully wean itself off Russian energy imports following Moscow’s invasion of Ukraine. The European Commission — the EU’s executive arm — had confirmed Wednesday that the LNG ban would come into effect at year-end …",
-   "image": "https://i.brecorder.com/large/2022/04/251304289b0c0bd.jpg",
+   "title": "Inflation rises to 10% on flour shock",
+   "url": "https://tribune.com.pk/story/2648504/inflation-rises-to-10-on-flour-shock",
+   "source": "The Express Tribune",
+   "published": "2027-01-01T16:24:37+00:00",
+   "summary": "Third straight monthly rise; wheat and flour prices up 55% year-on-year",
+   "image": null,
    "topics": [
-    "Energy & power",
     "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Trade deficit widens 18% to $22.8b",
+   "url": "https://tribune.com.pk/story/2648507/trade-deficit-widens-18-to-228b",
+   "source": "The Express Tribune",
+   "published": "2027-01-01T16:24:37+00:00",
+   "summary": "IMF sees $25b external financing need as imports hit $40b in July-December",
+   "image": null,
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": false
+  },
+  {
+   "title": "Relief sought for commercial consumers",
+   "url": "https://tribune.com.pk/story/2648508/relief-sought-for-commercial-consumers",
+   "source": "The Express Tribune",
+   "published": "2027-01-01T16:24:37+00:00",
+   "summary": "Mukati noted that while industrial consumers have been granted cheaper electricity",
+   "image": null,
+   "topics": [
+    "Energy & power"
    ],
    "relevant": false,
    "domestic": false
@@ -355,19 +354,6 @@
    "domestic": false
   },
   {
-   "title": "PSX begins new year on positive note, rallies 558 points",
-   "url": "https://tribune.com.pk/story/2648448/psx-begins-new-year-on-positive-note-rallies-558-points",
-   "source": "The Express Tribune",
-   "published": "2027-01-01T08:06:25+00:00",
-   "summary": "KSE-100 Index climbs towards 169,000 mark amid selective buying in heavyweight stocks",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
    "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
    "url": "https://www.brecorder.com/news/40456319/totalenergies-to-invest-another-166-million-in-jv-with-indias-adani-green",
    "source": "Business Recorder",
@@ -413,32 +399,6 @@
    "published": "2027-01-01T02:39:42+00:00",
    "summary": null,
    "image": "https://i.dawn.com/large/2026/12/250814182021b3e.webp",
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "FBR misses tax target by Rs487b",
-   "url": "https://tribune.com.pk/story/2648348/fbr-misses-tax-target-by-rs487b",
-   "source": "The Express Tribune",
-   "published": "2026-12-31T16:31:32+00:00",
-   "summary": "Collects Rs6.535tr in July-December with December shortfall at Rs258b",
-   "image": null,
-   "topics": [
-    "Budget & spending"
-   ],
-   "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Govt plans LPG producer price differential fund",
-   "url": "https://tribune.com.pk/story/2648349/govt-plans-lpg-producer-price-differential-fund",
-   "source": "The Express Tribune",
-   "published": "2026-12-31T16:31:32+00:00",
-   "summary": "Will issue guidelines in a month, provide targeted subsidy to vulnerable consumers",
-   "image": null,
    "topics": [
     "Budget & spending"
    ],
@@ -534,19 +494,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Gold loses Rs5,900 as dollar strengthens",
-   "url": "https://tribune.com.pk/story/2648194/gold-loses-rs5900-as-dollar-strengthens",
-   "source": "The Express Tribune",
-   "published": "2026-12-30T16:15:35+00:00",
-   "summary": "Rate concerns weigh on bullion; rupee inches up",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
