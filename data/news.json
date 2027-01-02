@@ -1,15 +1,147 @@
 {
- "generated": "2027-01-02T00:00:57+00:00",
- "count": 47,
- "relevant_count": 16,
- "domestic_count": 13,
+ "generated": "2027-01-02T04:53:33+00:00",
+ "count": 53,
+ "relevant_count": 18,
+ "domestic_count": 19,
  "sources": {
   "Dawn": "ok (15)",
-  "Business Recorder": "ok (11)",
+  "Business Recorder": "ok (12)",
   "The Express Tribune": "ok (9)",
   "ARY News": "ok (8)"
  },
  "stories": [
+  {
+   "title": "Record Rs1.069tr dividends despite market fall",
+   "url": "https://www.dawn.com/news/2055328/record-rs1069tr-dividends-despite-market-fall",
+   "source": "Dawn",
+   "published": "2027-01-02T04:23:04+00:00",
+   "summary": "KARACHI: Companies listed on the Pakistan Stock Exchange (PSX) distributed a record Rs1.069 trillion in cash dividends to their shareholders in calendar year 2026, the highest annual payout in at least a decade, according to data compiled by Zakheera.com . Replying to a query from Dawn about record cash dividends despi…",
+   "image": "https://i.dawn.com/large/2025/04/0912465242c3ba0.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Trade gap widens 18.27pc",
+   "url": "https://www.dawn.com/news/2055330/trade-gap-widens-1827pc",
+   "source": "Dawn",
+   "published": "2027-01-02T03:03:07+00:00",
+   "summary": "ISLAMABAD: Pakistan’s trade deficit widened 18.27 per cent to $22.84 billion in the first half of the current fiscal year, compared to $19.32bn in the same period last year, driven by a sharp rise in imports that outpaced export growth. The trade gap has been steadily expanding in recent months due to rising import bil…",
+   "image": "https://i.dawn.com/large/2026/09/18081843165ae2f.webp",
+   "topics": [
+    "Budget & spending",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "SBP warns against forex netting",
+   "url": "https://www.dawn.com/news/2055329/sbp-warns-against-forex-netting",
+   "source": "Dawn",
+   "published": "2027-01-02T03:03:07+00:00",
+   "summary": "KARACHI: The State Bank of Pakistan (SBP) said that some domestic entities, in coordination with certain tie-ups or overseas correspondent entities (OCEs) of authorised dealers (ADs), have been attempting to bypass the legal channel for foreign exchange transactions. The SBP said these entities are facilitating residen…",
+   "image": "https://i.dawn.com/large/2026/09/14095952b2b4eac.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "Customs’ values of several imported chocolates revised",
+   "url": "https://www.brecorder.com/news/40456388/customs-values-of-several-imported-chocolates-revised",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "ISLAMABAD: The Directorate General of Customs Valuation, Karachi, has revised Customs values of 104 varieties of imported chocolates, including internationally recognised brands such as Mars, Snickers, Bounty, Twix, Cadbury, Galaxy, Ferrero Rocher, Lindt, Godiva and Toblerone, to align import valuations with prevailing…",
+   "image": "https://i.brecorder.com/large/2023/12/19134529e8eab72.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "CJP emphasises importance of bench-bar collaboration",
+   "url": "https://www.brecorder.com/news/40456390/cjp-emphasises-importance-of-bench-bar-collaboration",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "ISLAMABAD: Chief Justice of Pakistan (CJP) Justice Yahya Afridi emphasised the importance of sustained collaboration between the Bench and the Bar, noting that the active participation of the legal fraternity was essential for effectively implementing judicial reforms and making the justice delivery system more accessi…",
+   "image": "https://i.brecorder.com/large/2025/07/68800a8622603.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
+  {
+   "title": "ECP directs 437 lawmakers to submit asset statements",
+   "url": "https://www.brecorder.com/news/40456391/ecp-directs-437-lawmakers-to-submit-asset-statements",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "ISLAMABAD: The Election Commission of Pakistan (ECP) on Friday issued a list of 437 legislators who failed to submit to the electoral body their financial statements of the previous fiscal year, directing them to submit the required statements within a fortnight, warning to cancel their legislative memberships otherwis…",
+   "image": "https://i.brecorder.com/large/2023/12/656b98494cacb.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "KTBA lauds proposed national framework for input-output ratios",
+   "url": "https://www.brecorder.com/news/40456392/ktba-lauds-proposed-national-framework-for-input-output-ratios",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "KARACHI: The Federal Board of Revenue (FBR) has been asked to fix apparent drafting inconsistencies and test new electronic procedures before finalising proposed rules on input-output ratios and duty drawback. In a letter, addressed to the Member Customs Policy, FBR, Karachi Tax Bar Association (KTBA) welcomed the prop…",
+   "image": "https://i.brecorder.com/large/2026/02/090312531225351.webp",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "FTO unveils ambitious reform agenda for 2027",
+   "url": "https://www.brecorder.com/news/40456393/fto-unveils-ambitious-reform-agenda-for-2027",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "ISLAMABAD: The Federal Tax Ombudsman (FTO) Zafar Hijazi has unveiled an ambitious reform agenda for 2027, focusing on expeditious disposal of complaints, improved implementation of decisions, digital transformation, greater institutional transparency and enhanced facilitation for taxpayers. The vision was presented by …",
+   "image": "https://i.brecorder.com/large/2024/01/65b2bd7747158.jpg",
+   "topics": [
+    "Budget & spending"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "CPEC 2.0 will transform Pakistan into ‘productive economy’: Ahsan",
+   "url": "https://www.brecorder.com/news/40456399/cpec-20-will-transform-pakistan-into-productive-economy-ahsan",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "ISLAMABAD: Federal Minister for Planning, Development and Special Initiatives Ahsan Iqbal said CPEC Phase-II would transform Pakistan into a globally competitive, productive, export-oriented and technology-driven economy through industrial cooperation, technological advancement and human resource development. The minis…",
+   "image": "https://i.brecorder.com/large/2026/04/30035450cd01791.webp",
+   "topics": [
+    "Construction & projects",
+    "Economy"
+   ],
+   "relevant": true,
+   "domestic": true
+  },
+  {
+   "title": "PFVA praises successful kinnow shipment to Indonesia",
+   "url": "https://www.brecorder.com/news/40456401/pfva-praises-successful-kinnow-shipment-to-indonesia",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "KARACHI: Timely intervention by government institutions, coupled with coordinated efforts by the All Pakistan Fruit & Vegetable Exporters, Importers & Merchants Association (PFVA), terminal operators and shipping lines, has secured the timely export of 334 containers of Kinnow to Indonesia. The All Pakistan Fruit & Veg…",
+   "image": "https://i.brecorder.com/large/2025/12/692f4de587aa6.jpg",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": true
+  },
   {
    "title": "Inflation rises to 10pc in December on costly food, energy",
    "url": "https://www.dawn.com/news/2055233/inflation-rises-to-10pc-in-december-on-costly-food-energy",
@@ -22,19 +154,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "PM Shehbaz orders twice-monthly reviews of national cybersecurity measures",
-   "url": "https://www.brecorder.com/news/40456352/pm-shehbaz-orders-twice-monthly-reviews-of-national-cybersecurity-measures",
-   "source": "Business Recorder",
-   "published": "2027-01-01T13:00:26+00:00",
-   "summary": "Prime Minister Shehbaz Sharif on Friday directed all ministries to submit reports on their cybersecurity measures and ordered regular security assessments of critical digital infrastructure to identify and address vulnerabilities in a timely manner. Chairing a high-level meeting on cybersecurity in Lahore, the prime mi…",
-   "image": "https://i.brecorder.com/large/2027/01/01175709b5e6b8c.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
    "domestic": true
   },
   {
@@ -143,52 +262,40 @@
    "domestic": true
   },
   {
-   "title": "PSX closes marginally higher on value-hunting",
-   "url": "https://www.dawn.com/news/2054672/psx-closes-marginally-higher-on-value-hunting",
-   "source": "Dawn",
-   "published": "2026-12-30T04:14:04+00:00",
-   "summary": "KARACHI: The Paki­stan Stock Exchange (PSX) closed in the green on Tuesday, as value-hunting at attractive valuations helped the benchmark KSE-100 index stage a mild recovery after persistent bearish sentiment stemming from regional and political uncertainties in recent days. Topline Securities Ltd said the index close…",
-   "image": "https://i.dawn.com/large/2026/04/050846012869c0f.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "ADB lends $165m for rural Sindh projects",
-   "url": "https://www.dawn.com/news/2054673/adb-lends-165m-for-rural-sindh-projects",
-   "source": "Dawn",
-   "published": "2026-12-29T23:30:48+00:00",
-   "summary": "ISLAMABAD: Pakis­tan and the Asian Develop­m­ent Bank on Tues­day sig­ned two loan agr­e­ements worth $165m to improve rural wat­er supply and sanitation services and prepare urban infrastructure projects in Sindh. The agreements inclu­ded a $150m concessional loan for the first phase of the Sindh Trans­forma­ti­o­nal …",
-   "image": "https://i.dawn.com/large/2026/04/0408273988f1cd9.webp",
-   "topics": [
-    "Construction & projects"
-   ],
-   "relevant": true,
-   "domestic": true
-  },
-  {
-   "title": "Rupee gains 1.4pc vs US dollar in 2026",
-   "url": "https://www.dawn.com/news/2054677/rupee-gains-14pc-vs-us-dollar-in-2026",
-   "source": "Dawn",
-   "published": "2026-12-29T23:30:48+00:00",
-   "summary": "KARACHI: The rupee appreciated against the US dollar in 2026, while the Indian currency and the Bangladeshi taka depreciated. It is also important to note that the Dollar Index appreciated by 8.15 per cent in 2026, reflecting the greenback’s strengthening against global currencies. According to data from the Exchange C…",
-   "image": "https://i.dawn.com/large/2022/08/221420587f9b1c5.jpg",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": true
-  },
-  {
-   "title": "Saudi Arabia approves $67 billion borrowing plan for 2027 as economy comes under pressure",
-   "url": "https://www.brecorder.com/news/40456361/saudi-arabia-approves-67-billion-borrowing-plan-for-2027-as-economy-comes-under-pressure",
+   "title": "Pakistan’s inflation in 2026: when cost of living refused to come down",
+   "url": "https://www.brecorder.com/news/40456359/pakistans-inflation-in-2026-when-cost-of-living-refused-to-come-down",
    "source": "Business Recorder",
-   "published": "2027-01-01T16:10:09+00:00",
-   "summary": "Saudi Arabia’s finance minister has approved the kingdom’s 2027 borrowing plan, with financing needs of about 253 billion riyals ($67.42 billion), the state news agency said on Friday. The plan comes as attacks by Yemen’s Houthis put further pressure on the world’s top oil exporter’s economy, increasing security concer…",
-   "image": "https://i.brecorder.com/large/2024/02/65cd39f8f2a7a.gif",
+   "published": "2027-01-02T03:48:39+00:00",
+   "summary": "As Pakistan enters 2027, the economy finds itself at a crossroads between signs of stabilisation and the persistent burden of high living costs. While inflation has eased from its previous peaks, the slowdown in price increases has yet to translate into meaningful relief for millions of households, for whom everyday es…",
+   "image": "https://i.brecorder.com/large/2024/06/07081222fbad7bf.gif",
    "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "Benchmark US 10-year yield closes 2026 above 5pc for the first time in 25 years",
+   "url": "https://www.brecorder.com/news/40456380/benchmark-us-10-year-yield-closes-2026-above-5pc-for-the-first-time-in-25-years",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "NEW YORK: Yields on benchmark US 10-year Treasury notes were on pace to close out the year with a 104-basis-point rise, the largest yearly gain since 2022, as investors dealt with persistent inflation, higher oil prices and consequences of the conflict in the Middle East. The 10-year yields, which influence financing c…",
+   "image": "https://i.brecorder.com/large/2026/09/10042615c9df3af.webp",
+   "topics": [
+    "Economy"
+   ],
+   "relevant": false,
+   "domestic": false
+  },
+  {
+   "title": "EU ban on Russian LNG imports comes into effect",
+   "url": "https://www.brecorder.com/news/40456408/eu-ban-on-russian-lng-imports-comes-into-effect",
+   "source": "Business Recorder",
+   "published": "2027-01-02T00:37:10+00:00",
+   "summary": "BRUSSELS: The European Union ended imports of Russian liquefied natural gas (LNG) on Friday, as it moves to fully wean itself off Russian energy imports following Moscow’s invasion of Ukraine. The European Commission — the EU’s executive arm — had confirmed Wednesday that the LNG ban would come into effect at year-end …",
+   "image": "https://i.brecorder.com/large/2022/04/251304289b0c0bd.jpg",
+   "topics": [
+    "Energy & power",
     "Economy"
    ],
    "relevant": false,
@@ -201,19 +308,6 @@
    "published": "2027-01-01T14:08:17+00:00",
    "summary": "The Pakistan Stock Exchange (PSX) closed the first trading session of the year in positive territory, with the benchmark KSE-100 Index closing with a gain of over 550 points. Trading remained volatile in the first half of the session, with the index oscillating between gains and losses before stabilising around mid-day…",
    "image": "https://i.brecorder.com/large/2027/01/01100728274f59d.webp",
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan CPI clocks in at 10% in December 2026",
-   "url": "https://www.brecorder.com/news/40456308/pakistan-cpi-clocks-in-at-10-in-december-2026",
-   "source": "Business Recorder",
-   "published": "2027-01-01T13:04:15+00:00",
-   "summary": "Pakistan’s headline inflation clocked in at 10.0% on a year-on-year (YoY) basis in December 2026, up from 9.7% recorded in November , as shown by the Pakistan Bureau of Statistics (PBS) data on Friday. The consumer price index (CPI) was recorded at 5.6% in December 2025. On a month-on-month basis, it decreased by 0.2% …",
-   "image": "https://i.brecorder.com/large/2027/01/01105939fd5fba7.webp",
    "topics": [
     "Economy"
    ],
@@ -258,20 +352,6 @@
     "Economy"
    ],
    "relevant": false,
-   "domestic": false
-  },
-  {
-   "title": "Pakistan seafood exports jump 49% to $378mn by Dec 30",
-   "url": "https://www.brecorder.com/news/40456338/pakistan-seafood-exports-jump-49-to-378mn-by-dec-30",
-   "source": "Business Recorder",
-   "published": "2027-01-01T10:23:00+00:00",
-   "summary": "Pakistan’s seafood exports rose 49% to $378 million in the first half of the current fiscal year to December 30, 2026, as the government declared 2027 the marine fisheries export year , the maritime affairs minister said on Friday. Federal Minister for Maritime Affairs Muhammad Junaid Anwar Chaudhry has declared 2027 t…",
-   "image": "https://i.brecorder.com/large/2027/01/0115225461d87f5.webp",
-   "topics": [
-    "Budget & spending",
-    "Economy"
-   ],
-   "relevant": true,
    "domestic": false
   },
   {
