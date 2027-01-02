@@ -1,12 +1,12 @@
 {
- "generated": "2027-01-01T18:06:42+00:00",
- "count": 48,
+ "generated": "2027-01-02T00:00:57+00:00",
+ "count": 47,
  "relevant_count": 16,
  "domestic_count": 13,
  "sources": {
   "Dawn": "ok (15)",
   "Business Recorder": "ok (11)",
-  "The Express Tribune": "ok (10)",
+  "The Express Tribune": "ok (9)",
   "ARY News": "ok (8)"
  },
  "stories": [
@@ -363,19 +363,6 @@
     "Budget & spending"
    ],
    "relevant": true,
-   "domestic": false
-  },
-  {
-   "title": "Managed rupee, rising reserves define 2026",
-   "url": "https://tribune.com.pk/story/2648350/managed-rupee-rising-reserves-define-2026",
-   "source": "The Express Tribune",
-   "published": "2026-12-31T16:31:32+00:00",
-   "summary": "Policy challenges free-float argument; gold posts worst annual fall since 2013 despite central bank buying",
-   "image": null,
-   "topics": [
-    "Economy"
-   ],
-   "relevant": false,
    "domestic": false
   },
   {
